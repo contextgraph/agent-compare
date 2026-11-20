@@ -1,7 +1,8 @@
+import { HOME_INTRO } from "./copy";
 import { agents, displayName, slugFor } from "./data";
 import { leadFor } from "./leads";
 import { questionsFor, type Question } from "./questions";
-import { CATEGORY, SITE_NAME } from "./site";
+import { SITE_NAME } from "./site";
 import type { Agent } from "./types";
 
 export type Pair = { slug: string; a: Agent; b: Agent };
@@ -50,7 +51,7 @@ export function siteRoutes(): SiteRoute[] {
       kind: "home",
       slug: "",
       title: SITE_NAME,
-      description: `sourced comparison of ${CATEGORY}. every claim has a source and a checked-on date. no rankings and no paid placement.`,
+      description: HOME_INTRO,
     },
     {
       path: "/about",
