@@ -162,7 +162,7 @@
         "price": {
           "value": 100,
           "source": "https://help.openai.com/en/articles/9793128-about-chatgpt-pro-tiers",
-          "checked_on": "2026-11-23",
+          "checked_on": "2026-11-30",
           "note": "Pro 100 is $100 USD per month."
         },
         "billing_unit": {
@@ -196,7 +196,7 @@
         "price": {
           "value": 200,
           "source": "https://help.openai.com/en/articles/9793128-about-chatgpt-pro-tiers",
-          "checked_on": "2026-11-23",
+          "checked_on": "2026-11-30",
           "note": "Monthly price remains $200."
         },
         "billing_unit": {
@@ -230,7 +230,7 @@
         "price": {
           "value": 500,
           "source": "https://help.openai.com/en/articles/9793128-about-chatgpt-pro-tiers",
-          "checked_on": "2026-11-23",
+          "checked_on": "2026-11-30",
           "note": "Pro 500 is $500/month and includes GPT-6 Astra Ultrafast and GPT-6.1 Sol Ultrafast."
         },
         "billing_unit": {
@@ -398,8 +398,8 @@
     "name": {
       "value": "Claude (Cowork and Claude Duet)",
       "source": "https://claude.com/product/claude-duet",
-      "checked_on": "2026-11-23",
-      "note": "Two current official surfaces. Claude Cowork is the knowledge-work agent, now being merged into Claude (https://claude.com/product/cowork and https://claude.com/resources/articles/cowork-is-now-claude). Claude Duet is a research-preview proactive personal agent, available via waitlist to US Pro, Max, and Ultra subscribers as a standalone app on iOS, Android, and claude.ai. Claude in Chrome, connectors, and computer use are official features used with Claude/Cowork, not the product name of the personal agent."
+      "checked_on": "2026-11-30",
+      "note": "Two current official surfaces. Claude Cowork is the knowledge-work agent, now being merged into Claude (https://claude.com/product/cowork and https://claude.com/resources/articles/cowork-is-now-claude). Claude Duet is a research-preview proactive personal agent, available via waitlist to Pro, Max, and Ultra subscribers in the US, India, Indonesia, Brazil, and Japan as a standalone app on iOS, Android, and claude.ai. Claude in Chrome, connectors, and computer use are official features used with Claude/Cowork, not the product name of the personal agent."
     },
     "aliases": [
       {
@@ -456,7 +456,7 @@
         "price": {
           "value": 0,
           "source": "https://claude.com/pricing",
-          "checked_on": "2026-11-23",
+          "checked_on": "2026-11-30",
           "note": "Free for everyone, $0."
         },
         "billing_unit": {
@@ -470,10 +470,10 @@
           "checked_on": "2026-11-23"
         },
         "included": {
-          "value": "Limited usage every 5 hours and every week. Chat on web, desktop, and mobile; search the web, create files, and run code; memory; connectors; Artifacts; Claude Design, Slides, and Docs. The feature comparison table lists Claude Code as No on Free. Claude in Chrome and computer use are documented as available on paid plans, not Free. Official Claude Duet pages say the research preview is for Pro, Max, and Ultra plans in the US, not Free.",
-          "source": "https://claude.com/pricing",
-          "checked_on": "2026-11-23",
-          "note": "Duet eligibility from https://support.claude.com/en/articles/17631495-get-started-with-claude-duet."
+          "value": "Limited usage every 5 hours and every week. Chat on web, desktop, and mobile; search the web, create files, and run code; memory; connectors; Artifacts; Claude Design, Slides, and Docs. The feature comparison table lists Claude Code as No on Free. Claude in Chrome and computer use are documented as available on paid plans, not Free. Official Claude Duet pages say the research preview is for Pro, Max, and Ultra plans in the US, India, Indonesia, Brazil, and Japan, not Free.",
+          "source": "https://support.claude.com/en/articles/17631495-get-started-with-claude-duet",
+          "checked_on": "2026-11-30",
+          "note": "Duet eligibility from https://support.claude.com/en/articles/17631495-get-started-with-claude-duet. Other included items from https://claude.com/pricing."
         },
         "overage": {
           "value": null,
@@ -495,7 +495,7 @@
             "annual_prepaid": 200
           },
           "source": "https://claude.com/pricing",
-          "checked_on": "2026-11-23",
+          "checked_on": "2026-11-30",
           "note": "Per month with annual subscription discount ($200 billed up front). $20 if billed monthly."
         },
         "billing_unit": {
@@ -509,10 +509,10 @@
           "checked_on": "2026-11-23"
         },
         "included": {
-          "value": "Everything in Free, plus more usage than Free every 5 hours and every week; Claude Code; hand off and schedule tasks; more Claude models; Claude in Chrome and Microsoft 365. Claude in Chrome, Cowork, and computer use are available on Pro. Computer use may already have the enable toggle on for some Pro accounts; first app use still requires confirmation. Claude Duet is included with Pro during the US research preview at no extra cost, via waitlist; it uses the same plan usage limits as the rest of Claude.",
-          "source": "https://claude.com/pricing",
-          "checked_on": "2026-11-23",
-          "note": "Duet inclusion and waitlist from https://support.claude.com/en/articles/17631495-get-started-with-claude-duet and https://claude.com/product/claude-duet."
+          "value": "Everything in Free, plus more usage than Free every 5 hours and every week; Claude Code; hand off and schedule tasks; more Claude models; Claude in Chrome and Microsoft 365. Claude in Chrome, Cowork, and computer use are available on Pro. Computer use may already have the enable toggle on for some Pro accounts; first app use still requires confirmation. Claude Duet is included with Pro during the research preview in the US, India, Indonesia, Brazil, and Japan at no extra cost, via waitlist; it uses the same plan usage limits as the rest of Claude.",
+          "source": "https://support.claude.com/en/articles/17631495-get-started-with-claude-duet",
+          "checked_on": "2026-11-30",
+          "note": "Duet inclusion and waitlist from https://support.claude.com/en/articles/17631495-get-started-with-claude-duet and https://claude.com/product/claude-duet. Other plan features from https://claude.com/pricing."
         },
         "overage": {
           "value": "Pro includes the option of usage credits (feature table: Usage credits Yes; Fable paid with usage credits). Exact credit-pack prices were not extracted from the fetched pricing page.",
@@ -529,7 +529,7 @@
         "price": {
           "value": 100,
           "source": "https://claude.com/pricing",
-          "checked_on": "2026-11-23",
+          "checked_on": "2026-11-30",
           "note": "Max is listed at $100."
         },
         "billing_unit": {
@@ -543,10 +543,10 @@
           "checked_on": "2026-11-23"
         },
         "included": {
-          "value": "Everything in Pro, plus 5x Pro usage every 5 hours and every week; Fable included up to half the weekly limit; $100 a month in API credits; early access; priority access at high traffic times. Claude Duet is included with Max during the US research preview at no extra cost, via waitlist; it uses the same plan usage limits as the rest of Claude.",
-          "source": "https://claude.com/pricing",
-          "checked_on": "2026-11-23",
-          "note": "Duet inclusion and waitlist from https://support.claude.com/en/articles/17631495-get-started-with-claude-duet and https://claude.com/product/claude-duet."
+          "value": "Everything in Pro, plus 5x Pro usage every 5 hours and every week; Fable included up to half the weekly limit; $100 a month in API credits; early access; priority access at high traffic times. Claude Duet is included with Max during the research preview in the US, India, Indonesia, Brazil, and Japan at no extra cost, via waitlist; it uses the same plan usage limits as the rest of Claude.",
+          "source": "https://support.claude.com/en/articles/17631495-get-started-with-claude-duet",
+          "checked_on": "2026-11-30",
+          "note": "Duet inclusion and waitlist from https://support.claude.com/en/articles/17631495-get-started-with-claude-duet and https://claude.com/product/claude-duet. Other plan features from https://claude.com/pricing."
         },
         "overage": {
           "value": "$100 a month in API credits to build on the Claude Platform, as stated on the pricing page. Additional credit-pack prices were not extracted.",
@@ -563,7 +563,7 @@
         "price": {
           "value": 200,
           "source": "https://claude.com/pricing",
-          "checked_on": "2026-11-23",
+          "checked_on": "2026-11-30",
           "note": "Ultra is listed at $200."
         },
         "billing_unit": {
@@ -577,10 +577,10 @@
           "checked_on": "2026-11-23"
         },
         "included": {
-          "value": "Everything in Max, plus no 5-hour limit for verified accounts, 10x Pro usage every week, and $200 a month in API credits (up from $100 on Max). Claude Duet is included with Ultra during the US research preview at no extra cost, via waitlist; it uses the same plan usage limits as the rest of Claude.",
-          "source": "https://claude.com/pricing",
-          "checked_on": "2026-11-23",
-          "note": "Duet inclusion and waitlist from https://support.claude.com/en/articles/17631495-get-started-with-claude-duet and https://claude.com/product/claude-duet."
+          "value": "Everything in Max, plus no 5-hour limit for verified accounts, 10x Pro usage every week, and $200 a month in API credits (up from $100 on Max). Claude Duet is included with Ultra during the research preview in the US, India, Indonesia, Brazil, and Japan at no extra cost, via waitlist; it uses the same plan usage limits as the rest of Claude.",
+          "source": "https://support.claude.com/en/articles/17631495-get-started-with-claude-duet",
+          "checked_on": "2026-11-30",
+          "note": "Duet inclusion and waitlist from https://support.claude.com/en/articles/17631495-get-started-with-claude-duet and https://claude.com/product/claude-duet. Other plan features from https://claude.com/pricing."
         },
         "overage": {
           "value": "$200 a month in API credits, as stated on the pricing page.",
@@ -600,7 +600,7 @@
             "annual_per_month": 20
           },
           "source": "https://support.claude.com/en/articles/9266767-what-is-the-team-plan",
-          "checked_on": "2026-11-23",
+          "checked_on": "2026-11-30",
           "note": "$25 per member per month billed monthly; $20 per member per month billed annually. US prices, exclude taxes. Minimum two members. Up to 150 seats."
         },
         "billing_unit": {
@@ -637,7 +637,7 @@
             "annual_per_month": 100
           },
           "source": "https://support.claude.com/en/articles/9266767-what-is-the-team-plan",
-          "checked_on": "2026-11-23",
+          "checked_on": "2026-11-30",
           "note": "$125 per member per month billed monthly; $100 per member per month billed annually."
         },
         "billing_unit": {
@@ -671,7 +671,7 @@
         "price": {
           "value": 20,
           "source": "https://claude.com/pricing",
-          "checked_on": "2026-11-23",
+          "checked_on": "2026-11-30",
           "note": "US$20 per seat per month, billed annually, with a 20-seat minimum, as stated on the pricing page. The card says seat price plus usage at API rates, and usage cost scales with model and task."
         },
         "billing_unit": {
@@ -781,10 +781,10 @@
       }
     },
     "platforms": {
-      "value": "Claude in Chrome: Google Chrome on a computer only. Cowork: Claude Desktop for macOS, Windows, and Linux (beta) on all paid plans; web and Claude Mobile on Pro, Max, Ultra, and Team (Team in beta), and Enterprise when an owner enables it; Chrome side panel on all paid plans (Enterprise requires admin enablement). Computer use: Claude Desktop for macOS and Windows on Pro, Max, and Ultra; Team and Enterprise in beta in the new Claude experience when enabled. Claude Duet: standalone iOS and Android app, and claude.ai on a computer. Official help: research preview for Pro, Max, and Ultra plans in the US, through a waitlist; invitations go out in waves; not available on Team or Enterprise yet.",
-      "source": "https://support.claude.com/en/articles/13345190-get-started-with-claude-cowork",
-      "checked_on": "2026-11-23",
-      "note": "Duet platforms and waitlist from https://claude.com/product/claude-duet and https://support.claude.com/en/articles/17631495-get-started-with-claude-duet."
+      "value": "Claude in Chrome: Google Chrome on a computer only. Cowork: Claude Desktop for macOS, Windows, and Linux (beta) on all paid plans; web and Claude Mobile on Pro, Max, Ultra, and Team (Team in beta), and Enterprise when an owner enables it; Chrome side panel on all paid plans (Enterprise requires admin enablement). Computer use: Claude Desktop for macOS and Windows on Pro, Max, and Ultra; Team and Enterprise in beta in the new Claude experience when enabled. Claude Duet: standalone iOS and Android app, and claude.ai on a computer. Official help: research preview for Pro, Max, and Ultra plans in the US, India, Indonesia, Brazil, and Japan, through a waitlist; invitations go out in waves; not available on Team or Enterprise yet.",
+      "source": "https://support.claude.com/en/articles/17631495-get-started-with-claude-duet",
+      "checked_on": "2026-11-30",
+      "note": "Duet platforms and waitlist from https://claude.com/product/claude-duet and https://support.claude.com/en/articles/17631495-get-started-with-claude-duet. Claude in Chrome, Cowork, and computer use from https://support.claude.com/en/articles/13345190-get-started-with-claude-cowork."
     }
   },
   {
@@ -845,7 +845,7 @@
         "price": {
           "value": 0,
           "source": "https://gemini.google/subscriptions/",
-          "checked_on": "2026-11-23",
+          "checked_on": "2026-11-30",
           "note": "$0/month with a Google Account."
         },
         "billing_unit": {
@@ -947,7 +947,7 @@
             "ultra_20x": 199.99
           },
           "source": "https://gemini.google/subscriptions/",
-          "checked_on": "2026-11-23",
+          "checked_on": "2026-11-30",
           "note": "$99.99/month: 5x higher usage limits versus AI Pro. $199.99/month: 20x higher usage limits versus AI Pro."
         },
         "billing_unit": {
@@ -1098,7 +1098,7 @@
         "price": {
           "value": 0,
           "source": "https://x.ai/pricing",
-          "checked_on": "2026-11-23",
+          "checked_on": "2026-11-30",
           "note": "$0/month, limited AI usage."
         },
         "billing_unit": {
@@ -1134,7 +1134,7 @@
             "annual": 80
           },
           "source": "https://docs.x.ai/x-subscription/pricing",
-          "checked_on": "2026-11-23",
+          "checked_on": "2026-11-30",
           "note": "$8/mo or $80/yr ($7/mo)."
         },
         "billing_unit": {
@@ -1170,7 +1170,7 @@
             "annual": 300
           },
           "source": "https://docs.x.ai/x-subscription/pricing",
-          "checked_on": "2026-11-23",
+          "checked_on": "2026-11-30",
           "note": "$30/mo or $300/yr ($25/mo). Teams: $30 per seat."
         },
         "billing_unit": {
@@ -1206,7 +1206,7 @@
             "annual": 1000
           },
           "source": "https://docs.x.ai/x-subscription/pricing",
-          "checked_on": "2026-11-23",
+          "checked_on": "2026-11-30",
           "note": "$100/mo or $1000/yr ($84/mo). Teams: $100 per seat."
         },
         "billing_unit": {
@@ -1242,7 +1242,7 @@
             "annual": 2000
           },
           "source": "https://docs.x.ai/x-subscription/pricing",
-          "checked_on": "2026-11-23",
+          "checked_on": "2026-11-30",
           "note": "$200/mo or $2000/yr ($167/mo). Teams: $200 per seat."
         },
         "billing_unit": {
@@ -1457,7 +1457,7 @@
         "price": {
           "value": 20,
           "source": "https://www.meta.com/help/subscriptions/1021145227643680/",
-          "checked_on": "2026-11-23",
+          "checked_on": "2026-11-30",
           "note": "Power plan ($20/month)."
         },
         "billing_unit": {
@@ -1473,7 +1473,7 @@
         "included": {
           "value": "500 million Muse tokens per week and 10 phone calls per day. Weekly usage allowance increases as plans upgrade. Subscribers must be 18 or the age of majority, in a country where Muse is available, and logged in with a Meta account.",
           "source": "https://www.meta.com/help/subscriptions/1021145227643680/",
-          "checked_on": "2026-11-23"
+          "checked_on": "2026-11-30"
         },
         "overage": {
           "value": "Subscribers can buy additional Muse tokens on top of the plan's weekly allowance. Unused weekly subscription usage does not roll over. Additional purchased tokens never expire.",
@@ -1490,7 +1490,7 @@
         "price": {
           "value": 100,
           "source": "https://www.meta.com/help/subscriptions/1021145227643680/",
-          "checked_on": "2026-11-23",
+          "checked_on": "2026-11-30",
           "note": "Maximum plan ($100/month)."
         },
         "billing_unit": {
@@ -1506,7 +1506,7 @@
         "included": {
           "value": "3 billion Muse tokens per week and 20 phone calls per day.",
           "source": "https://www.meta.com/help/subscriptions/1021145227643680/",
-          "checked_on": "2026-11-23"
+          "checked_on": "2026-11-30"
         },
         "overage": {
           "value": "Additional Muse tokens can be purchased. Weekly unused subscription usage does not roll over. Additional purchased tokens never expire.",

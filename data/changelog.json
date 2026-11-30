@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-11-30",
+    "summary": "Claude Duet's research preview, previously recorded as US only, is listed for Pro, Max, and Ultra plans in the US, India, Indonesia, Brazil, and Japan, via waitlist and at no extra cost. Team and Enterprise plans are not included yet.",
+    "links": [
+      {
+        "label": "Get started with Claude Duet",
+        "url": "https://support.claude.com/en/articles/17631495-get-started-with-claude-duet"
+      },
+      {
+        "label": "Claude Duet",
+        "url": "https://claude.com/product/claude-duet"
+      }
+    ]
+  },
+  {
     "date": "2026-11-23",
     "summary": "Claude's pricing page lists Enterprise at US$20 per seat per month, billed annually, with a 20-seat minimum. Usage is not included in the seat price and is billed at API rates.",
     "links": [
