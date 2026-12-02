@@ -6,6 +6,16 @@ A later pass the same day updated official product names and added sourced facts
 
 No coding-agent dataset was written in this pass. `/workspace/agent-compare/data/_old-coding/` was created and is empty.
 
+## Usage and growth, checked 2026-12-02
+
+Checked on 2026-12-02. Each usage figure in `agents.json` is taken from the cited page. No count was estimated to fill a gap. Where two sources name different numbers for the same month, both are stored.
+
+- OpenAI dots: no public figure for dots. OpenAI's DevDay 2026 recap states a collective 1.2B weekly users for ChatGPT and does not state a dots count. Similarweb and Sensor Tower figures on this row are for the ChatGPT app, not dots.
+- Claude Duet: no public figure for Duet. Anthropic's Form S-1/A filed 17 November 2026 does not state an active-user count for Claude. Similarweb's May 2026 Claude app figure (103.9 million worldwide monthly active users) and Sensor Tower's May 2026 figure (245 million monthly users) disagree. Both are for the Claude app, not Duet. Business Standard's write-up of the Sensor Tower figure uses both "25 markets" and "worldwide."
+- Tasks in Gemini: no public figure for Tasks. Google's 11 August 2026 post says the Gemini app surpassed 1 billion monthly users. The 28 October 2026 CEO remarks say the Gemini app is now at one billion users and do not say monthly. The wording differs, so both are stored. Sensor Tower's May 2026 figure is for the Gemini app.
+- Grok Bot: SpaceX stated 800,000 paid weekly users on the 20 October 2026 earnings call. No Similarweb or Sensor Tower figure was found for Grok Bot itself. The Form S-1 figure of approximately 117 million MAUs is Grok AI features as of 31 March 2026. Similarweb's October 2026 figure is the Grok app. Those measure different things, so they are not treated as a disagreement.
+- Meta Muse: the earnings-call setup count and daily-use share are stored, as is an Evercore ISI daily-active estimate reported by Yahoo Finance. TechCrunch said the call confirmed an earlier Sensor Tower estimate but did not print Sensor Tower's number, so that estimate is not stored. In the same transcript, the CFO says shopping is used by over 25% of Muse weekly actives. That is a share of weekly actives, not a headcount, and no weekly-active total is stated, so it is not stored as a user count.
+
 ## Meta AI vs Muse, and Microsoft Copilot
 
 Official Meta pages fetched today describe **Muse** as “your personal AI agent” that can connect to email and calendar, send email with approval, browse the web, and make purchases with confirmation (`muse.ai` help/privacy pages listed in `agents.json`).

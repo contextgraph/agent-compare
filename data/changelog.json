@@ -1,5 +1,23 @@
 [
   {
+    "date": "2026-12-02",
+    "summary": "A usage column and a question page list how many people use each personal agent. Every figure has a source and was checked on 2026-12-02. Company-reported counts come first. OpenAI dots, Claude Duet, and Tasks in Gemini have no public figure of their own, so parent-product counts are labeled as such. Similarweb and Sensor Tower disagree on Claude's May 2026 mobile audience, and both figures are shown.",
+    "links": [
+      {
+        "label": "DevDay 2026 recap",
+        "url": "https://openai.com/index/devday-2026-recap/"
+      },
+      {
+        "label": "Alphabet Q3 2026 CEO remarks",
+        "url": "https://blog.google/company-news/inside-google/message-ceo/alphabet-earnings-q3-2026/"
+      },
+      {
+        "label": "Meta Q3 2026 earnings call transcript",
+        "url": "https://stockanalysis.com/stocks/meta/transcripts/718643-q3-2026/"
+      }
+    ]
+  },
+  {
     "date": "2026-11-30",
     "summary": "Claude Duet's research preview, previously recorded as US only, is listed for Pro, Max, and Ultra plans in the US, India, Indonesia, Brazil, and Japan, via waitlist and at no extra cost. Team and Enterprise plans are not included yet.",
     "links": [

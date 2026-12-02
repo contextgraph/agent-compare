@@ -30,6 +30,11 @@ const QUESTIONS: Question[] = [
     columnIds: ["price"],
   },
   {
+    slug: "growth",
+    title: "how many people use each personal agent?",
+    columnIds: ["usage"],
+  },
+  {
     slug: "email-and-calendar",
     title: "which personal agents can act in email and calendar?",
     columnIds: ["accounts_apps.email", "accounts_apps.calendar"],

@@ -391,7 +391,27 @@
       "source": "https://help.openai.com/en/articles/20001275-chatgpt-work-and-codex",
       "checked_on": "2026-11-23",
       "note": "Work, cloud-browser, scheduled-page, and Voice/Live platforms are from this Work help article and https://help.openai.com/en/articles/20001280-using-cloud-browser-in-chatgpt and https://help.openai.com/en/articles/10291617-scheduled-tasks-in-chatgpt. Dots platforms, age, and region limits are from https://help.openai.com/en/articles/20001530-getting-started-with-your-dot and https://help.openai.com/en/articles/20001529-dots-privacy-security-and-safety-faqs. This field no longer uses the retired ChatGPT agent help article as its source."
-    }
+    },
+    "usage": [
+      {
+        "value": "No public figure for OpenAI dots. Company-reported for ChatGPT, the parent product, not dots: OpenAI's DevDay 2026 recap, dated 29 September 2026, says it is opening ChatGPT to a collective 1.2B weekly users. That page introduces dots and does not give a dots user count.",
+        "source": "https://openai.com/index/devday-2026-recap/",
+        "checked_on": "2026-12-02",
+        "note": "company-reported. measures weekly users of ChatGPT, not OpenAI dots. figure dated 2026-09-29."
+      },
+      {
+        "value": "Third-party estimate for the ChatGPT mobile app, not OpenAI dots. Similarweb's 8 September 2026 article says the app had 853 million monthly active users in June 2025 and 1.12 billion in May 2026, on iOS and Android, worldwide.",
+        "source": "https://aisearch.similarweb.com/blog/claude-vs-chatgpt/",
+        "checked_on": "2026-12-02",
+        "note": "third-party. Similarweb App Intelligence. measures mobile-app monthly active users of ChatGPT, not dots. months measured: June 2025 and May 2026. article dated 2026-09-08."
+      },
+      {
+        "value": "Third-party estimate for ChatGPT, not OpenAI dots. Business Standard's 17 June 2026 write-up of Sensor Tower's State of AI 2026 report says ChatGPT had 1.11 billion monthly users as of May 2026 across the 25 markets in that report. Similarweb's May 2026 figure is 1.12 billion worldwide app monthly active users. The measures are not the same, so both are shown.",
+        "source": "https://www.business-standard.com/technology/artificial-intelligence/chatgpt-market-share-slips-below-50-google-gemini-anthropic-claude-gain-ground-126061700765_1.html",
+        "checked_on": "2026-12-02",
+        "note": "third-party. Sensor Tower via Business Standard. measures monthly users across 25 markets, not OpenAI dots. figure dated May 2026. article dated 2026-06-17."
+      }
+    ]
   },
   {
     "id": "anthropic-claude-agent",
@@ -785,7 +805,27 @@
       "source": "https://support.claude.com/en/articles/17631495-get-started-with-claude-duet",
       "checked_on": "2026-11-30",
       "note": "Duet platforms and waitlist from https://claude.com/product/claude-duet and https://support.claude.com/en/articles/17631495-get-started-with-claude-duet. Claude in Chrome, Cowork, and computer use from https://support.claude.com/en/articles/13345190-get-started-with-claude-cowork."
-    }
+    },
+    "usage": [
+      {
+        "value": "No public figure for Claude Duet, and no company-reported active-user count for Claude. Anthropic's Form S-1/A, filed 17 November 2026, counts organizational customers by trailing revenue and does not state a weekly or monthly user total.",
+        "source": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074338/anthropicpbc-sx1ax3.htm",
+        "checked_on": "2026-12-02",
+        "note": "company-reported filing. no active-user count for Claude Duet or Claude. filing dated 2026-11-17. The filing's adoption metrics are organizational customers by trailing revenue, not a count of people."
+      },
+      {
+        "value": "Third-party estimate for the Claude app, not Claude Duet. Similarweb's 8 September 2026 article says the app had 7.3 million monthly active users in June 2025 and 103.9 million in May 2026, on iOS and Android, worldwide. Sensor Tower's May 2026 Claude figure disagrees with this one.",
+        "source": "https://aisearch.similarweb.com/blog/claude-vs-chatgpt/",
+        "checked_on": "2026-12-02",
+        "note": "third-party. Similarweb App Intelligence. measures mobile-app monthly active users of Claude, not Claude Duet. months measured: June 2025 and May 2026. article dated 2026-09-08. disagrees with the Sensor Tower May 2026 figure."
+      },
+      {
+        "value": "Third-party estimate for Claude, not Claude Duet. Business Standard's 17 June 2026 write-up of Sensor Tower says Claude reached 245 million monthly users by May 2026. The same article puts that figure in a paragraph about 25 markets and later calls it worldwide. It disagrees with Similarweb's 103.9 million worldwide app monthly active users for May 2026.",
+        "source": "https://www.business-standard.com/technology/artificial-intelligence/chatgpt-market-share-slips-below-50-google-gemini-anthropic-claude-gain-ground-126061700765_1.html",
+        "checked_on": "2026-12-02",
+        "note": "third-party. Sensor Tower via Business Standard. measures monthly users of Claude, not Claude Duet. figure dated May 2026. article dated 2026-06-17. The write-up uses both a 25-market scope and the word worldwide. disagrees with Similarweb's 103.9 million May 2026 app figure."
+      }
+    ]
   },
   {
     "id": "google-gemini-agent",
@@ -1045,7 +1085,27 @@
       "value": "Tasks in Gemini: Gemini mobile app, Gemini app on Mac, and the Gemini web app at gemini.google.com. Personal Google Account only for now, not work or school. Age 18+. Availability without a paid subscription in Australia, Canada, India, Japan, South Korea, and the US; with Pro or Ultra in other supported countries except the EEA, Nigeria, Switzerland, and the UK. Text-with-Gemini and email forwarding are described as starting in the U.S. Chrome auto browse: US and India, per the subscriptions footnote.",
       "source": "https://support.google.com/gemini/answer/17094507",
       "checked_on": "2026-11-23"
-    }
+    },
+    "usage": [
+      {
+        "value": "No public figure for Tasks in Gemini. Company-reported for the Gemini app, the parent product, not Tasks: Google's 11 August 2026 post says more than 1 billion people use the Gemini app every month, and that the app surpassed 1 billion monthly users.",
+        "source": "https://blog.google/innovation-and-ai/products/gemini-app/one-billion-monthly-users/",
+        "checked_on": "2026-12-02",
+        "note": "company-reported. measures monthly users of the Gemini app, not Tasks in Gemini. figure dated 2026-08-11."
+      },
+      {
+        "value": "Company-reported for the Gemini app, not Tasks in Gemini: Sundar Pichai's Q3 2026 remarks, published 28 October 2026, say the Gemini app is now at one billion users. Those remarks do not say monthly. The wording differs from the 11 August 2026 post, which says more than 1 billion monthly users, so both are shown.",
+        "source": "https://blog.google/company-news/inside-google/message-ceo/alphabet-earnings-q3-2026/",
+        "checked_on": "2026-12-02",
+        "note": "company-reported. Sundar Pichai, Q3 2026 earnings remarks. measures users of the Gemini app, not Tasks in Gemini, and does not say monthly. figure dated 2026-10-28. wording differs from the 11 August 2026 monthly-users post."
+      },
+      {
+        "value": "Third-party estimate for the Gemini app, not Tasks in Gemini. Business Standard's 17 June 2026 write-up of Sensor Tower says Gemini had 662 million monthly users as of May 2026 across the 25 markets in that report. That is earlier than Google's August and October 2026 statements.",
+        "source": "https://www.business-standard.com/technology/artificial-intelligence/chatgpt-market-share-slips-below-50-google-gemini-anthropic-claude-gain-ground-126061700765_1.html",
+        "checked_on": "2026-12-02",
+        "note": "third-party. Sensor Tower via Business Standard. measures monthly users of the Gemini app across 25 markets, not Tasks in Gemini. figure dated May 2026. article dated 2026-06-17."
+      }
+    ]
   },
   {
     "id": "xai-grok-bot",
@@ -1375,7 +1435,27 @@
       "value": "Desktop app: macOS (Apple silicon and Intel), Windows (x64 and Arm64), and Linux (x64 and Arm64). Mobile: the iPhone app needs iOS 18 or later; the Android app needs Android 9 or later; both reach the same Bots, conversations, routines, and cloud computer. Also works in Slack. Enterprise and Teams are available. Download from x.ai/bot, the App Store, or Google Play.",
       "source": "https://docs.x.ai/grok-bot/get-started",
       "checked_on": "2026-11-23"
-    }
+    },
+    "usage": [
+      {
+        "value": "Company-reported for Grok Bot: on SpaceX's Q3 2026 earnings call on 20 October 2026, Gwynne Shotwell said Grok Bot launched in August and already had paid weekly users of 800,000 earlier that month, more than doubling over the last month.",
+        "source": "https://www.tradingkey.com/news/transcripts/262227257-tradingkey",
+        "checked_on": "2026-12-02",
+        "note": "company-reported. Gwynne Shotwell, prepared remarks, SpaceX Q3 2026 earnings call. measures paid weekly users of Grok Bot. figure is for earlier in October 2026, stated 2026-10-20. Source is a published transcript of that call."
+      },
+      {
+        "value": "Company-reported for Grok's AI features, not Grok Bot. SpaceX's Form S-1, filed 20 May 2026, says approximately 117 million MAUs used Grok's AI features as of 31 March 2026. The filing's MAU count is users who interacted with Grok or X in the prior 30 days, and this figure is the subset who used Grok's AI features.",
+        "source": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026036936/spaceexplorationtechnologi.htm",
+        "checked_on": "2026-12-02",
+        "note": "company-reported. measures monthly active users of Grok AI features across Grok and X, not Grok Bot. figure dated 2026-03-31. filing dated 2026-05-20."
+      },
+      {
+        "value": "Third-party estimate for the Grok mobile app, not Grok Bot. FourWeekMBA's 9 November 2026 article quotes a Similarweb post from that day: 93,386,567 monthly active users in October 2026, and 12,731,752 downloads, on Android and iPhone, worldwide. This is not the March 2026 count of approximately 117 million Grok AI-feature MAUs, and it is not the October 2026 count of 800,000 paid weekly Grok Bot users.",
+        "source": "https://fourweekmba.com/ai-grok-app-hit-93-4m-monthly-users-in-october-similarweb-says/",
+        "checked_on": "2026-12-02",
+        "note": "third-party. Similarweb estimate as quoted by FourWeekMBA from a 9 November 2026 post. measures Grok app monthly active users and downloads, Android and iPhone, worldwide, not Grok Bot. figure month: October 2026. article dated 2026-11-09."
+      }
+    ]
   },
   {
     "id": "meta-muse",
@@ -1588,6 +1668,20 @@
       "value": "Web at muse.ai and a mobile app (subscribe and report-issue flows are documented for both). Muse Chrome Extension in Google Chrome. Muse for Mac is mentioned as a device connector. Meta Wearable Products / AI Glasses and Muse Charm, if available in the location, can access Muse. Subscribers must be 18 or the age of majority. Limited testing; not available in all locations yet.",
       "source": "https://www.meta.com/help/subscriptions/1021145227643680/",
       "checked_on": "2026-11-23"
-    }
+    },
+    "usage": [
+      {
+        "value": "Company-reported for Muse: on Meta's Q3 2026 earnings call on 21 October 2026, Mark Zuckerberg said more than 10 million people in the US and Canada had set up Muse in a month and a half, that about 25% of people who have set up Muse use it on any given day, and that it had been number one in the App Store almost every day.",
+        "source": "https://stockanalysis.com/stocks/meta/transcripts/718643-q3-2026/",
+        "checked_on": "2026-12-02",
+        "note": "company-reported. Mark Zuckerberg, prepared remarks, Meta Q3 2026 earnings call. measures people in the US and Canada who set up Muse, the share of those people who use it on a given day, and his App Store rank statement. stated 2026-10-21. The CFO's line that shopping is used by over 25% of Muse weekly actives is a share of weekly actives, not a headcount, and no weekly-active total is stated."
+      },
+      {
+        "value": "Third-party estimate for Muse. Yahoo Finance's 30 November 2026 article reports an Evercore ISI note by Mark Mahaney: Muse daily active users reached 5.2 million in late November, from 2.1 million in early October and 3.5 million at the start of November, and daily downloads reached 600,000. This is an analyst estimate of daily active users, not Meta's count of people who set Muse up.",
+        "source": "https://finance.yahoo.com/markets/article/everyone-stopped-talking-about-metas-muse-ai-the-usage-data-tells-a-different-story-155853511.html",
+        "checked_on": "2026-12-02",
+        "note": "third-party. Evercore ISI analyst estimate reported by Yahoo Finance. measures Muse daily active users and daily downloads, not Meta's setup count. article dated 2026-11-30. periods named in the article: early October, the start of November, and late November 2026."
+      }
+    ]
   }
 ]

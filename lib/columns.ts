@@ -42,6 +42,7 @@ const SKIP_KEYS = new Set([
   "type",
   "plans",
   "usage_limits",
+  "usage",
   "accounts_apps",
   "privacy",
   ...SIMPLE.map(([key]) => key),
@@ -66,6 +67,20 @@ function objectKeys(list: Agent[], key: "accounts_apps" | "privacy"): string[] {
     }
   }
   return [...found];
+}
+
+function usageSlots(agent: Agent): Slot[] {
+  if (!Array.isArray(agent.usage)) return [];
+  return agent.usage.flatMap((item) => {
+    if (!isFact(item)) return [];
+    const note = typeof item.note === "string" ? item.note : "";
+    const label = note.startsWith("third-party")
+      ? "third-party"
+      : note.startsWith("company-reported")
+        ? "company-reported"
+        : "usage";
+    return [{ label, fact: item, plain: true }];
+  });
 }
 
 function priceSlots(agent: Agent): Slot[] {
@@ -101,6 +116,11 @@ export function columnsFor(list: Agent[] = agents): Column[] {
       id: "price",
       label: "price and limits",
       slots: priceSlots,
+    },
+    {
+      id: "usage",
+      label: "people using it",
+      slots: usageSlots,
     },
   ];
   for (const key of ordered(objectKeys(list, "accounts_apps"), ACCOUNT_ORDER)) {
@@ -167,6 +187,8 @@ export function groupsFor(list: Agent[] = agents): Group[] {
   const groups: Group[] = [];
   const price = take(["price"]);
   if (price.length) groups.push({ id: "price", title: "price and limits", columns: price });
+  const usage = take(["usage"]);
+  if (usage.length) groups.push({ id: "usage", title: "how many people use it", columns: usage });
   const accounts = take(columns.filter((column) => column.id.startsWith("accounts_apps.")).map((column) => column.id));
   if (accounts.length) {
     groups.push({ id: "accounts", title: "accounts and apps it can act in", columns: accounts });
