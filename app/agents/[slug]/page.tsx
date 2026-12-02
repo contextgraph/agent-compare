@@ -84,8 +84,14 @@ export default async function AgentPage({ params }: { params: Promise<{ slug: st
             <section key={column.id} id={column.id}>
               {group.columns.length > 1 ? <h3>{column.label}</h3> : null}
               {column.slots(agent).length ? (
-                column.slots(agent).map((slot) => (
-                  <FactCell key={slot.label} agent={agent} fact={slot.fact} label={slot.label} plain={slot.plain} />
+                column.slots(agent).map((slot, index) => (
+                  <FactCell
+                    key={`${column.id}-${index}`}
+                    agent={agent}
+                    fact={slot.fact}
+                    label={slot.label}
+                    plain={slot.plain}
+                  />
                 ))
               ) : (
                 <p className="unverified">unverified</p>
