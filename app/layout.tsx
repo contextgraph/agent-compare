@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Script from "next/script";
 import { Footer, Header } from "../components/Chrome";
 import { CATEGORY, SITE_NAME, SITE_URL } from "../lib/site";
 import "./globals.css";
@@ -24,6 +25,11 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="en">
       <body>
+        <Script
+          src="https://static.cloudflareinsights.com/beacon.min.js"
+          strategy="afterInteractive"
+          data-cf-beacon='{"token": "faafed6fafdf4ee5a1255c9e43d56813"}'
+        />
         <a className="skip" href="#content">
           skip to content
         </a>
