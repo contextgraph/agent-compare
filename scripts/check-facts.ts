@@ -168,11 +168,16 @@ for (const file of source) {
 
 if (!latestCheckedOn()) fail("no checked_on dates");
 
+function isDateList(value: string): boolean {
+  const parts = value.split(", ");
+  return parts.length > 0 && parts.every((part) => /^\d{4}-\d{2}-\d{2}$/.test(part));
+}
+
 for (const agent of agents) {
   for (const column of columnsFor()) {
     for (const bullet of columnBullets(agent, column)) {
       if (bullet.unverified) continue;
-      if (!bullet.sources.length || !/^\d{4}-\d{2}-\d{2}$/.test(bullet.checked_on)) {
+      if (!bullet.sources.length || !isDateList(bullet.checked_on)) {
         fail(`compact cell missing source or checked_on: ${agent.id} ${column.id}`);
       }
       for (const source of bullet.sources) {

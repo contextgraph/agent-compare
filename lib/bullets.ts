@@ -91,9 +91,8 @@ export function priceBullets(agent: Agent): Bullet[] {
   }
   const bullets: Bullet[] = [];
   if (sourced.length) {
-    const checked = sourced.every((item) => item.checked_on === sourced[0]?.checked_on)
-      ? sourced[0]?.checked_on ?? ""
-      : sourced.map((item) => item.checked_on).join(", ");
+    const dates = [...new Set(sourced.map((item) => item.checked_on).filter(Boolean))];
+    const checked = dates.length === 1 ? (dates[0] ?? "") : dates.join(", ");
     bullets.push({
       text: sourced.map((item) => item.text).join(" · "),
       sources: refsFrom(sourced.flatMap((item) => item.sources)),
