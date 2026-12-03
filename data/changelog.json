@@ -1,5 +1,23 @@
 [
   {
+    "date": "2026-12-03",
+    "summary": "OpenAI's 2 December 2026 announcement includes dots with ChatGPT Plus, Pro, and Business, with temporarily extended usage. Plus is rolling out gradually to users aged 18 and older in supported regions, including the EEA, the UK, and Switzerland. Dots are available globally on Plus, Pro, Business Standard, and Business Premium, and are enabled by default on ChatGPT Enterprise. Enterprise teams can try dots at no additional charge through 13 January 2027, with billing from 14 January 2027. No numeric Plus daily limit is published.",
+    "links": [
+      {
+        "label": "Bringing dots to more people in ChatGPT",
+        "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/"
+      },
+      {
+        "label": "Getting started with your dot",
+        "url": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot"
+      },
+      {
+        "label": "ChatGPT release notes",
+        "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+      }
+    ]
+  },
+  {
     "date": "2026-12-02",
     "summary": "A usage column and a question page list how many people use each personal agent. Every figure has a source and was checked on 2026-12-02. Company-reported counts come first. OpenAI dots, Claude Duet, and Tasks in Gemini have no public figure of their own, so parent-product counts are labeled as such. Similarweb and Sensor Tower disagree on Claude's May 2026 mobile audience, and both figures are shown.",
     "links": [
