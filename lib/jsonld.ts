@@ -75,6 +75,24 @@ export function softwareApplication(agent: Agent): Json {
   return node;
 }
 
+export function faqPage(title: string, answer: string, path: string): Json {
+  return {
+    "@type": "FAQPage",
+    "@id": `${SITE_URL}${path}#faq`,
+    url: `${SITE_URL}${path}`,
+    mainEntity: [
+      {
+        "@type": "Question",
+        name: title,
+        acceptedAnswer: {
+          "@type": "Answer",
+          text: answer,
+        },
+      },
+    ],
+  };
+}
+
 export function breadcrumb(items: { name: string; path: string }[]): Json {
   return {
     "@type": "BreadcrumbList",

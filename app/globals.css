@@ -223,6 +223,21 @@ h3 { font-size: 1.05rem; margin: 1.2rem 0 0.4rem; }
 .link-list { padding-left: 1.1rem; }
 .link-list li { margin: 0.25rem 0; }
 
+.helpful {
+  margin: 2.4rem 0 0;
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+.helpful button {
+  font: inherit;
+  color: var(--link);
+  background: none;
+  border: 0;
+  padding: 0;
+  cursor: pointer;
+  text-decoration: underline;
+}
+
 .page-list { columns: 1; }
 @media (min-width: 800px) {
   .page-list { columns: 2; }

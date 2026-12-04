@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-04",
+    "summary": "Agent-readable copies of the dataset: llms.txt lists every agent, question, and comparison page plus the JSON export. /data/agents.json publishes every fact with its value, source, and checked-on date. Pages include schema.org data for the site, each agent, and each question. robots.txt allows crawlers, including AI crawlers, and the sitemap lists every page.",
+    "links": [
+      {
+        "label": "llms.txt",
+        "url": "https://agent-compare-three.vercel.app/llms.txt"
+      },
+      {
+        "label": "agents.json",
+        "url": "https://agent-compare-three.vercel.app/data/agents.json"
+      }
+    ]
+  },
+  {
     "date": "2026-12-03",
     "summary": "OpenAI's 2 December 2026 announcement includes dots with ChatGPT Plus, Pro, and Business, with temporarily extended usage. Plus is rolling out gradually to users aged 18 and older in supported regions, including the EEA, the UK, and Switzerland. Dots are available globally on Plus, Pro, Business Standard, and Business Premium, and are enabled by default on ChatGPT Enterprise. Enterprise teams can try dots at no additional charge through 13 January 2027, with billing from 14 January 2027. No numeric Plus daily limit is published.",
     "links": [

@@ -26,6 +26,8 @@ export function Footer() {
         {" · "}
         <a href="/llms-full.txt">llms-full.txt</a>
         {" · "}
+        <a href="/data/agents.json">agents.json</a>
+        {" · "}
         <a href="/about">about</a>
       </p>
     </footer>

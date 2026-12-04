@@ -1,27 +1,53 @@
 import { aliasFacts, columnsFor, identitySlots } from "./columns";
 import { displayName, latestCheckedOn, slugFor, agents } from "./data";
 import { present, stringLeaves } from "./focus";
-import { indexableRoutes, questions } from "./routes";
+import { indexableRoutes } from "./routes";
 import { CATEGORY, SITE_NAME, SITE_URL } from "./site";
 import type { Agent, Fact } from "./types";
 
-function link(path: string, label: string): string {
-  return `- [${label}](${SITE_URL}${path})`;
+function link(path: string, label: string, detail?: string): string {
+  const line = `- [${label}](${SITE_URL}${path})`;
+  return detail ? `${line}: ${detail}` : line;
+}
+
+function pageTitle(title: string): string {
+  const suffix = ` — ${SITE_NAME}`;
+  return title.endsWith(suffix) ? title.slice(0, -suffix.length) : title;
 }
 
 export function llmsIndex(): string {
+  const routes = indexableRoutes();
+  const section = (kind: "question" | "agent" | "vs") =>
+    routes.filter((route) => route.kind === kind).map((route) => link(route.path, pageTitle(route.title)));
   const lines = [
     `# ${SITE_NAME}`,
     "",
-    `> sourced comparison of ${CATEGORY}. every claim has a source and a checked-on date. no rankings. no paid placement.`,
+    `> sourced comparison for people and agents choosing a personal AI agent. every claim has a source and a checked-on date. no rankings. no paid placement.`,
+    "",
+    `${SITE_NAME} is for a person choosing among ${CATEGORY}, and for an agent making that choice for them. the pages and the JSON below are generated from the same dataset.`,
     "",
     `last checked ${latestCheckedOn()}.`,
     "",
-    "## pages",
-    ...indexableRoutes().map((route) => link(route.path, route.title)),
-    "",
     "## questions",
-    ...questions().map((question) => link(`/questions/${question.slug}`, question.title)),
+    ...section("question"),
+    "",
+    "## agents",
+    ...section("agent"),
+    "",
+    "## comparisons",
+    ...section("vs"),
+    "",
+    "## data",
+    link(
+      "/data/agents.json",
+      "agents.json",
+      "every fact with value, source, and checked_on, plus generated_at and the site URL",
+    ),
+    link("/llms-full.txt", "llms-full.txt", "full sourced record as text"),
+    "",
+    "## site",
+    link("/", SITE_NAME),
+    link("/about", "about"),
     "",
   ];
   return `${lines.join("\n")}\n`;
@@ -64,6 +90,8 @@ export function llmsFull(): string {
     `# ${SITE_NAME}`,
     "",
     "full sourced record. a line without a source is not a claim. unverified means the dataset has no value for that product.",
+    "",
+    `machine-readable JSON: ${SITE_URL}/data/agents.json`,
     "",
     ...agents.flatMap((agent) => agentText(agent)),
   ];
