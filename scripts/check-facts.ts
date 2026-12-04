@@ -1,12 +1,18 @@
 import { readdirSync, readFileSync, statSync } from "node:fs";
 import { join } from "node:path";
+import robots from "../app/robots";
+import sitemap from "../app/sitemap";
 import { columnBullets } from "../lib/bullets";
 import { aliasFacts, columnsFor, identitySlots, renderedFacts } from "../lib/columns";
-import { agents, isFact, latestCheckedOn, walkFacts, displayName, slugFor } from "../lib/data";
+import { agents, changelog, isFact, latestCheckedOn, walkFacts, displayName, slugFor } from "../lib/data";
+import { publicDataset } from "../lib/export";
 import { present, stringLeaves } from "../lib/focus";
+import { faqPage, softwareApplication, websiteNode } from "../lib/jsonld";
 import { allLeadEntries, leadFor } from "../lib/leads";
+import { llmsIndex } from "../lib/llms";
 import { indexableRoutes, pairsFor, questions, shouldIndex } from "../lib/routes";
-import { KEEPER_NOTE } from "../lib/site";
+import { interpretSignal } from "../lib/signals";
+import { KEEPER_NOTE, SITE_URL } from "../lib/site";
 import type { Fact } from "../lib/types";
 
 const errors: string[] = [];
@@ -159,10 +165,15 @@ const source = [
   "lib",
   "scripts",
 ].flatMap((dir) => readTree(dir));
+const faqAllowed = new Set([
+  "scripts/check-facts.ts",
+  "lib/jsonld.ts",
+  "app/questions/[slug]/page.tsx",
+]);
 for (const file of source) {
   if (!/\.(ts|tsx)$/.test(file)) continue;
   const text = readFileSync(file, "utf8");
-  if (file !== "scripts/check-facts.ts" && text.includes("FAQPage")) fail(`${file} uses FAQPage`);
+  if (!faqAllowed.has(file) && text.includes("FAQPage")) fail(`${file} uses FAQPage`);
   if (/40\/400|40 messages\/month|400 messages\/month/.test(text)) fail(`${file} hardcodes a retired quota`);
 }
 
@@ -206,6 +217,167 @@ for (const agent of agents) {
       }
     }
   }
+}
+
+if (websiteNode()["@type"] !== "WebSite") fail("hub JSON-LD is missing WebSite");
+const homeSource = readFileSync("app/page.tsx", "utf8");
+const purposeAt = homeSource.indexOf('<p className="lede">{HOME_INTRO}</p>');
+const questionsAt = homeSource.indexOf('id="questions"');
+const comparisonsAt = homeSource.indexOf('id="comparisons"');
+if (!(purposeAt >= 0 && purposeAt < questionsAt && questionsAt < comparisonsAt)) {
+  fail("hub must keep the purpose line, then questions, then comparisons");
+}
+if (/overflow(?:-x|-y)?\s*:\s*(?:auto|scroll)/.test(readFileSync("app/globals.css", "utf8"))) {
+  fail("a table must not scroll inside its own box");
+}
+
+const llms = llmsIndex();
+for (const route of indexableRoutes()) {
+  if (route.kind !== "agent" && route.kind !== "question" && route.kind !== "vs") continue;
+  if (!llms.includes(`${SITE_URL}${route.path}`)) fail(`llms.txt missing ${route.path}`);
+}
+if (!llms.includes(`${SITE_URL}/data/agents.json`)) fail("llms.txt missing the JSON export");
+if (!llms.toLowerCase().includes("people and agents")) fail("llms.txt does not say who it is for");
+
+const exported = publicDataset("2026-12-04T00:00:00.000Z");
+if (exported.generated_at !== "2026-12-04T00:00:00.000Z") fail("export generated_at");
+if (exported.site !== SITE_URL) fail("export site url");
+if (exported.agents.length !== agents.length) fail("export agent count");
+for (const agent of agents) {
+  const copy = exported.agents.find((item) => item.id === agent.id);
+  if (!copy) {
+    fail(`export missing ${agent.id}`);
+    continue;
+  }
+  if (copy.slug !== slugFor(agent) || copy.url !== `${SITE_URL}/agents/${slugFor(agent)}`) {
+    fail(`export url for ${agent.id}`);
+  }
+  const wanted = walkFacts(agent, agent.id);
+  const got = new Map(walkFacts(copy, agent.id).map((item) => [item.path, item.fact]));
+  if (wanted.length !== got.size) fail(`export fact count for ${agent.id}`);
+  for (const item of wanted) {
+    const fact = got.get(item.path);
+    if (!fact) {
+      fail(`export missing ${item.path}`);
+      continue;
+    }
+    if (JSON.stringify(fact.value) !== JSON.stringify(item.fact.value)) fail(`export value ${item.path}`);
+    const source = typeof item.fact.source === "string" ? item.fact.source : null;
+    if (fact.source !== source) fail(`export source ${item.path}`);
+    if (fact.checked_on !== item.fact.checked_on) fail(`export checked_on ${item.path}`);
+  }
+  const appNode = softwareApplication(agent);
+  if (appNode["@type"] !== "SoftwareApplication") fail(`agent JSON-LD ${agent.id}`);
+  if ("aggregateRating" in appNode || "review" in appNode) fail(`invented rating on ${agent.id}`);
+  const rawOffers = appNode.offers;
+  const offers = rawOffers == null ? [] : Array.isArray(rawOffers) ? rawOffers : [rawOffers];
+  const plans = JSON.stringify(agent.plans ?? []);
+  for (const offer of offers) {
+    if (!offer || typeof offer !== "object") {
+      fail(`bad offer on ${agent.id}`);
+      continue;
+    }
+    const record = offer as Record<string, unknown>;
+    if (record["@type"] !== "Offer") fail(`offer type on ${agent.id}`);
+    if (typeof record.price !== "string" || !plans.includes(record.price)) fail(`offer price not sourced on ${agent.id}`);
+    if (record.priceCurrency !== "USD") fail(`offer currency on ${agent.id}`);
+    if (typeof record.url !== "string" || !plans.includes(record.url)) fail(`offer url not sourced on ${agent.id}`);
+  }
+}
+
+for (const question of questions()) {
+  const lead = leadFor("questions", question.slug);
+  if (!lead) continue;
+  const node = faqPage(question.title, lead, `/questions/${question.slug}`);
+  const main = node.mainEntity;
+  const first = Array.isArray(main) ? main[0] : null;
+  if (!first || typeof first !== "object") {
+    fail(`FAQ missing on ${question.slug}`);
+    continue;
+  }
+  const record = first as { name?: unknown; acceptedAnswer?: { text?: unknown } };
+  if (record.name !== question.title || record.acceptedAnswer?.text !== lead) {
+    fail(`FAQ answer is not the question lead: ${question.slug}`);
+  }
+}
+if (!readFileSync("app/questions/[slug]/page.tsx", "utf8").includes("faqPage(")) {
+  fail("question pages must emit FAQPage JSON-LD");
+}
+if (!readFileSync("app/agents/[slug]/page.tsx", "utf8").includes("softwareApplication(")) {
+  fail("agent pages must emit SoftwareApplication JSON-LD");
+}
+
+const robot = robots();
+const rules = Array.isArray(robot.rules) ? robot.rules : [robot.rules];
+function allowsRoot(allow: string | string[] | undefined): boolean {
+  return allow === "/" || (Array.isArray(allow) && allow.includes("/"));
+}
+const everyone = rules.find((rule) => rule.userAgent === "*");
+if (!everyone || !allowsRoot(everyone.allow)) fail("robots.txt must allow every crawler");
+const named = rules.flatMap((rule) => (Array.isArray(rule.userAgent) ? rule.userAgent : [rule.userAgent ?? ""]));
+for (const bot of ["GPTBot", "ClaudeBot", "Google-Extended", "PerplexityBot"]) {
+  if (!named.includes(bot)) fail(`robots.txt does not name ${bot}`);
+}
+const aiRule = rules.find((rule) => (Array.isArray(rule.userAgent) ? rule.userAgent : [rule.userAgent]).includes("GPTBot"));
+if (!aiRule || !allowsRoot(aiRule.allow)) fail("robots.txt must allow AI crawlers");
+if (robot.sitemap !== `${SITE_URL}/sitemap.xml`) fail("robots.txt sitemap");
+
+const urls = new Set(sitemap().map((item) => item.url));
+for (const route of indexableRoutes()) {
+  if (!urls.has(`${SITE_URL}${route.path}`)) fail(`sitemap missing ${route.path}`);
+}
+for (const path of ["/llms.txt", "/llms-full.txt", "/data/agents.json"]) {
+  if (!urls.has(`${SITE_URL}${path}`)) fail(`sitemap missing ${path}`);
+}
+
+const stamp = new Date("2026-12-04T00:00:00.000Z");
+const yes = interpretSignal({ type: "feedback", path: "/questions/cost", helpful: true }, stamp);
+const no = interpretSignal({ type: "feedback", path: "/agents/openai-dots", helpful: false }, stamp);
+const outbound = interpretSignal(
+  { type: "outbound", path: "/vs/openai-dots-vs-claude-duet", href: "https://chatgpt.com/pricing/" },
+  stamp,
+);
+if (!yes.ok || JSON.stringify(yes.event) !== '{"type":"feedback","path":"/questions/cost","helpful":true,"ts":"2026-12-04T00:00:00.000Z"}') {
+  fail("feedback yes log shape");
+}
+if (!no.ok || no.event.type !== "feedback" || no.event.helpful !== false) fail("feedback no");
+if (!outbound.ok || outbound.event.type !== "outbound" || outbound.event.href !== "https://chatgpt.com/pricing/") {
+  fail("outbound log shape");
+}
+const stripped = interpretSignal(
+  { type: "feedback", path: "/questions/cost", helpful: true, ip: "203.0.113.5", cookie: "session" },
+  stamp,
+);
+if (!stripped.ok || "ip" in stripped.event || "cookie" in stripped.event) fail("signal kept a personal field");
+for (const input of [
+  null,
+  {},
+  { type: "feedback", path: "/questions/cost", helpful: "yes" },
+  { type: "feedback", path: "/about", helpful: true },
+  { type: "feedback", path: "/questions/missing", helpful: true },
+  { type: "outbound", path: "/questions/cost", href: "http://insecure.example/a" },
+  { type: "outbound", path: "/questions/cost", href: "javascript:alert(1)" },
+  { type: "outbound", path: "/questions/cost", href: SITE_URL },
+  { type: "outbound", path: "/nope", href: "https://example.com/" },
+]) {
+  if (interpretSignal(input, stamp).ok) fail(`signal accepted ${JSON.stringify(input)}`);
+}
+const feedbackRoute = readFileSync("app/api/feedback/route.ts", "utf8");
+if (!feedbackRoute.includes("console.log(JSON.stringify(result.event))")) fail("feedback route must log one JSON line");
+if (/headers\.get|x-forwarded-for|request\.ip|cookies\(/.test(feedbackRoute)) {
+  fail("feedback route reads an ip or a cookie");
+}
+for (const file of ["app/questions/[slug]/page.tsx", "app/agents/[slug]/page.tsx", "app/vs/[pair]/page.tsx"]) {
+  if (!readFileSync(file, "utf8").includes("<PageSignals")) fail(`${file} missing did-this-help`);
+}
+
+const valueLog = readFileSync("data/value-log.md", "utf8").toLowerCase();
+for (const part of ["reach", "usefulness", "demand", "standing"]) {
+  if (!valueLog.includes(part)) fail(`value log missing ${part}`);
+}
+if (!valueLog.includes("2026-12-04") || !valueLog.includes("no access")) fail("value log missing the baseline entry");
+if (!changelog.some((entry) => entry.date === "2026-12-04" && /llms\.txt/i.test(entry.summary))) {
+  fail("changelog missing the 2026-12-04 agent-readable entry");
 }
 
 if (errors.length) {

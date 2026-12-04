@@ -38,3 +38,14 @@ npm run build
 ```
 
 `NEXT_PUBLIC_SITE_URL` defaults to `https://agent-compare-three.vercel.app`.
+
+## logs
+
+question, agent, and comparison pages send "did this help?" and outbound vendor or source clicks with `navigator.sendBeacon` to `POST /api/feedback`. the handler checks the page path and the yes/no (or the outbound https url) and writes one line to stdout. it does not set a cookie or record an ip address.
+
+```json
+{"type":"feedback","path":"/questions/cost","helpful":true,"ts":"2026-12-04T00:00:00.000Z"}
+{"type":"outbound","path":"/agents/openai-dots","href":"https://chatgpt.com/","ts":"2026-12-04T00:00:00.000Z"}
+```
+
+on Vercel, open the agent-compare project, then Logs, and filter runtime logs for `"type":"feedback"` or `"type":"outbound"`.

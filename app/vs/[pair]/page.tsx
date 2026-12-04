@@ -2,6 +2,7 @@ import { notFound } from "next/navigation";
 import { Breadcrumbs, Checked } from "../../../components/Chrome";
 import { Lead } from "../../../components/Facts";
 import { JsonLd } from "../../../components/JsonLd";
+import { PageSignals } from "../../../components/PageSignals";
 import { VersusTable } from "../../../components/Tables";
 import { displayName } from "../../../lib/data";
 import { breadcrumb, graph, webPage } from "../../../lib/jsonld";
@@ -55,6 +56,7 @@ export default async function VersusPage({ params }: { params: Promise<{ pair: s
       <Lead text={lead} />
       <Checked />
       <VersusTable a={pair.a} b={pair.b} />
+      <PageSignals path={path} />
     </>
   );
 }

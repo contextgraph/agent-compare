@@ -2,6 +2,7 @@ import { notFound } from "next/navigation";
 import { Breadcrumbs, Checked } from "../../../components/Chrome";
 import { FactCell, Lead } from "../../../components/Facts";
 import { JsonLd } from "../../../components/JsonLd";
+import { PageSignals } from "../../../components/PageSignals";
 import { aliasFacts, groupsFor, identitySlots } from "../../../lib/columns";
 import { agents, displayName, fullName, isKeeperRow, latestCheckedOn, relatedLabel, slugFor } from "../../../lib/data";
 import { alternateNames, breadcrumb, graph, softwareApplication, webPage } from "../../../lib/jsonld";
@@ -112,6 +113,7 @@ export default async function AgentPage({ params }: { params: Promise<{ slug: st
             </li>
           ))}
       </ul>
+      <PageSignals path={path} />
     </>
   );
 }

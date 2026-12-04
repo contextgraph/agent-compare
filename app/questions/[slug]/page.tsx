@@ -2,10 +2,11 @@ import { notFound } from "next/navigation";
 import { Breadcrumbs, Checked } from "../../../components/Chrome";
 import { Lead } from "../../../components/Facts";
 import { JsonLd } from "../../../components/JsonLd";
+import { PageSignals } from "../../../components/PageSignals";
 import { CompareTable } from "../../../components/Tables";
 import { columnById } from "../../../lib/columns";
 import { agents, latestCheckedOn } from "../../../lib/data";
-import { breadcrumb, graph, webPage } from "../../../lib/jsonld";
+import { breadcrumb, faqPage, graph, webPage } from "../../../lib/jsonld";
 import { leadFor } from "../../../lib/leads";
 import { pageMeta } from "../../../lib/meta";
 import { questions } from "../../../lib/routes";
@@ -47,6 +48,7 @@ export default async function QuestionPage({ params }: { params: Promise<{ slug:
             { name: SITE_NAME, path: "/" },
             { name: question.title, path },
           ]),
+          faqPage(question.title, lead, path),
         ])}
       />
       <Breadcrumbs items={[{ href: "/", label: SITE_NAME }, { label: question.title }]} />
@@ -55,8 +57,9 @@ export default async function QuestionPage({ params }: { params: Promise<{ slug:
       <Checked />
       <CompareTable id={`diff-${slug}`} list={agents} columns={columns} caption={question.title} />
       <p>
-        <a href="/#comparison">full comparison</a>
+        <a href="/#comparisons">full comparison</a>
       </p>
+      <PageSignals path={path} />
     </>
   );
 }
