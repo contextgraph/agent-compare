@@ -66,6 +66,18 @@ Because Meta official pages do show a personal agent that can act across email, 
 - ai.meta.com/muse/ and ai.meta.com/muse/productivity/ returned no extractable body when fetched; muse.ai and Meta Help Center pages were used instead.
 - Server-side retention period after account deletion: not stated on the pages fetched today.
 
+## Re-check on 2026-12-07
+
+Fetched source pages were compared with the stored claims. Where the page still supported the claim, `checked_on` was set to 2026-12-07. Where the page said something different, the value was updated and dated in `changelog.json`. These items were not updated:
+
+- Business Standard's 17 June 2026 Sensor Tower write-up returned HTTP 403 on 2026-12-07. The three usage facts sourced to that URL (ChatGPT 1.11 billion, Claude 245 million, Gemini 662 million, all as of May 2026) were left as stored and their `checked_on` dates were not moved.
+- The Operator alias still points at `https://help.openai.com/en/articles/11752874-chatgpt-agent`. That URL now redirects to the ChatGPT Work and Codex article, which says ChatGPT agent mode is no longer available and does not mention Operator. The stored Operator sentence was left in place and its `checked_on` was not moved.
+- Enterprise dot prices of $50, $200, and $500 per full paid month were on the Enterprise dots pricing article on 23 November 2026. The same article, fetched on 2026-12-07, states no fee through 13 January 2027 and billing from 14 January 2027, and it does not publish those dollar amounts. They were removed from the confirmed values. Getting-started help now says eligible Enterprise workspaces pay through flat rates mapped to the type of work, without a dollar amount.
+- The US Google AI subscriptions page fetched on 2026-12-07 does not say Ultra has "first access to advanced features like Tasks in Gemini (in select countries)." The comparison table lists Tasks in Gemini on Free through Ultra. That sentence was replaced.
+- The docs pricing table labels Plus included usage "Base." The marketing pricing table at x.ai/pricing labels that Plus column "Basic." The stored Plus fact keeps Base, from the docs page, and the note records the other label.
+- No primary OpenAI source for a count of dots running was added. A figure of about 1 million dots was not entered.
+- Null-price fields (ChatGPT Go, ChatGPT Business and Enterprise seat price, Claude Free overage, Grok Bot Enterprise price and overage) were still not on the fetched pages. Their `checked_on` dates were not moved.
+
 ## Pages that were thin, redirected, or incomplete
 - `https://chatgpt.com/pricing/` rendered plan names and feature comparison but Go, Business, and Enterprise dollar amounts were still missing from the page (Plus $20 and Pro $100/$200/$500 remain confirmed from official help articles). `https://openai.com/business/pricing/` also omits a Business per-seat dollar amount and lists Enterprise as custom pricing. A plain HTTP fetch of `https://x.ai/pricing` returned HTTP 403; a second fetch returned the plan cards, and those prices matched the docs page.
 - `https://ai.meta.com/muse/` returned empty extractable content.
