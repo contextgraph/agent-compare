@@ -1,5 +1,23 @@
 [
   {
+    "date": "2026-12-07",
+    "summary": "A re-check of the cited pages updated claims that no longer match. ChatGPT Pro tiers now include Ultrafast for GPT-6.2 Sol in Codex on Pro 200. The Enterprise dots pricing article no longer lists $50, $200, or $500, and getting-started help says Enterprise dots use flat rates mapped to the type of work, with no fee through 13 January 2027 and billing from 14 January 2027. The Gemini productivity page says Tasks in Gemini are free of charge in 190 countries and territories, excluding the EEA, Switzerland, the UK, and Nigeria, and the US subscriptions page names Gemini 4 Hydrogen, Neon, and Carbon. Company-reported figures added the same day: ChatGPT has more than 100 million paying subscribers, including consumer and business, and Anthropic's Form S-1/A states approximately 40 million customers each under $100,000 of trailing revenue, which is not an active-user count. A new question page lists what each maker says its agent is for, day to day.",
+    "links": [
+      {
+        "label": "what is each personal agent for, day to day?",
+        "url": "https://agent-compare-three.vercel.app/questions/use-cases"
+      },
+      {
+        "label": "Bringing dots to more people in ChatGPT",
+        "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/"
+      },
+      {
+        "label": "Gemini productivity",
+        "url": "https://gemini.google/overview/productivity/"
+      }
+    ]
+  },
+  {
     "date": "2026-12-04",
     "summary": "Agent-readable copies of the dataset: llms.txt lists every agent, question, and comparison page plus the JSON export. /data/agents.json publishes every fact with its value, source, and checked-on date. Pages include schema.org data for the site, each agent, and each question. robots.txt allows crawlers, including AI crawlers, and the sitemap lists every page.",
     "links": [

@@ -35,6 +35,11 @@ const QUESTIONS: Question[] = [
     columnIds: ["usage"],
   },
   {
+    slug: "use-cases",
+    title: "what is each personal agent for, day to day?",
+    columnIds: ["use_cases"],
+  },
+  {
     slug: "email-and-calendar",
     title: "which personal agents can act in email and calendar?",
     columnIds: ["accounts_apps.email", "accounts_apps.calendar"],

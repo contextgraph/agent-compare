@@ -43,6 +43,7 @@ const SKIP_KEYS = new Set([
   "plans",
   "usage_limits",
   "usage",
+  "use_cases",
   "accounts_apps",
   "privacy",
   ...SIMPLE.map(([key]) => key),
@@ -80,6 +81,14 @@ function usageSlots(agent: Agent): Slot[] {
         ? "company-reported"
         : "usage";
     return [{ label, fact: item, plain: true }];
+  });
+}
+
+function useCaseSlots(agent: Agent): Slot[] {
+  if (!Array.isArray(agent.use_cases)) return [];
+  return agent.use_cases.flatMap((item) => {
+    if (!isFact(item)) return [];
+    return [{ label: "maker says", fact: item, plain: true }];
   });
 }
 
@@ -121,6 +130,11 @@ export function columnsFor(list: Agent[] = agents): Column[] {
       id: "usage",
       label: "people using it",
       slots: usageSlots,
+    },
+    {
+      id: "use_cases",
+      label: "what the maker says it's for",
+      slots: useCaseSlots,
     },
   ];
   for (const key of ordered(objectKeys(list, "accounts_apps"), ACCOUNT_ORDER)) {
@@ -189,6 +203,10 @@ export function groupsFor(list: Agent[] = agents): Group[] {
   if (price.length) groups.push({ id: "price", title: "price and limits", columns: price });
   const usage = take(["usage"]);
   if (usage.length) groups.push({ id: "usage", title: "how many people use it", columns: usage });
+  const useCases = take(["use_cases"]);
+  if (useCases.length) {
+    groups.push({ id: "use_cases", title: "what the maker says it's for", columns: useCases });
+  }
   const accounts = take(columns.filter((column) => column.id.startsWith("accounts_apps.")).map((column) => column.id));
   if (accounts.length) {
     groups.push({ id: "accounts", title: "accounts and apps it can act in", columns: accounts });
