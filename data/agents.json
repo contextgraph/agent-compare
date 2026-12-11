@@ -432,8 +432,8 @@
     "name": {
       "value": "Claude (Cowork and Claude Duet)",
       "source": "https://claude.com/product/claude-duet",
-      "checked_on": "2026-12-07",
-      "note": "Two current official surfaces. Claude Cowork is the knowledge-work agent, now being merged into Claude (https://claude.com/product/cowork and https://claude.com/resources/articles/cowork-is-now-claude). Claude Duet is a research-preview proactive personal agent, available via waitlist to Pro, Max, and Ultra subscribers in the US, India, Indonesia, Brazil, and Japan as a standalone app on iOS, Android, and claude.ai. Claude in Chrome, connectors, and computer use are official features used with Claude/Cowork, not the product name of the personal agent."
+      "checked_on": "2026-12-11",
+      "note": "Two current official surfaces. Claude Cowork is the knowledge-work agent, now being merged into Claude (https://claude.com/product/cowork and https://claude.com/resources/articles/cowork-is-now-claude). Claude Duet is out of research preview, with no waitlist. It is available on iOS, Android, Mac, and the web to Pro, Max, Ultra, and Team subscribers, except in the EEA, the UK, and Switzerland (https://claude.com/changelog/claude-duet-out-of-research-preview, checked on 2026-12-11). Claude in Chrome, connectors, and computer use are official features used with Claude/Cowork, not the product name of the personal agent."
     },
     "aliases": [
       {
@@ -442,9 +442,9 @@
         "checked_on": "2026-12-07"
       },
       {
-        "value": "Claude Duet (current official research-preview proactive personal agent)",
-        "source": "https://claude.com/product/claude-duet",
-        "checked_on": "2026-12-07",
+        "value": "Claude Duet (current official proactive personal agent, out of research preview)",
+        "source": "https://claude.com/changelog/claude-duet-out-of-research-preview",
+        "checked_on": "2026-12-11",
         "note": "Announced in Claude release notes dated 21 October 2026: https://support.claude.com/en/articles/12138966-release-notes"
       },
       {
@@ -475,9 +475,9 @@
       "checked_on": "2026-12-07"
     },
     "type": {
-      "value": "Official Claude surfaces for personal and knowledge work: Claude Cowork (knowledge-work agent, now being unified with chat) plus optional Claude in Chrome and on-device computer use; and Claude Duet, a research-preview proactive personal agent with its own cloud computer that keeps working after you close the app.",
-      "source": "https://claude.com/product/claude-duet",
-      "checked_on": "2026-12-07",
+      "value": "Official Claude surfaces for personal and knowledge work: Claude Cowork (knowledge-work agent, now being unified with chat) plus optional Claude in Chrome and on-device computer use; and Claude Duet, a proactive personal agent that is out of research preview, with its own cloud computer that keeps working after you close the app.",
+      "source": "https://claude.com/changelog/claude-duet-out-of-research-preview",
+      "checked_on": "2026-12-11",
       "note": "Cowork and Chrome/computer-use descriptions remain as documented on https://claude.com/product/cowork and https://support.claude.com/en/articles/12012173-get-started-with-claude-in-chrome."
     },
     "plans": [
@@ -504,10 +504,10 @@
           "checked_on": "2026-12-07"
         },
         "included": {
-          "value": "Limited usage every 5 hours and every week. Chat on web, desktop, and mobile; search the web, create files, and run code; memory; connectors; Artifacts; Claude Design, Slides, and Docs. The feature comparison table lists Claude Code as No on Free. Claude in Chrome and computer use are documented as available on paid plans, not Free. Official Claude Duet pages say the research preview is for Pro, Max, and Ultra plans in the US, India, Indonesia, Brazil, and Japan, not Free.",
+          "value": "Limited usage every 5 hours and every week. Chat on web, desktop, and mobile; search the web, create files, and run code; memory; connectors; Artifacts; Claude Design, Slides, and Docs. The feature comparison table lists Claude Code as No on Free. Claude in Chrome and computer use are documented as available on paid plans, not Free. Official Claude Duet pages say it is out of research preview, with no waitlist, on Pro, Max, Ultra, and Team plans, not Free. Help says a Free plan does not include it, and that access depends on the country the paid plan is billed in: it lists 153 countries and says plans billed in the UK, Switzerland, or the EEA do not have it yet.",
           "source": "https://support.claude.com/en/articles/17631495-get-started-with-claude-duet",
-          "checked_on": "2026-12-07",
-          "note": "Duet eligibility from https://support.claude.com/en/articles/17631495-get-started-with-claude-duet. Other included items from https://claude.com/pricing."
+          "checked_on": "2026-12-11",
+          "note": "Duet plan and country eligibility from https://support.claude.com/en/articles/17631495-get-started-with-claude-duet and https://claude.com/changelog/claude-duet-out-of-research-preview, checked on 2026-12-11. Other included items from https://claude.com/pricing."
         },
         "overage": {
           "value": null,
@@ -543,10 +543,10 @@
           "checked_on": "2026-12-07"
         },
         "included": {
-          "value": "Everything in Free, plus more usage than Free every 5 hours and every week; Claude Code; hand off and schedule tasks; more Claude models; Claude in Chrome and Microsoft 365. Claude in Chrome, Cowork, and computer use are available on Pro. Computer use may already have the enable toggle on for some Pro accounts; first app use still requires confirmation. Claude Duet is included with Pro during the research preview in the US, India, Indonesia, Brazil, and Japan at no extra cost, via waitlist; it uses the same plan usage limits as the rest of Claude.",
+          "value": "Everything in Free, plus more usage than Free every 5 hours and every week; Claude Code; hand off and schedule tasks; more Claude models; Claude in Chrome and Microsoft 365. Claude in Chrome, Cowork, and computer use are available on Pro. Computer use may already have the enable toggle on for some Pro accounts; first app use still requires confirmation. Claude Duet is included with Pro at no extra cost, with no waitlist, except where the paid plan is billed in the EEA, the UK, or Switzerland. It runs on Claude Opus 5.5 by default, and on Pro you cannot choose a different model. It uses the same plan usage limits as Claude and Claude Code.",
           "source": "https://support.claude.com/en/articles/17631495-get-started-with-claude-duet",
-          "checked_on": "2026-12-07",
-          "note": "Duet inclusion and waitlist from https://support.claude.com/en/articles/17631495-get-started-with-claude-duet and https://claude.com/product/claude-duet. Other plan features from https://claude.com/pricing."
+          "checked_on": "2026-12-11",
+          "note": "Duet inclusion, regions, Opus 5.5 default, and same usage limits from https://claude.com/changelog/claude-duet-out-of-research-preview, https://claude.com/resources/articles/claude-duet-waitlist-lifted, and https://support.claude.com/en/articles/17631495-get-started-with-claude-duet, checked on 2026-12-11. Other plan features from https://claude.com/pricing."
         },
         "overage": {
           "value": "Pro includes the option of usage credits (feature table: Usage credits Yes; Fable paid with usage credits). Exact credit-pack prices were not extracted from the fetched pricing page.",
@@ -577,10 +577,10 @@
           "checked_on": "2026-12-07"
         },
         "included": {
-          "value": "Everything in Pro, plus 5x Pro usage every 5 hours and every week; Fable included up to half the weekly limit; $100 a month in API credits; early access; priority access at high traffic times. Claude Duet is included with Max during the research preview in the US, India, Indonesia, Brazil, and Japan at no extra cost, via waitlist; it uses the same plan usage limits as the rest of Claude.",
+          "value": "Everything in Pro, plus 5x Pro usage every 5 hours and every week; Fable included up to half the weekly limit; $100 a month in API credits; early access; priority access at high traffic times. Claude Duet is included with Max at no extra cost, with no waitlist, except where the paid plan is billed in the EEA, the UK, or Switzerland. It runs on Claude Opus 5.5 by default, and on Max you can switch to Claude Fable 5.2 or choose an effort level. It uses the same plan usage limits as Claude and Claude Code.",
           "source": "https://support.claude.com/en/articles/17631495-get-started-with-claude-duet",
-          "checked_on": "2026-12-07",
-          "note": "Duet inclusion and waitlist from https://support.claude.com/en/articles/17631495-get-started-with-claude-duet and https://claude.com/product/claude-duet. Other plan features from https://claude.com/pricing."
+          "checked_on": "2026-12-11",
+          "note": "Duet inclusion, regions, Opus 5.5 default, Fable switch, and same usage limits from https://claude.com/changelog/claude-duet-out-of-research-preview, https://claude.com/resources/articles/claude-duet-waitlist-lifted, and https://support.claude.com/en/articles/17631495-get-started-with-claude-duet, checked on 2026-12-11. Other plan features from https://claude.com/pricing."
         },
         "overage": {
           "value": "$100 a month in API credits to build on the Claude Platform, as stated on the pricing page. Additional credit-pack prices were not extracted.",
@@ -611,10 +611,10 @@
           "checked_on": "2026-12-07"
         },
         "included": {
-          "value": "Everything in Max, plus no 5-hour limit for verified accounts, 10x Pro usage every week, and $200 a month in API credits (up from $100 on Max). Claude Duet is included with Ultra during the research preview in the US, India, Indonesia, Brazil, and Japan at no extra cost, via waitlist; it uses the same plan usage limits as the rest of Claude.",
+          "value": "Everything in Max, plus no 5-hour limit for verified accounts, 10x Pro usage every week, and $200 a month in API credits (up from $100 on Max). Claude Duet is included with Ultra at no extra cost, with no waitlist, except where the paid plan is billed in the EEA, the UK, or Switzerland. It runs on Claude Opus 5.5 by default, and on Ultra you can switch to Claude Fable 5.2 or choose an effort level. It uses the same plan usage limits as Claude and Claude Code.",
           "source": "https://support.claude.com/en/articles/17631495-get-started-with-claude-duet",
-          "checked_on": "2026-12-07",
-          "note": "Duet inclusion and waitlist from https://support.claude.com/en/articles/17631495-get-started-with-claude-duet and https://claude.com/product/claude-duet. Other plan features from https://claude.com/pricing."
+          "checked_on": "2026-12-11",
+          "note": "Duet inclusion, regions, Opus 5.5 default, Fable switch, and same usage limits from https://claude.com/changelog/claude-duet-out-of-research-preview, https://claude.com/resources/articles/claude-duet-waitlist-lifted, and https://support.claude.com/en/articles/17631495-get-started-with-claude-duet, checked on 2026-12-11. Other plan features from https://claude.com/pricing."
         },
         "overage": {
           "value": "$200 a month in API credits, as stated on the pricing page.",
@@ -648,10 +648,10 @@
           "checked_on": "2026-12-07"
         },
         "included": {
-          "value": "Larger per-session usage than Pro (Standard seats include 1.25x the Pro plan's per-session usage allowance) plus a weekly usage limit; option to purchase usage credits; admin tools; SSO, domain capture, JIT, RBAC, spend controls; enterprise search; workplace connectors; monthly API credits; everything in Pro including Claude Code and Cowork. Claude in Chrome and Cowork are available on Team. Official Claude Duet pages say Team and Enterprise plans are not included in the research preview yet.",
-          "source": "https://support.claude.com/en/articles/9266767-what-is-the-team-plan",
-          "checked_on": "2026-12-07",
-          "note": "Duet plan exclusion from https://claude.com/product/claude-duet and https://support.claude.com/en/articles/17631495-get-started-with-claude-duet."
+          "value": "Larger per-session usage than Pro (Standard seats include 1.25x the Pro plan's per-session usage allowance) plus a weekly usage limit; option to purchase usage credits; admin tools; SSO, domain capture, JIT, RBAC, spend controls; enterprise search; workplace connectors; monthly API credits; everything in Pro including Claude Code and Cowork. Claude in Chrome and Cowork are available on Team. Claude Duet is included with Team at no extra cost, with no waitlist, except in the EEA, the UK, and Switzerland. On Team plans it turns on December 17, 2026, and owners can turn it on sooner or keep it off. On a Team Standard seat you cannot choose a model; Claude Duet runs on Claude Opus 5.5. It uses the same plan usage limits as Claude and Claude Code.",
+          "source": "https://claude.com/changelog/claude-duet-out-of-research-preview",
+          "checked_on": "2026-12-11",
+          "note": "Duet Team availability, December 17 turn-on, owner control, Opus 5.5 on Standard seats, and same usage limits from https://claude.com/changelog/claude-duet-out-of-research-preview and https://support.claude.com/en/articles/17631495-get-started-with-claude-duet, checked on 2026-12-11. Other Team Standard features from https://support.claude.com/en/articles/9266767-what-is-the-team-plan."
         },
         "overage": {
           "value": "Organizations can enable usage credits so members can continue after included limits. Credit-pack prices were not stated in this article.",
@@ -685,10 +685,10 @@
           "checked_on": "2026-12-07"
         },
         "included": {
-          "value": "All Standard seat features plus significantly more usage: Premium seats include 6.25x the Pro plan's per-session usage allowance and a weekly usage limit across all models. Organizations can mix seat types. Official Claude Duet pages say Team and Enterprise plans are not included in the research preview yet.",
-          "source": "https://support.claude.com/en/articles/9266767-what-is-the-team-plan",
-          "checked_on": "2026-12-07",
-          "note": "Duet plan exclusion from https://claude.com/product/claude-duet and https://support.claude.com/en/articles/17631495-get-started-with-claude-duet."
+          "value": "All Standard seat features plus significantly more usage: Premium seats include 6.25x the Pro plan's per-session usage allowance and a weekly usage limit across all models. Organizations can mix seat types. Claude Duet is included with Team at no extra cost. On most Team Premium seats you can switch from Claude Opus 5.5 to Claude Fable 5.2 or choose an effort level. On Team plans it turns on December 17, 2026, and owners can turn it on sooner or keep it off.",
+          "source": "https://support.claude.com/en/articles/17631495-get-started-with-claude-duet",
+          "checked_on": "2026-12-11",
+          "note": "Duet Team Premium model choice and December 17 turn-on from https://support.claude.com/en/articles/17631495-get-started-with-claude-duet and https://claude.com/changelog/claude-duet-out-of-research-preview, checked on 2026-12-11. Other Premium seat features from https://support.claude.com/en/articles/9266767-what-is-the-team-plan."
         },
         "overage": {
           "value": "Usage credits can be enabled after included limits, same as Standard seats.",
@@ -719,10 +719,10 @@
           "checked_on": "2026-12-07"
         },
         "included": {
-          "value": "Claude in Chrome and Cowork in the cloud require an owner to enable them on Enterprise. Computer use is in beta on Team and Enterprise once an owner turns it on, and is rolling out gradually. Custom connectors and admin site allowlists and blocklists are documented. Official Claude Duet pages say Team and Enterprise plans are not included in the research preview yet.",
-          "source": "https://support.claude.com/en/articles/12012173-get-started-with-claude-in-chrome",
-          "checked_on": "2026-12-07",
-          "note": "Duet plan exclusion from https://claude.com/product/claude-duet and https://support.claude.com/en/articles/17631495-get-started-with-claude-duet."
+          "value": "Claude in Chrome and Cowork in the cloud require an owner to enable them on Enterprise. Computer use is in beta on Team and Enterprise once an owner turns it on, and is rolling out gradually. Custom connectors and admin site allowlists and blocklists are documented. Enterprise plans can request private beta access to Claude Duet through their account team or by contacting sales. It is not included with Enterprise the way it is included with Pro, Max, Ultra, and Team.",
+          "source": "https://claude.com/resources/articles/claude-duet-waitlist-lifted",
+          "checked_on": "2026-12-11",
+          "note": "Duet Enterprise private beta from https://claude.com/resources/articles/claude-duet-waitlist-lifted and https://support.claude.com/en/articles/17631495-get-started-with-claude-duet, checked on 2026-12-11. Chrome, Cowork, and computer-use Enterprise controls from https://support.claude.com/en/articles/12012173-get-started-with-claude-in-chrome."
         },
         "overage": {
           "value": "The seat price does not include usage. The pricing FAQ says Enterprise usage is billed at API rates and scales with the model and task. The Enterprise help article says the usage-based seat has no included token allowance and no per-seat usage limit, and that self-serve and sales-assisted plans use the same seat price. That article lists a 20-seat self-serve minimum and a 50-seat sales-assisted minimum. Itemized volume discounts are not published.",
@@ -733,17 +733,17 @@
       }
     ],
     "usage_limits": {
-      "value": "Consumer plans use 5-hour and weekly usage limits: Free is limited; Pro is 1x; Max is 5x Pro every 5 hours and every week; Ultra has no 5-hour limit for verified accounts and 10x Pro usage every week. Team Standard seats: 1.25x Pro per-session allowance plus a weekly limit. Team Premium seats: 6.25x Pro per-session allowance plus a weekly limit. Limits are per member, not pooled. Multi-step Cowork tasks use more of the plan's usage than quick questions. Exact token or task counts for Chrome or computer-use sessions are not published as a fixed number on the pages fetched today. Claude Duet, during the research preview, uses the plan's usage limits, including any five-hour session limit and weekly limits, at the same rate as chats in Claude. Background work such as the morning brief and check-ins also counts, so limits may be reached sooner than with chat alone. Official help also adds full limit resets during the preview (Pro: three; Max and Ultra: one), each refilling both the five-hour session and weekly limits when used in Settings > Usage; unused limit resets expire on 15 December 2026.",
+      "value": "Consumer plans use 5-hour and weekly usage limits: Free is limited; Pro is 1x; Max is 5x Pro every 5 hours and every week; Ultra has no 5-hour limit for verified accounts and 10x Pro usage every week. Team Standard seats: 1.25x Pro per-session allowance plus a weekly limit. Team Premium seats: 6.25x Pro per-session allowance plus a weekly limit. Limits are per member, not pooled. Multi-step Cowork tasks use more of the plan's usage than quick questions. Exact token or task counts for Chrome or computer-use sessions are not published as a fixed number on the pages fetched today. The work you do with Claude Duet uses the same limits as Claude and Claude Code, including any five-hour session limit and weekly limits. More complex tasks, such as building a financial model, can use more than a typical conversation. Proactive background work, such as the morning brief and check-ins, counts toward the weekly limit but not the five-hour limit, so the weekly limit may be reached sooner than with chat alone. If limit resets were added to an account during the research preview, each one still refills both the five-hour session and weekly limits when used in Settings > Usage; unused limit resets expire on 15 December 2026. Help no longer states how many of those resets Pro, Max, or Ultra received.",
       "source": "https://claude.com/pricing",
-      "checked_on": "2026-12-07",
-      "note": "Existing Cowork/Claude usage language keeps its original source on this field. Duet usage and limit-reset figures are from https://support.claude.com/en/articles/17631495-get-started-with-claude-duet."
+      "checked_on": "2026-12-11",
+      "note": "Existing Cowork/Claude usage language keeps its original source on this field. Duet usage limits are from https://claude.com/resources/articles/claude-duet-waitlist-lifted and https://support.claude.com/en/articles/17631495-get-started-with-claude-duet, checked on 2026-12-11. The earlier count of preview limit resets (Pro three, Max and Ultra one) is no longer on that help article."
     },
     "accounts_apps": {
       "email": {
-        "value": "Connectors let Claude access apps and services, retrieve data, and take actions. Official examples include Linear, Slack, and Google Drive, and the connectors help article points to Claude Docs setup pages for Gmail, Google Calendar, Google Drive, and Microsoft 365. Claude in Chrome has built-in knowledge for navigating Gmail, Google Calendar, Google Docs, Slack, and GitHub, with commands such as 'schedule a meeting' or 'update the doc'. Computer use prefers connectors first, such as Gmail, Google Drive, Microsoft 365, or Slack, when available. Claude Duet: official help says it can use connectors already set up in Claude, including Gmail; each morning it looks across email and calendar, can draft replies for review, and with approval can send emails from connected accounts. It does not send text messages to other people.",
+        "value": "Connectors let Claude access apps and services, retrieve data, and take actions. Official examples include Linear, Slack, and Google Drive, and the connectors help article points to Claude Docs setup pages for Gmail, Google Calendar, Google Drive, and Microsoft 365. Claude in Chrome has built-in knowledge for navigating Gmail, Google Calendar, Google Docs, Slack, and GitHub, with commands such as 'schedule a meeting' or 'update the doc'. Computer use prefers connectors first, such as Gmail, Google Drive, Microsoft 365, or Slack, when available. Claude Duet: official help says it uses connectors already set up in Claude, including Gmail, Google Calendar, Google Drive, Slack, QuickBooks, HubSpot, Docusign, and Calendly; each morning it looks across email and calendar, can draft replies for review, and with approval can send emails from connected accounts. It asks less often before starting email, calendar, and document work, and it will not always ask first when it runs a scheduled task. It does not send text messages to other people.",
         "source": "https://support.claude.com/en/articles/11176164-use-connectors-to-extend-claude-s-capabilities",
         "checked_on": "2026-12-07",
-        "note": "Duet email and calendar behavior from https://support.claude.com/en/articles/17631495-get-started-with-claude-duet. Introducing Claude Duet also lists Gmail among Marketplace connectors: https://claude.com/resources/articles/claude-duet."
+        "note": "Duet connectors, morning brief, and send-with-approval from https://support.claude.com/en/articles/17631495-get-started-with-claude-duet, checked on 2026-12-11. Fewer prompts and the scheduled-task exception from https://claude.com/resources/articles/claude-duet-waitlist-lifted and https://claude.com/changelog/claude-duet-out-of-research-preview."
       },
       "calendar": {
         "value": "Google Calendar is listed among platforms Claude in Chrome has built-in navigation knowledge for, and among connector-specific docs (Gmail, Google Calendar, Microsoft 365). Computer use lists connectors such as Gmail, Google Drive, Microsoft 365, or Slack as the preferred path before browser or screen interaction. Claude Duet: official help says each morning it looks across email and calendar and picks what most needs attention, and lists Google Calendar and Calendly among connectors it can use.",
@@ -752,16 +752,16 @@
         "note": "Duet calendar behavior from https://support.claude.com/en/articles/17631495-get-started-with-claude-duet."
       },
       "browser": {
-        "value": "Claude in Chrome can read, click, type, navigate, and fill forms in the user's Chrome browser, from the side panel or when driven from Cowork, Claude Code, or Desktop. Cowork also has a browser built into the Claude Desktop app, which is rolling out; users choose Claude in Chrome or the built-in browser in Settings > Cowork > Preferred browser. The extension is not supported on other Chromium browsers or mobile devices. Claude Duet: for sites without a connector it uses its own browser in the cloud. During the research preview, official help says you cannot watch Claude Duet work in its browser or take over the browser. The safety article says the browser runs in a dedicated cloud virtual machine, separate from the model.",
+        "value": "Claude in Chrome can read, click, type, navigate, and fill forms in the user's Chrome browser, from the side panel or when driven from Cowork, Claude Code, or Desktop. Cowork also has a browser built into the Claude Desktop app, which is rolling out; users choose Claude in Chrome or the built-in browser in Settings > Cowork > Preferred browser. The extension is not supported on other Chromium browsers or mobile devices. Claude Duet: for sites without a connector it uses its own browser in the cloud. You can watch its browser, take over at any time, and hand it back after a step such as signing or paying. In eligible countries it can sign in to sites with logins saved in 1Password. Help says you can take control when Claude asks or when the browser is open on a website, and that Claude is not watching while you are in control. The safety article says the browser runs in a dedicated cloud virtual machine, separate from the model.",
         "source": "https://support.claude.com/en/articles/12012173-get-started-with-claude-in-chrome",
         "checked_on": "2026-12-07",
-        "note": "Duet browser limits from https://support.claude.com/en/articles/17631495-get-started-with-claude-duet. VM isolation from https://claude.com/resources/articles/claude-duet-safety-privacy-and-security."
+        "note": "Duet browser watch, takeover, and 1Password sign-in from https://claude.com/resources/articles/claude-duet-waitlist-lifted and https://support.claude.com/en/articles/17631495-get-started-with-claude-duet, checked on 2026-12-11. VM isolation from https://claude.com/resources/articles/claude-duet-safety-privacy-and-security."
       },
       "files": {
-        "value": "Cowork can produce formatted documents, organize files, and use project files. The Chrome side panel can use local files, the computer, or Claude driving Chrome from another surface when Claude Desktop is open and connected. Computer use can open files and use desktop apps. Image uploads and downloads are supported in Chrome workflows. Claude Duet: larger jobs can come back as files you can review and edit (official examples: a research brief, financial model, slide deck, or dashboard) in the Make tab. Official limitations: it cannot see all of your projects or the files on your computer, and it can read your work in Claude but cannot change it.",
+        "value": "Cowork can produce formatted documents, organize files, and use project files. The Chrome side panel can use local files, the computer, or Claude driving Chrome from another surface when Claude Desktop is open and connected. Computer use can open files and use desktop apps. Image uploads and downloads are supported in Chrome workflows. Claude Duet: larger jobs can come back as files you can review and edit (official examples: a research brief, financial model, slide deck, or dashboard) in the Make tab. Official limitations: you can choose which projects it sees, and it cannot see the files on your computer except files you attach, drop in, or open with the Mac app. The Mac app can also use apps and read folders you allow. On Team and Enterprise plans, an owner must turn that on first. It can read your work in Claude. Help says it is designed to ask before it messages a session, task, or project, unless you choose to always allow it.",
         "source": "https://support.claude.com/en/articles/13345190-get-started-with-claude-cowork",
         "checked_on": "2026-12-07",
-        "note": "Duet file and local-disk limits from https://support.claude.com/en/articles/17631495-get-started-with-claude-duet."
+        "note": "Duet file, project, and Mac-app limits from https://support.claude.com/en/articles/17631495-get-started-with-claude-duet, checked on 2026-12-11."
       },
       "messaging": {
         "value": "The official connector guide example is connecting Claude to Slack to send messages. Claude in Chrome includes built-in knowledge for navigating Slack. Claude Duet: official help lists Slack among connectors, with the limitation that some connectors such as Slack work with limits in Duet. It can message you in the Duet app (text or voice). It does not make phone calls or send text messages to other people; with approval it can send emails from connected accounts.",
@@ -770,10 +770,10 @@
         "note": "Duet Slack, email, and 'no phone or SMS to other people' limits from https://support.claude.com/en/articles/17631495-get-started-with-claude-duet."
       },
       "payments": {
-        "value": "Claude Duet: official help says it works with Link (Stripe's digital wallet) and Shop Pay (Shopify's wallet) for purchases you approve. Each purchase uses a one-time card that only works for that purchase; Claude Duet is designed to ask before each purchase. Link and Shop Pay are available only in Claude Duet for now and are connected in Claude Duet, not in the connectors directory. The safety article says you approve the purchase in your Link app and your real card number is not shared with Claude Duet or the merchant. 1Password sign-in is described as coming soon. Some actions stay off-limits even with approval, including trading securities and moving money between accounts. Cowork / Claude in Chrome / computer use: fetched official pages still do not clearly document a first-party payments integration for those surfaces; computer-use help says Claude is trained to avoid typing card numbers and to check before submitting forms.",
+        "value": "Claude Duet: official help says it works with Link (Stripe's digital wallet) and Shop Pay (Shopify's wallet) for purchases you approve. Each purchase uses a one-time card that only works for that purchase; Claude Duet is designed to ask before each purchase. Link and Shop Pay are available only in Claude Duet for now and are connected in Claude Duet, not in the connectors directory. The safety article says you approve the purchase in your Link app and your real card number is not shared with Claude Duet or the merchant. In eligible countries it can sign in to sites with logins saved in 1Password, and Anthropic says a built-in password manager is planned. Link and Shop Pay are on Pro, Max, and Ultra plans in the US. Some actions stay off-limits even with approval, including trading securities and moving money between accounts. Cowork / Claude in Chrome / computer use: fetched official pages still do not clearly document a first-party payments integration for those surfaces; computer-use help says Claude is trained to avoid typing card numbers and to check before submitting forms.",
         "source": "https://support.claude.com/en/articles/17631495-get-started-with-claude-duet",
-        "checked_on": "2026-12-07",
-        "note": "Link one-time-card and real-card-number language also from https://claude.com/resources/articles/claude-duet-safety-privacy-and-security. Cowork/Chrome payments remain undocumented as a first-party integration."
+        "checked_on": "2026-12-11",
+        "note": "1Password sign-in and planned built-in password manager from https://claude.com/resources/articles/claude-duet-waitlist-lifted, checked on 2026-12-11. Link and Shop Pay plan and US limits from https://support.claude.com/en/articles/17631495-get-started-with-claude-duet. Link one-time-card and real-card-number language also from https://claude.com/resources/articles/claude-duet-safety-privacy-and-security. Cowork/Chrome payments remain undocumented as a first-party integration."
       }
     },
     "schedule_or_away": {
@@ -783,22 +783,22 @@
       "note": "Duet unattended and check-in language from https://support.claude.com/en/articles/17631495-get-started-with-claude-duet, https://claude.com/resources/articles/claude-duet, and https://claude.com/resources/articles/claude-duet-safety-privacy-and-security."
     },
     "memory": {
-      "value": "Cowork in the cloud shares the memory used in chat. By default Claude does not save topics some people consider sensitive, such as health information, unless Include sensitive topics in memory is turned on in Settings. Some information is never saved, including government ID numbers, criminal history, financial account numbers, and immigration status. Users can view, edit, and delete what Claude remembers. Consumer pricing also lists Memory as a feature on Free and paid plans. Projects can have their own files, links, instructions, and memory. Claude Duet uses your Claude account memory, skills, and connectors from the first message, and official memory help says it also uses and adds to that memory. It can search past Claude Duet chats and chats in Claude outside of projects unless you turn off Search and reference chats. Official safety article: it keeps conversation history and memory until you delete history or reset memory in the app's settings; disconnecting an app stops new access but what it already learned stays until you reset memory; deleting your account wipes everything Claude Duet has stored.",
+      "value": "Cowork in the cloud shares the memory used in chat. By default Claude does not save topics some people consider sensitive, such as health information, unless Include sensitive topics in memory is turned on in Settings. Some information is never saved, including government ID numbers, criminal history, financial account numbers, and immigration status. Users can view, edit, and delete what Claude remembers. Consumer pricing also lists Memory as a feature on Free and paid plans. Projects can have their own files, links, instructions, and memory. Claude Duet uses the memory, skills, plugins, and connected apps already in the Claude account from the first message, and official memory help says it also uses and adds to that memory. It can search past Claude Duet chats and chats in Claude outside of projects unless you turn off Search and reference chats. Official safety article: it keeps conversation history and memory until you delete history or reset memory in the app's settings; disconnecting an app stops new access but what it already learned stays until you reset memory; deleting your account wipes everything Claude Duet has stored.",
       "source": "https://support.claude.com/en/articles/14128542-let-claude-use-your-computer-in-cowork",
       "checked_on": "2026-12-07",
       "note": "Duet memory, chat search, reset, and account-deletion behavior from https://support.claude.com/en/articles/17631495-get-started-with-claude-duet, https://support.claude.com/en/articles/11817273-use-claude-s-chat-search-and-memory-to-build-on-previous-context, and https://claude.com/resources/articles/claude-duet-safety-privacy-and-security."
     },
     "approvals": {
-      "value": "The Claude in Chrome side panel starts in Automatically approve mode: Claude works continuously, reviews each action for safety, and pauses to ask when something needs approval; the chosen mode is kept for future sessions. Computer use: users are asked to confirm the first time Claude asks to use an app; each app must be approved before Claude can use it; on macOS Claude asks permission the first time a task needs the full screen in each session. Claude is trained and instructed to check with the user about actions the request does not clearly cover, such as sending a message or submitting a form, and to avoid typing passwords and card numbers. 1Password for Claude, in beta on macOS, can fill credentials after biometric approval so Claude never sees the password or one-time code. Team and Enterprise admins can restrict sites and apps. Claude Duet: official help says it is designed to show you what it is about to do and wait for approval before sending a message, making a payment, signing a document, or deleting anything. If you cannot approve right away, it finishes the rest of the task and brings the approval back later. Some actions stay off-limits even with approval, such as trading securities, moving money between accounts, or accessing someone else's account. When a site asks for a password, you type it into a separate form on your device; the model is not supposed to see it. A separate automated check runs alongside each action.",
+      "value": "The Claude in Chrome side panel starts in Automatically approve mode: Claude works continuously, reviews each action for safety, and pauses to ask when something needs approval; the chosen mode is kept for future sessions. Computer use: users are asked to confirm the first time Claude asks to use an app; each app must be approved before Claude can use it; on macOS Claude asks permission the first time a task needs the full screen in each session. Claude is trained and instructed to check with the user about actions the request does not clearly cover, such as sending a message or submitting a form, and to avoid typing passwords and card numbers. 1Password for Claude, in beta on macOS, can fill credentials after biometric approval so Claude never sees the password or one-time code. Team and Enterprise admins can restrict sites and apps. Claude Duet: it is built to check before important actions such as sending an email or making a purchase, but it will not always ask first, for example when it runs a scheduled task. It now asks about a third less often before starting email, calendar, and document work. You can set a standing rule for steps it can take without asking. It is still designed to ask before higher-risk actions such as payments and deletions, including inside a routine or a standing rule. It may make small changes without asking, such as saving an email draft or adding a calendar event with no guests. If you cannot approve right away, it finishes the rest of the task and brings the approval back later. Some actions stay off-limits even with approval, such as trading securities, moving money between accounts, or accessing someone else's account. When a site asks for a password, you type it into a separate form on your device; the model is not supposed to see it. A separate automated check runs alongside each action.",
       "source": "https://support.claude.com/en/articles/12012173-get-started-with-claude-in-chrome",
       "checked_on": "2026-12-07",
-      "note": "Duet approval, off-limits actions, and isolated password form from https://support.claude.com/en/articles/17631495-get-started-with-claude-duet and https://claude.com/resources/articles/claude-duet-safety-privacy-and-security."
+        "note": "Duet check-before-important-actions, scheduled-task exception, fewer prompts, and standing rules from https://claude.com/changelog/claude-duet-out-of-research-preview and https://claude.com/resources/articles/claude-duet-waitlist-lifted, checked on 2026-12-11. Small changes, routines, and ask-before-paying from https://support.claude.com/en/articles/17631495-get-started-with-claude-duet. Off-limits actions and isolated password form also from https://claude.com/resources/articles/claude-duet-safety-privacy-and-security."
     },
     "where_it_runs": {
-      "value": "Claude in Chrome runs in the user's Google Chrome browser on a computer, not on other Chromium browsers or mobile. Cowork sessions run remotely in the cloud and follow the Claude account across desktop, web, and mobile. Computer use runs on the user's Mac or Windows machine via Claude Desktop (macOS 14 or later required; background windows are the default on macOS 15 or later). Custom remote MCP connectors are reached from Anthropic's cloud infrastructure, not the local machine, even when using Cowork or Desktop. Claude Duet runs on its own cloud computer and, for browsing, a dedicated cloud virtual machine separate from the model. It does not require your laptop or phone to stay on. Official product and help pages: it is a standalone app on iOS and Android, and on the web at claude.ai.",
+      "value": "Claude in Chrome runs in the user's Google Chrome browser on a computer, not on other Chromium browsers or mobile. Cowork sessions run remotely in the cloud and follow the Claude account across desktop, web, and mobile. Computer use runs on the user's Mac or Windows machine via Claude Desktop (macOS 14 or later required; background windows are the default on macOS 15 or later). Custom remote MCP connectors are reached from Anthropic's cloud infrastructure, not the local machine, even when using Cowork or Desktop. Claude Duet runs on its own cloud computer and, for browsing, a dedicated cloud virtual machine separate from the model. It does not require your laptop or phone to stay on. Official pages: iOS, Android, the Mac app, and the web at claude.ai/duet. It uses the memory, skills, plugins, and connected apps already in the Claude account. It runs on Claude Opus 5.5 by default.",
       "source": "https://support.claude.com/en/articles/13345190-get-started-with-claude-cowork",
       "checked_on": "2026-12-07",
-      "note": "Duet runtime and apps from https://claude.com/product/claude-duet, https://support.claude.com/en/articles/17631495-get-started-with-claude-duet, and https://claude.com/resources/articles/claude-duet-safety-privacy-and-security."
+        "note": "Duet platforms, claude.ai/duet, account memory and plugins, and Opus 5.5 default from https://claude.com/resources/articles/claude-duet-waitlist-lifted and https://claude.com/product/claude-duet, checked on 2026-12-11. Cloud computer from https://support.claude.com/en/articles/17631495-get-started-with-claude-duet. VM isolation from https://claude.com/resources/articles/claude-duet-safety-privacy-and-security."
     },
     "privacy": {
       "training_on_your_data": {
@@ -815,10 +815,10 @@
       }
     },
     "platforms": {
-      "value": "Claude in Chrome: Google Chrome on a computer only. Cowork: Claude Desktop for macOS, Windows, and Linux (beta) on all paid plans; web and Claude Mobile on Pro, Max, Ultra, and Team (Team in beta), and Enterprise when an owner enables it; Chrome side panel on all paid plans (Enterprise requires admin enablement). Computer use: Claude Desktop for macOS and Windows on Pro, Max, and Ultra; Team and Enterprise in beta in the new Claude experience when enabled. Claude Duet: standalone iOS and Android app, and claude.ai on a computer. Official help: research preview for Pro, Max, and Ultra plans in the US, India, Indonesia, Brazil, and Japan, through a waitlist; invitations go out in waves; not available on Team or Enterprise yet.",
-      "source": "https://support.claude.com/en/articles/17631495-get-started-with-claude-duet",
-      "checked_on": "2026-12-07",
-      "note": "Duet platforms and waitlist from https://claude.com/product/claude-duet and https://support.claude.com/en/articles/17631495-get-started-with-claude-duet. Claude in Chrome, Cowork, and computer use from https://support.claude.com/en/articles/13345190-get-started-with-claude-cowork."
+      "value": "Claude in Chrome: Google Chrome on a computer only. Cowork: Claude Desktop for macOS, Windows, and Linux (beta) on all paid plans; web and Claude Mobile on Pro, Max, Ultra, and Team (Team in beta), and Enterprise when an owner enables it; Chrome side panel on all paid plans (Enterprise requires admin enablement). Computer use: Claude Desktop for macOS and Windows on Pro, Max, and Ultra; Team and Enterprise in beta in the new Claude experience when enabled. Claude Duet: iOS, Android, the Mac app, and claude.ai/duet on the web. It is out of research preview, with no waitlist, for Pro, Max, Ultra, and Team subscribers, except in the EEA, the UK, and Switzerland. Help says it is available in 153 countries and that access depends on the country the paid plan is billed in. On Team plans it turns on December 17, 2026, and owners can turn it on sooner or keep it off. Enterprise plans can request private beta access.",
+      "source": "https://claude.com/changelog/claude-duet-out-of-research-preview",
+      "checked_on": "2026-12-11",
+      "note": "Duet platforms, plans, and regions from https://claude.com/changelog/claude-duet-out-of-research-preview, https://claude.com/resources/articles/claude-duet-waitlist-lifted, https://claude.com/product/claude-duet, and https://support.claude.com/en/articles/17631495-get-started-with-claude-duet, checked on 2026-12-11. The help article states 153 countries and lists 153 locations. Claude in Chrome, Cowork, and computer use from https://support.claude.com/en/articles/13345190-get-started-with-claude-cowork."
     },
     "usage": [
       {

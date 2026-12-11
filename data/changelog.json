@@ -1,5 +1,23 @@
 [
   {
+    "date": "2026-12-11",
+    "summary": "Claude Duet is out of research preview as of 10 December 2026, with no waitlist. It is available on iOS, Android, Mac, and the web at claude.ai/duet to Pro, Max, Ultra, and Team subscribers, except in the EEA, the UK, and Switzerland. Help lists 153 countries and says access depends on the country the paid plan is billed in. On Team plans it turns on 17 December 2026, and owners can turn it on sooner or keep it off. Enterprise plans can request private beta access. It runs on Claude Opus 5.5 by default and uses the same limits as Claude and Claude Code. You can watch its browser and take over, and in eligible countries it can sign in with saved 1Password logins. It is built to check before important actions such as sending an email or making a purchase, but it will not always ask first, for example on a scheduled task.",
+    "links": [
+      {
+        "label": "Claude Duet is out of research preview",
+        "url": "https://claude.com/changelog/claude-duet-out-of-research-preview"
+      },
+      {
+        "label": "Work has a new rhythm with Claude Duet",
+        "url": "https://claude.com/resources/articles/claude-duet-waitlist-lifted"
+      },
+      {
+        "label": "Get started with Claude Duet",
+        "url": "https://support.claude.com/en/articles/17631495-get-started-with-claude-duet"
+      }
+    ]
+  },
+  {
     "date": "2026-12-07",
     "summary": "A re-check of the cited pages updated claims that no longer match. ChatGPT Pro tiers now include Ultrafast for GPT-6.2 Sol in Codex on Pro 200. The Enterprise dots pricing article no longer lists $50, $200, or $500, and getting-started help says Enterprise dots use flat rates mapped to the type of work, with no fee through 13 January 2027 and billing from 14 January 2027. The Gemini productivity page says Tasks in Gemini are free of charge in 190 countries and territories, excluding the EEA, Switzerland, the UK, and Nigeria, and the US subscriptions page names Gemini 4 Hydrogen, Neon, and Carbon. Company-reported figures added the same day: ChatGPT has more than 100 million paying subscribers, including consumer and business, and Anthropic's Form S-1/A states approximately 40 million customers each under $100,000 of trailing revenue, which is not an active-user count. A new question page lists what each maker says its agent is for, day to day.",
     "links": [
