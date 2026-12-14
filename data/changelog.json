@@ -1,5 +1,27 @@
 [
   {
+    "date": "2026-12-14",
+    "summary": "A re-check dated claims that still matched 2026-12-14. The X Subscription docs, last updated 8 December 2026, and x.ai/pricing now say Grok Build where they said Cursor. Plus on the marketing page lists Grok Chat, Grok Build, and Grok API access, and the bot page no longer restates the Cursor SSO sentence. Getting-started help says a dot can have its own email address, rolling out first to Pro and Business, then Plus, and that Auto-review checks replies it sends. Claude's pricing card lists Claude Duet and adds Claude Data, Sheets and Whiteboards (beta), Claude Science, and Projects on Pro. The Duet product page now describes a morning brief with priorities and meeting prep; unpaid-invoice and payroll examples were not on that page. Help still says Team plans turn Duet on 17 December 2026, and that organizations with network egress off or trusted devices on are not turned on automatically. Tasks in Gemini remain free of charge in 190 countries on Google's productivity page. No new company-reported user count since 7 December was added. A new question page lists which countries and plans each maker says can use the agent today.",
+    "links": [
+      {
+        "label": "which countries and plans can use each agent today?",
+        "url": "https://agent-compare-three.vercel.app/questions/availability"
+      },
+      {
+        "label": "Get started with Claude Duet",
+        "url": "https://support.claude.com/en/articles/17631495-get-started-with-claude-duet"
+      },
+      {
+        "label": "X Subscription pricing",
+        "url": "https://docs.x.ai/x-subscription/pricing"
+      },
+      {
+        "label": "Getting started with your dot",
+        "url": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot"
+      }
+    ]
+  },
+  {
     "date": "2026-12-11",
     "summary": "Claude Duet is out of research preview as of 10 December 2026, with no waitlist. It is available on iOS, Android, Mac, and the web at claude.ai/duet to Pro, Max, Ultra, and Team subscribers, except in the EEA, the UK, and Switzerland. Help lists 153 countries and says access depends on the country the paid plan is billed in. On Team plans it turns on 17 December 2026, and owners can turn it on sooner or keep it off. Enterprise plans can request private beta access. It runs on Claude Opus 5.5 by default and uses the same limits as Claude and Claude Code. You can watch its browser and take over, and in eligible countries it can sign in with saved 1Password logins. It is built to check before important actions such as sending an email or making a purchase, but it will not always ask first, for example on a scheduled task.",
     "links": [

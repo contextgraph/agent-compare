@@ -40,6 +40,11 @@ const QUESTIONS: Question[] = [
     columnIds: ["use_cases"],
   },
   {
+    slug: "availability",
+    title: "which countries and plans can use each agent today?",
+    columnIds: ["availability"],
+  },
+  {
     slug: "email-and-calendar",
     title: "which personal agents can act in email and calendar?",
     columnIds: ["accounts_apps.email", "accounts_apps.calendar"],

@@ -209,10 +209,36 @@ export function useCaseBullets(agent: Agent): Bullet[] {
   }));
 }
 
+export function availabilityBullets(agent: Agent): Bullet[] {
+  if (!Array.isArray(agent.availability)) {
+    return [{ text: "no country or plan list from the maker", sources: [], checked_on: "", unverified: true }];
+  }
+  const facts = agent.availability.filter(isFact);
+  const sourced = facts.filter((fact) => typeof fact.value === "string" && fact.value.trim());
+  if (!sourced.length) {
+    const dates = [...new Set(facts.map((fact) => fact.checked_on).filter(Boolean))];
+    return [
+      {
+        text: "no country or plan list from the maker",
+        sources: [],
+        checked_on: dates.join(", "),
+        unverified: true,
+      },
+    ];
+  }
+  return sourced.map((fact) => ({
+    text: String(fact.value).replace(/\s+/g, " ").trim(),
+    sources: refs(fact),
+    checked_on: fact.checked_on,
+    unverified: false,
+  }));
+}
+
 export function columnBullets(agent: Agent, column: Column): Bullet[] {
   if (column.id === "price") return priceBullets(agent);
   if (column.id === "usage") return usageBullets(agent);
   if (column.id === "use_cases") return useCaseBullets(agent);
+  if (column.id === "availability") return availabilityBullets(agent);
   const facts = column.slots(agent).map((slot) => slot.fact);
   if (!facts.length) {
     return [{ text: "unverified", sources: [], checked_on: "", unverified: true }];
