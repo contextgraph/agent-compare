@@ -1,5 +1,23 @@
 [
   {
+    "date": "2026-12-15",
+    "summary": "Google's 14 December 2026 post introduces the new Gemini agent as the Agent tab: one ongoing conversation, rolling out at no cost in the U.S., Canada, Australia, and South Korea, with more countries early next year. Help says you must be 18 or over, use a personal Google Account rather than a work, school, or supervised account, and turn on History, Tasks in Gemini, and Google Workspace through Personal Intelligence. The limits page shows Ongoing agent chat and proactive updates on every listed Google AI plan column, including no paid plan. This row stays Tasks in Gemini. Tasks remain free of charge for users 18 and older in 190 countries and territories, excluding the EEA, Switzerland, the UK, and Nigeria. The older help ID that used to be described here as a former Labs title still opens the Tasks article. No separate Gemini Apps release-notes page for this rollout was found.",
+    "links": [
+      {
+        "label": "Meet the new Gemini agent",
+        "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/"
+      },
+      {
+        "label": "Use and manage your agent in Gemini Apps",
+        "url": "https://support.google.com/gemini/answer/19051148"
+      },
+      {
+        "label": "Tasks in Gemini",
+        "url": "https://agent-compare-three.vercel.app/agents/google-tasks-in-gemini"
+      }
+    ]
+  },
+  {
     "date": "2026-12-14",
     "summary": "A re-check dated claims that still matched 2026-12-14. The X Subscription docs, last updated 8 December 2026, and x.ai/pricing now say Grok Build where they said Cursor. Plus on the marketing page lists Grok Chat, Grok Build, and Grok API access, and the bot page no longer restates the Cursor SSO sentence. Getting-started help says a dot can have its own email address, rolling out first to Pro and Business, then Plus, and that Auto-review checks replies it sends. Claude's pricing card lists Claude Duet and adds Claude Data, Sheets and Whiteboards (beta), Claude Science, and Projects on Pro. The Duet product page now describes a morning brief with priorities and meeting prep; unpaid-invoice and payroll examples were not on that page. Help still says Team plans turn Duet on 17 December 2026, and that organizations with network egress off or trusted devices on are not turned on automatically. Tasks in Gemini remain free of charge in 190 countries on Google's productivity page. No new company-reported user count since 7 December was added. A new question page lists which countries and plans each maker says can use the agent today.",
     "links": [

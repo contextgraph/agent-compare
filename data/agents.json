@@ -886,34 +886,34 @@
   {
     "id": "google-gemini-agent",
     "name": {
-      "value": "Tasks in Gemini (Gemini's personal task and agent mode)",
+      "value": "Tasks in Gemini",
       "source": "https://support.google.com/gemini/answer/17094507",
-      "checked_on": "2026-12-14",
-      "note": "Official current product phrasing is Tasks in Gemini. The 17 November 2026 Google blog tells users to flip the home-screen toggle from Chat to Task (https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/). The Tasks help FAQ says Spark was tested in beta from May and 'we renamed it Task'. Privacy Hub, last updated 19 November 2026, says 'Tasks in Gemini (formerly known as Spark)'. A previously advertised Labs feature called Gemini Agent was not confirmed as a still-separate product: fetching https://support.google.com/gemini/answer/16596215?hl=en on 20 November 2026 returned the current Tasks help article."
+      "checked_on": "2026-12-15",
+      "note": "This row stays Tasks in Gemini. The Tasks help FAQ, checked on 2026-12-15, says Spark was tested in beta from May and 'we renamed it Task', and 'You can find it in the Chat and Task toggle next to the prompt text box.' The same article says eligible users can also use Agent in the sidebar. The Gemini productivity page, checked on 2026-12-15, still says to flip the toggle from Chat to Tasks (https://gemini.google/overview/productivity/). On 14 December 2026 Google introduced the new Gemini agent as the Agent tab (https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/). Its help article is https://support.google.com/gemini/answer/19051148. Fetching https://support.google.com/gemini/answer/16596215?hl=en on 2026-12-15 still returned the Tasks article, so that older help ID is not the new agent article. The Spark alias is unchanged from the 2026-12-14 Privacy Hub check."
     },
     "aliases": [
       {
-        "value": "Tasks in Gemini (current official product phrasing)",
-        "source": "https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/",
-        "checked_on": "2026-12-14"
+        "value": "Tasks in Gemini (current official product phrasing on the productivity page)",
+        "source": "https://gemini.google/overview/productivity/",
+        "checked_on": "2026-12-15"
       },
       {
         "value": "Task (current official home-screen toggle name, next to Chat)",
-        "source": "https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/",
-        "checked_on": "2026-12-14",
-        "note": "Also described in the Tasks help FAQ at https://support.google.com/gemini/answer/17094507: 'You can find it in the Chat and Task toggle next to the prompt text box.'"
+        "source": "https://support.google.com/gemini/answer/17094507",
+        "checked_on": "2026-12-15",
+        "note": "Tasks help FAQ: 'You can find it in the Chat and Task toggle next to the prompt text box.' The productivity page also says to flip the toggle from Chat to Tasks: https://gemini.google/overview/productivity/"
       },
       {
         "value": "Spark / Gemini Spark (former official name)",
         "source": "https://support.google.com/gemini/answer/13594961?hl=en",
         "checked_on": "2026-12-14",
-        "note": "Privacy Hub: 'Tasks in Gemini (formerly known as Spark).' Help FAQ on https://support.google.com/gemini/answer/17094507: 'we renamed it Task.' Gemini Spark was introduced on 19 May 2026 at https://blog.google/innovation-and-ai/products/gemini-app/next-evolution-gemini-app/."
+        "note": "Privacy Hub: 'Tasks in Gemini (formerly known as Spark).' Help FAQ on https://support.google.com/gemini/answer/17094507, checked on 2026-12-15: 'we renamed it Task.' Gemini Spark was introduced on 19 May 2026 at https://blog.google/innovation-and-ai/products/gemini-app/next-evolution-gemini-app/. The Privacy Hub page was not re-fetched on 2026-12-15."
       },
       {
-        "value": "Gemini Agent (former Labs help title; the old help ID now serves the Tasks in Gemini article)",
-        "source": "https://support.google.com/gemini/answer/16596215?hl=en",
-        "checked_on": "2026-12-14",
-        "note": "Fetched with hl=en on 20 November 2026; the page content is the current 'Manage your tasks & workflows in Gemini Apps' article, not a separate Agent product."
+        "value": "Gemini agent (Google's new Agent tab: one ongoing conversation, separate from Tasks in Gemini)",
+        "source": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+        "checked_on": "2026-12-15",
+        "note": "The 14 December 2026 post says to open the Gemini app and select the new Agent tab. Help, https://support.google.com/gemini/answer/19051148, is titled 'Use & manage your agent in Gemini Apps' and says to click Agent in the sidebar. Fetching https://support.google.com/gemini/answer/16596215?hl=en on 2026-12-15 still returned 'Manage your tasks & workflows in Gemini Apps', not this agent article. No separate Gemini Apps release-notes page for this rollout was found on 2026-12-15; eligibility is on the agent help article."
       }
     ],
     "vendor": {
@@ -1143,7 +1143,8 @@
     "platforms": {
       "value": "Tasks in Gemini: Gemini mobile app, Gemini app on Mac, and the Gemini web app at gemini.google.com. Personal Google Account only for now, not work or school. Age 18+. The Tasks help article says they are available everywhere Gemini Apps are supported, except the EEA, Nigeria, Switzerland, and the UK. Text-with-Gemini and email forwarding are described as starting in the U.S. Chrome auto browse: US and India, per the subscriptions footnote.",
       "source": "https://support.google.com/gemini/answer/17094507",
-      "checked_on": "2026-12-14"
+      "checked_on": "2026-12-14",
+      "note": "This value is about Tasks in Gemini. On 2026-12-15 the Tasks help article still listed the Gemini mobile app, the Gemini app on Mac, and gemini.google.com, and it did not add Windows. The Text-with-Gemini and Chrome auto browse country clauses in this value were not re-checked on 2026-12-15. The new Gemini agent's platforms, including the Gemini app for Windows, are in the availability facts."
     },
     "usage": [
       {
@@ -1169,28 +1170,58 @@
       {
         "value": "What the maker says it's for; not tested by this site. Google's Tasks help article gives these examples: declutter an inbox by summarizing or archiving newsletters, create an urgent to-do list after a vacation, and unsubscribe from email lists; monitor and alert when flight and hotel prices drop within a budget; and pull research with cited sources into files such as PDFs, documents, spreadsheets, and presentations. The same article says tasks can include shopping, booking travel, or making dinner reservations.",
         "source": "https://support.google.com/gemini/answer/17094507",
-        "checked_on": "2026-12-14",
-        "note": "maker-published. what the maker says it's for; not tested by this site."
+        "checked_on": "2026-12-15",
+        "note": "maker-published. what the maker says it's for; not tested by this site. This sentence is about Tasks in Gemini."
       },
       {
         "value": "What the maker says it's for; not tested by this site. The Gemini productivity page says Tasks can schedule a daily morning briefing across email and calendar, create an itinerary for a trip, or automate repetitive research, and that Tasks notify you when the results are ready.",
         "source": "https://gemini.google/overview/productivity/",
-        "checked_on": "2026-12-14",
-        "note": "maker-published. what the maker says it's for; not tested by this site."
+        "checked_on": "2026-12-15",
+        "note": "maker-published. what the maker says it's for; not tested by this site. This sentence is about Tasks in Gemini."
+      },
+      {
+        "value": "What the maker says it's for; not tested by this site. The 14 December 2026 Google post says the new Gemini agent is one continuous conversation in the new Agent tab across mobile, web, macOS, and Windows. It says each morning you get a rundown of top priorities, schedule clashes, and key updates from your inbox and calendar, and that during the day it can flag an unpaid invoice, a double-booking, an urgent email that needs a reply, or an unfinished to-do. It says you can check progress in Activity, jump in to take over the screen, and confirm sending messages or completing purchases with a voice or 1-tap approval, and that background web work runs in hardware-isolated virtual machines on Google Cloud's Agent Compute Engine. It says the agent works across Gmail, Calendar, Drive, Photos, and saved logins through Personal Intelligence, can sign in through Google Password Manager with your permission, and can call businesses under your direction. It says that over time Chat and Tasks will come together in that conversation.",
+        "source": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+        "checked_on": "2026-12-15",
+        "note": "maker-published. what the maker says it's for; not tested by this site. This sentence is about the new Gemini agent, Google's Agent tab, not about Tasks in Gemini. Country limits for Google Pay, calling, and Google Messages are in the availability facts from the same post."
+      },
+      {
+        "value": "What the maker says it's for; not tested by this site. The agent help article says the ongoing chat can give a morning rundown from Gmail and Google Calendar, including schedule conflicts and upcoming priorities, alert you to changes such as a delayed flight or a back-ordered delivery, and work in the background on research, product comparisons, draft emails, and documents or spreadsheets. It says Gemini can temporarily monitor up to 5 confirmed commitments, such as a flight, reservation, or delivery, and stops when they are completed or canceled. It says you can open Activity to check live steps, stop a task, or resume one that needs input, and that before Gemini sends an email, updates a calendar event, or interacts with a website it asks you to choose Don't allow, Allow once, or Always allow. It says you can take over the browser, and that sign-in asks you to confirm Sign in with Google or Google Password Manager.",
+        "source": "https://support.google.com/gemini/answer/19051148",
+        "checked_on": "2026-12-15",
+        "note": "maker-published. what the maker says it's for; not tested by this site. This sentence is about the new Gemini agent. Help does not restate the blog's unpaid-invoice, double-booking, or urgent-email examples."
       }
     ],
     "availability": [
       {
-        "value": "The Gemini productivity page says Tasks in Gemini are available free of charge for users that are 18 and older in 190 countries and territories, excluding the European Economic Area, Switzerland, the United Kingdom, and Nigeria. That page states the count and does not list the 190 names. It points to the Tasks help article for availability.",
+        "value": "The Gemini productivity page says Tasks in Gemini are available free of charge for users that are 18 and older in 190 countries and territories, excluding the European Economic Area, Switzerland, the United Kingdom, and Nigeria. That page states the count and does not list the 190 names. It points to the Tasks help article for availability. This count is for Tasks in Gemini, not for the new Gemini agent.",
         "source": "https://gemini.google/overview/productivity/",
-        "checked_on": "2026-12-14",
-        "note": "maker-published. countries and plans. the page states 190 and does not list the names."
+        "checked_on": "2026-12-15",
+        "note": "maker-published. countries and plans. the page states 190 and does not list the names. The new Gemini agent's countries are in the later availability facts."
       },
       {
-        "value": "The Tasks help article does not publish a named country list or the count 190. It says tasks are available everywhere Gemini Apps are supported, except the European Economic Area, Nigeria, Switzerland, and the United Kingdom, for people 18 or over, with a personal Google Account and History on, and not with a work or school account. It says they are available in the Gemini mobile app, the Gemini app on Mac, and the Gemini web app at gemini.google.com.",
+        "value": "The Tasks help article does not publish a named country list or the count 190. It says tasks are available everywhere Gemini Apps are supported, except the European Economic Area, Nigeria, Switzerland, and the United Kingdom, for people 18 or over, with a personal Google Account and History on, and not with a work or school account. It says they are available in the Gemini mobile app, the Gemini app on Mac, and the Gemini web app at gemini.google.com. The same article says eligible users can also delegate tasks and get proactive updates in one continuous conversation under Agent in the sidebar.",
         "source": "https://support.google.com/gemini/answer/17094507",
-        "checked_on": "2026-12-14",
-        "note": "maker-published. countries and plans. this article does not publish a named country list."
+        "checked_on": "2026-12-15",
+        "note": "maker-published. countries and plans. this article does not publish a named country list. The Agent sidebar sentence points to https://support.google.com/gemini/answer/19051148."
+      },
+      {
+        "value": "Help for the new Gemini agent says you open it by clicking Agent in the sidebar, on gemini.google.com or in the Gemini app for Mac or Windows. To use the Gemini agent and get proactive updates you must be 18 or over, sign in with a personal Google Account (not a work, school, or supervised Google Account), have History turned on, have tasks in Gemini turned on, and connect Google Workspace through Personal Intelligence. Help says you can also connect other Google apps, such as Google Photos, in Connected Apps. Help says the feature is releasing gradually and, for now, is available in the US, Australia, Canada, and South Korea, in the Gemini web app, the Gemini mobile app for Android and iOS, the Gemini app on Mac, and the Gemini app for Windows. Help says some capabilities, such as Text with Gemini and purchases and payments, are currently only available in the US. Help says this chat automatically uses Gemini 4 Hydrogen, shares the same compute-based usage limits as tasks in Gemini, including up to 15 tasks running at a time, and that higher Google AI plans provide higher usage limits and more frequent proactive updates.",
+        "source": "https://support.google.com/gemini/answer/19051148",
+        "checked_on": "2026-12-15",
+        "note": "maker-published. countries and plans. No separate Gemini Apps release-notes article for the 14 December 2026 rollout was found on 2026-12-15. Eligibility in this fact is from this help article."
+      },
+      {
+        "value": "The Gemini Apps limits and feature availability page lists Ongoing agent chat and proactive updates with a checkmark in each plan column: Without a Google AI plan, Google AI Plus, Google AI Pro, and Google AI Ultra. The same page says the ongoing agent chat shares the same compute-based usage limits as tasks in Gemini. A footnote says morning updates will soon move into the ongoing agent chat, and that Daily Brief continues for now until Gemini agent setup is complete, when those notifications are paused.",
+        "source": "https://support.google.com/gemini/answer/16275805?hl=en",
+        "checked_on": "2026-12-15",
+        "note": "maker-published. countries and plans. The checkmarks are image alts on that table, read on 2026-12-15. The table does not list countries. Country limits are on https://support.google.com/gemini/answer/19051148."
+      },
+      {
+        "value": "The 14 December 2026 Google post says the new Gemini agent is rolling out that day and ramping up over the coming days at no cost to eligible users in the U.S., Canada, Australia, and South Korea, across Android, iOS, web, macOS, and Windows, and expanding to more countries early next year. The post's footnotes say Google Pay capabilities are only available in the U.S., calling capabilities are only available in the U.S., CA, AU and NZ, and that connecting Google Messages, rolling out in beta on Android, is only available on mobile in the U.S. for Google AI subscribers. The same post says new agentic capabilities in Gemini Live are rolling out globally on Android and iOS, free of charge in 70+ languages, and a footnote says that excludes the U.K. and EEA at this time.",
+        "source": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+        "checked_on": "2026-12-15",
+        "note": "maker-published. countries and plans. The Live footnote is attached to Gemini Live in the post, not to the four-country Agent tab rollout. Help's country list is https://support.google.com/gemini/answer/19051148."
       }
     ]
   },
