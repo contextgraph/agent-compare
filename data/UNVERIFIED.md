@@ -52,7 +52,7 @@ Because Meta official pages do show a personal agent that can act across email, 
 ### Google Gemini Tasks
 - AI credit pack prices: mechanism is stated; pack amounts are not listed on the subscriptions page. Plus ($4.99/month) and Pro ($19.99/month) are now sourced from that US page. The page also shows a Black Friday banner ("Save up to 50% on select Google AI plans") and does not replace those card prices with a discounted amount.
 - Numeric per-task costs: not published; only compute-based limits, a 15 concurrent-task cap, and 5-hour / weekly refresh language.
-- Whether a still-separate Labs product named “Gemini Agent” exists: fetching `support.google.com/gemini/answer/16596215?hl=en` on 20 Nov 2026 still returned the current Tasks in Gemini help article. Official current names are Tasks in Gemini and the Chat/Task toggle; Spark / Gemini Spark is a former official name (Privacy Hub: “formerly known as Spark”). This entry documents Tasks in Gemini only.
+- Superseded on 2026-12-15: a still-separate product named the Gemini agent now exists. See the 2026-12-15 section. The 20 Nov 2026 fetch of `support.google.com/gemini/answer/16596215?hl=en` did return the Tasks article, and that same URL still returned the Tasks article on 2026-12-15. The new agent has its own help article, `answer/19051148`.
 
 ### xAI Grok Bot
 - Absolute size of the base weekly usage pool (tokens or hours): not published; only multipliers (Premium 4x, Super 15x, Ultra 50x vs Plus) plus top-ups. The Ultra card on x.ai/pricing fetched 23 November 2026 states $200/month and 50x, and does not include the earlier "earliest access" wording; that wording is marked unverified on the Ultra included fact.
@@ -82,7 +82,7 @@ Fetched source pages were compared with the stored claims. Where the page still 
 ## Pages that were thin, redirected, or incomplete
 - `https://chatgpt.com/pricing/` rendered plan names and feature comparison but Go, Business, and Enterprise dollar amounts were still missing from the page (Plus $20 and Pro $100/$200/$500 remain confirmed from official help articles). `https://openai.com/business/pricing/` also omits a Business per-seat dollar amount and lists Enterprise as custom pricing. A plain HTTP fetch of `https://x.ai/pricing` returned HTTP 403; a second fetch returned the plan cards, and those prices matched the docs page.
 - `https://ai.meta.com/muse/` returned empty extractable content.
-- `https://support.google.com/gemini/answer/16596215` (older “Use Gemini Agent” URL) returned the Tasks in Gemini article (`answer/17094507`).
+- `https://support.google.com/gemini/answer/16596215` (older “Use Gemini Agent” URL) returned the Tasks in Gemini article (`answer/17094507`). On 2026-12-15 that URL still returned the Tasks article. The new Gemini agent is documented at `answer/19051148`.
 - Some long official docs (Claude computer use, Claude Cowork, Gemini Tasks, Gemini Privacy Hub, Grok Bot computer-and-apps, ChatGPT Work, Dots FAQs) were truncated mid-page by the fetcher; facts were taken only from text actually retrieved, with remaining mid-page details left unverified where not visible.
 
 ## Re-check on 2026-12-14
@@ -100,3 +100,15 @@ Fetched source pages were compared with the stored claims. Where the page still 
 - No new company-reported user, subscriber, or download count published since 2026-12-07 was added. Meta's 3 December 2026 Muse Charm post says "millions of people already use Muse," which is before this window and is not a new count. Meta's 10 December 2026 business post estimates at least 500 million small businesses use Meta's apps. That is not a Muse user count.
 - Muse country statements disagree. The subscriptions article publishes no country list. The 10 December 2026 business post names the US, Canada, and a further list that includes the UK, the EU, Switzerland, and others. `https://muse.ai/business` names only the US, Canada, Singapore, Japan, Mexico, and the UK. Both lists are stored.
 - Business Standard's 17 June 2026 Sensor Tower write-up, which returned HTTP 403 on 2026-12-07, returned the article on 2026-12-14. The May 2026 figures still match (ChatGPT 1.11 billion across 25 markets, Claude 245 million, Gemini 662 million), and the write-up still uses both a 25-market scope and the word worldwide for Claude. Those `checked_on` dates were moved.
+
+## Re-check on 2026-12-15 (Google agent tab only)
+
+Fetched on 2026-12-15: the 14 December 2026 Google post (https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/), agent help (https://support.google.com/gemini/answer/19051148?hl=en), the Tasks help article (https://support.google.com/gemini/answer/17094507?hl=en), the older help ID (https://support.google.com/gemini/answer/16596215?hl=en), the productivity page (https://gemini.google/overview/productivity/), and the limits page (https://support.google.com/gemini/answer/16275805?hl=en). A search for a Gemini Apps release-notes article for this rollout did not find one. The Spark "what's new" article (https://support.google.com/gemini/answer/17171264) does not mention the 14 December 2026 agent. Eligibility (18 or over, personal Google Account, not work, school, or supervised, History on, tasks in Gemini on, Google Workspace through Personal Intelligence) is taken from the agent help article.
+
+Not updated, because those pages were not re-fetched on 2026-12-15:
+
+- Google AI subscription card prices, model names, and the Tasks in Gemini access row on https://gemini.google/subscriptions/.
+- The Privacy Hub wording "formerly known as Spark." The Tasks help FAQ still says Spark was renamed to Task.
+- Chrome auto browse "US and India" and the older "Text with Gemini starting in the U.S." clause on the platforms fact.
+- Company-reported and third-party Gemini app user counts. The 14 December 2026 post does not give a user count for the new Gemini agent, and none was added.
+- The limits-table checkmarks were read from image alt text. The page text extraction did not show the marks. No other feature row was re-recorded.
