@@ -8,15 +8,14 @@
   <meta name="description" content="draft preview of a byoa homepage. not the live homepage.">
   <style>
     :root {
-      --ink: #141414;
-      --paper: #fff;
-      --muted: #5c5854;
-      --rule: #141414;
-      --cover: #9e1b1b;
-      --notes: #163a78;
-      --terrain: #0e4f3c;
-      --words: #111111;
-      --changed: #8a3d12;
+      --ink: #1a1a1a;
+      --teal: #3b5959;
+      --rust: #ca5323;
+      --mauve: #c085a4;
+      --cream: #e6e6d4;
+      --mustard: #d8b057;
+      --muted: #3b5959;
+      --rule: #3b5959;
       --max: 48rem;
     }
 
@@ -26,7 +25,7 @@
 
     body {
       margin: 0;
-      background: var(--paper);
+      background: var(--cream);
       color: var(--ink);
       font: 1.0625rem/1.45 "Helvetica Neue", Helvetica, Arial, ui-sans-serif, system-ui, sans-serif;
     }
@@ -35,7 +34,7 @@
     a:hover { text-decoration-thickness: 2px; }
 
     :focus-visible {
-      outline: 2px solid var(--ink);
+      outline: 2px solid var(--teal);
       outline-offset: 3px;
     }
 
@@ -43,7 +42,8 @@
       position: absolute;
       left: 0.5rem;
       top: -3rem;
-      background: var(--paper);
+      background: var(--cream);
+      color: var(--ink);
       padding: 0.4rem 0.6rem;
     }
     .skip:focus { top: 0.5rem; }
@@ -51,8 +51,8 @@
     .banner {
       margin: 0;
       padding: 0.4rem 1.25rem;
-      background: var(--ink);
-      color: #fff;
+      background: var(--teal);
+      color: var(--cream);
       font-size: 0.75rem;
       line-height: 1.4;
       text-align: center;
@@ -64,8 +64,8 @@
     }
 
     .cover {
-      background: var(--cover);
-      color: #fff;
+      background: var(--teal);
+      color: var(--cream);
       padding: 2.6rem 0 2.4rem;
     }
 
@@ -87,19 +87,22 @@
       line-height: 0.9;
     }
 
-    .deck {
-      max-width: 34rem;
-      margin: 1.35rem 0 0;
+    .sketch {
+      max-width: 36rem;
+      margin: 1.4rem 0 0;
       font-size: 1.05rem;
-      line-height: 1.4;
+      line-height: 1.45;
     }
+    .sketch p { margin: 0 0 0.75rem; }
+    .sketch p:last-child { margin-bottom: 0; }
 
     .sheet { padding: 1.6rem 0 0.2rem; }
 
     .kicker,
     .tab,
     .terrain thead th,
-    td::before {
+    .terrain td::before,
+    .place-kicker {
       font-size: 0.68rem;
       font-weight: 700;
       letter-spacing: 0.16em;
@@ -107,7 +110,7 @@
       text-transform: uppercase;
     }
 
-    .kicker { margin: 0 0 0.45rem; }
+    .kicker { margin: 0 0 0.45rem; color: var(--teal); }
 
     .lead {
       max-width: 36rem;
@@ -116,8 +119,8 @@
       line-height: 1.35;
     }
 
-    .quiet {
-      margin: 0.7rem 0 0;
+    .opinion {
+      margin: 0 0 0.35rem;
       color: var(--muted);
       font-size: 0.82rem;
     }
@@ -127,36 +130,152 @@
       border-top: 1px solid var(--rule);
     }
     .doors a {
-      display: grid;
-      grid-template-columns: 2.2rem 1fr;
-      gap: 0.35rem;
-      align-items: baseline;
+      display: block;
       padding: 0.85rem 0;
       border-bottom: 1px solid var(--rule);
       color: inherit;
       font-weight: 700;
       text-decoration: none;
     }
-    .doors a:hover .door-label { text-decoration: underline; text-underline-offset: 0.18em; }
-    .num { font-size: 0.72rem; font-weight: 700; letter-spacing: 0.12em; }
+    .doors a:hover { text-decoration: underline; text-underline-offset: 0.18em; }
 
     .chapter {
       margin-top: 2.75rem;
       padding: 1.2rem 0 1.25rem;
-      color: #fff;
     }
-    .notes { background: var(--notes); }
-    .ground { background: var(--terrain); }
-    .words { background: var(--words); }
-    .changed { background: var(--changed); }
+    .chapter.teal { background: var(--teal); color: var(--cream); }
+    .chapter.rust { background: var(--rust); color: var(--cream); }
+    .chapter.mauve { background: var(--mauve); color: var(--ink); }
+    .chapter.mustard { background: var(--mustard); color: var(--ink); }
+    .chapter.rust .tab { font-size: 1.15rem; }
 
     .tab { margin: 0 0 0.4rem; }
     .chapter h2 {
       margin: 0;
-      font-size: clamp(1.75rem, 5vw, 2.35rem);
+      max-width: 18ch;
+      font-size: clamp(1.7rem, 5vw, 2.3rem);
       font-weight: 700;
       letter-spacing: -0.03em;
-      line-height: 0.95;
+      line-height: 0.98;
+    }
+
+    .metric {
+      margin: 0 0 1rem;
+      max-width: 38rem;
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+
+    .podium {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 0.55rem;
+      align-items: end;
+    }
+    .slot { min-width: 0; }
+
+    .place {
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      min-width: 0;
+      padding: 0.75rem 0.65rem 0.8rem;
+    }
+    .place h3 {
+      margin: 0.3rem 0 0;
+      font-size: 1rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      line-height: 1.15;
+    }
+    .place .who { margin: 0.15rem 0 0; font-size: 0.82rem; }
+    .count {
+      margin: 0.45rem 0 0;
+      font-size: clamp(1.25rem, 3.4vw, 1.85rem);
+      font-weight: 700;
+      letter-spacing: -0.03em;
+      line-height: 1;
+    }
+    .place.gold { background: var(--mustard); color: var(--ink); height: 15.5rem; }
+    .place.silver {
+      background: var(--cream);
+      color: var(--ink);
+      border: 2px solid var(--teal);
+      height: 11.75rem;
+    }
+    .place.bronze { background: var(--rust); color: var(--cream); height: 8.75rem; }
+    .place.bronze h3,
+    .place.bronze .place-kicker { font-size: 1.15rem; letter-spacing: 0.04em; }
+    .place.bronze .who { font-size: 1rem; }
+
+    .trend {
+      min-height: 4.4rem;
+      margin: 0.5rem 0 0;
+      color: var(--muted);
+      font-size: 0.78rem;
+      line-height: 1.35;
+    }
+    .trend strong {
+      display: block;
+      margin-bottom: 0.15rem;
+      color: var(--ink);
+      font-size: 0.68rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+    }
+
+    .rank {
+      margin: 1.35rem 0 0;
+      padding: 0;
+      list-style: none;
+      border-top: 1px solid var(--rule);
+    }
+    .rank li {
+      display: grid;
+      grid-template-columns: 1.6rem 1fr auto;
+      gap: 0.55rem;
+      align-items: baseline;
+      padding: 0.7rem 0;
+      border-bottom: 1px solid var(--rule);
+    }
+    .rank .n { color: var(--muted); font-size: 0.78rem; font-weight: 700; }
+    .rank .name { font-weight: 700; }
+    .rank .maker { font-weight: 400; }
+    .rank .posts { font-weight: 700; font-variant-numeric: tabular-nums; }
+    .rank .row-trend {
+      grid-column: 2 / -1;
+      color: var(--muted);
+      font-size: 0.78rem;
+      font-weight: 400;
+    }
+
+    .fine {
+      margin: 1rem 0 0;
+      color: var(--muted);
+      font-size: 0.82rem;
+      line-height: 1.45;
+    }
+
+    .how { margin-top: 0.75rem; }
+    .how summary {
+      cursor: pointer;
+      font-weight: 700;
+      font-size: 0.92rem;
+    }
+    .how summary:hover { text-decoration: underline; text-underline-offset: 0.15em; }
+    .how ul { margin: 0.6rem 0 0; padding: 0; list-style: none; }
+    .how li {
+      padding: 0.45rem 0;
+      border-top: 1px solid var(--rule);
+      font-size: 0.85rem;
+    }
+    .how code {
+      display: block;
+      margin-top: 0.15rem;
+      font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+      font-size: 0.78rem;
+      overflow-wrap: anywhere;
     }
 
     .list { border-top: 1px solid var(--rule); }
@@ -202,7 +321,7 @@
       text-align: left;
       overflow-wrap: break-word;
     }
-    .terrain thead th { padding-bottom: 0.45rem; }
+    .terrain thead th { padding-bottom: 0.45rem; color: var(--teal); }
     .terrain th[scope="row"] { width: 22%; font-weight: 700; }
     .val { margin: 0; }
 
@@ -246,6 +365,18 @@
         margin-bottom: 0.2rem;
         color: var(--muted);
       }
+      .podium { grid-template-columns: 1fr; align-items: stretch; }
+      .slot.gold { order: 1; }
+      .slot.silver { order: 2; }
+      .slot.bronze { order: 3; }
+      .place,
+      .place.gold,
+      .place.silver,
+      .place.bronze { height: auto; padding: 0.85rem 0.9rem; }
+      .trend { min-height: 0; }
+      .place.gold { min-height: 12rem; }
+      .place.silver { min-height: 10rem; }
+      .place.bronze { min-height: 8rem; }
     }
   </style>
 </head>
@@ -257,26 +388,129 @@
       <div class="col">
         <p class="mark">byoa</p>
         <h1>bring your own agent</h1>
-        <p class="deck">a field guide for people arriving with their own agents, and for the products that have to work with them</p>
+        <div class="sketch">
+          <p>this is a field guide for people arriving in a world where they employ their own agents to help run their work and life.</p>
+          <p>the agent has the inbox, the calendar, and a browser. it can draft the note, hold the date, and click through the form. you still decide what it may send, spend, or remember.</p>
+          <p>on the other side are the products that now have to work with that agent, not only with you.</p>
+        </div>
       </div>
     </header>
 
     <div class="sheet">
       <div class="col">
         <p class="kicker">ben's view</p>
+        <p class="opinion">ben's opinion</p>
         <p class="lead">byoa: everyone shows up with their own persistent agents, and work and products treat those agents as the main interface.</p>
-        <p class="quiet">sourced, dated, no paid placement.</p>
         <nav class="doors" aria-label="where to start">
-          <a href="#field-notes"><span class="num">01</span><span class="door-label">i'm setting up my agents</span></a>
-          <a href="#terrain"><span class="num">02</span><span class="door-label">i'm building for people's agents</span></a>
+          <a href="#field-notes">i'm setting up my agents</a>
+          <a href="#terrain">i'm building for people's agents</a>
         </nav>
       </div>
     </div>
 
-    <section id="field-notes">
-      <div class="chapter notes">
+    <section id="podium">
+      <div class="chapter rust">
         <div class="col">
           <p class="tab">01</p>
+          <h2>the podium: most talked-about agent platforms this week</h2>
+        </div>
+      </div>
+      <div class="sheet">
+        <div class="col">
+          <p class="metric">x post count over the last 7 days, retweets excluded. source: x api recent post counts. window: Dec 8, 5:16pm ET to Dec 15, 5:16pm ET 2026. checked 2026-12-15.</p>
+          <div class="podium">
+            <article class="slot silver">
+              <div class="place silver">
+                <p class="place-kicker">2 · silver</p>
+                <h3>Claude Duet</h3>
+                <p class="who">Anthropic</p>
+                <p class="count">14,682</p>
+              </div>
+              <p class="trend"><strong>trend this week</strong> peaked 5,770 on dec 11, then about 1.5k a day.</p>
+            </article>
+            <article class="slot gold">
+              <div class="place gold">
+                <p class="place-kicker">1 · gold</p>
+                <h3>Grok Bot</h3>
+                <p class="who">xAI</p>
+                <p class="count">78,159</p>
+              </div>
+              <p class="trend"><strong>trend this week</strong> steady, about 10–12k a day.</p>
+            </article>
+            <article class="slot bronze">
+              <div class="place bronze">
+                <p class="place-kicker">3 · bronze</p>
+                <h3>OpenClaw</h3>
+                <p class="count">7,649</p>
+              </div>
+              <p class="trend"><strong>trend this week</strong> peaked 2,518 on dec 10.</p>
+            </article>
+          </div>
+          <ol class="rank">
+            <li><span class="n">1</span><span class="name">Grok Bot <span class="maker">· xAI</span></span><span class="posts">78,159</span></li>
+            <li><span class="n">2</span><span class="name">Claude Duet <span class="maker">· Anthropic</span></span><span class="posts">14,682</span></li>
+            <li><span class="n">3</span><span class="name">OpenClaw</span><span class="posts">7,649</span></li>
+            <li>
+              <span class="n">4</span><span class="name">Gemini agent / Tasks in Gemini <span class="maker">· Google</span></span><span class="posts">7,326</span>
+              <span class="row-trend">trend this week: rising, 1,497 on dec 14 and 2,531 on dec 15 (partial day).</span>
+            </li>
+            <li><span class="n">5</span><span class="name">Meta Muse</span><span class="posts">4,163</span></li>
+            <li><span class="n">6</span><span class="name">OpenAI dots</span><span class="posts">2,239</span></li>
+            <li><span class="n">7</span><span class="name">Manus</span><span class="posts">679</span></li>
+            <li><span class="n">8</span><span class="name">Lindy</span><span class="posts">124</span></li>
+          </ol>
+          <p class="fine">measures buzz on X, not usage or quality. counts include replies; some Grok Bot posts are repeated-phrase spam, and without replies it is 27,003, still first. ambiguous names were searched with brand words.</p>
+          <details class="how">
+            <summary>how we count</summary>
+            <ul>
+              <li>Grok Bot <code>"Grok Bot" -is:retweet</code></li>
+              <li>Claude Duet <code>("Claude Duet" OR "Anthropic Duet" OR "Duet by Anthropic") -is:retweet</code></li>
+              <li>OpenClaw <code>OpenClaw -is:retweet</code></li>
+              <li>Gemini <code>("Tasks in Gemini" OR "Gemini agent" OR "Gemini tasks") -is:retweet</code></li>
+              <li>Meta Muse <code>("Meta Muse" OR "Muse by Meta") -is:retweet</code></li>
+              <li>OpenAI dots <code>("OpenAI dots" OR "OpenAI's dots" OR "ChatGPT dots") -is:retweet</code></li>
+              <li>Manus <code>Manus (agent OR AI) -is:retweet</code></li>
+              <li>Lindy <code>Lindy (agent OR AI OR assistant) -is:retweet</code></li>
+            </ul>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section id="what-changed">
+      <div class="chapter mauve">
+        <div class="col">
+          <p class="tab">02</p>
+          <h2>what changed</h2>
+        </div>
+      </div>
+      <div class="sheet">
+        <div class="col">
+          <div class="list">
+            <article class="entry">
+              <h3>2026-12-15</h3>
+              <p>Google's 14 December 2026 post introduces the new Gemini agent as the Agent tab, rolling out at no cost in the U.S., Canada, Australia, and South Korea. This row stays Tasks in Gemini.</p>
+              <p class="meta links"><a href="https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/">Meet the new Gemini agent</a> · <a href="https://support.google.com/gemini/answer/19051148">Use and manage your agent in Gemini Apps</a> · <a href="https://agent-compare-three.vercel.app/agents/google-tasks-in-gemini">Tasks in Gemini</a></p>
+            </article>
+            <article class="entry">
+              <h3>2026-12-14</h3>
+              <p>A re-check dated claims that still matched 2026-12-14. X subscription docs now say Grok Build where they said Cursor, and Claude's pricing card lists Claude Duet.</p>
+              <p class="meta links"><a href="https://agent-compare-three.vercel.app/questions/availability">which countries and plans can use each agent today?</a> · <a href="https://support.claude.com/en/articles/17631495-get-started-with-claude-duet">Get started with Claude Duet</a> · <a href="https://docs.x.ai/x-subscription/pricing">X Subscription pricing</a> · <a href="https://help.openai.com/en/articles/20001530-getting-started-with-your-dot">Getting started with your dot</a></p>
+            </article>
+            <article class="entry">
+              <h3>2026-12-11</h3>
+              <p>Claude Duet is out of research preview as of 10 December 2026, with no waitlist. It is available on iOS, Android, Mac, and the web to Pro, Max, Ultra, and Team subscribers, except in the EEA, the UK, and Switzerland.</p>
+              <p class="meta links"><a href="https://claude.com/changelog/claude-duet-out-of-research-preview">Claude Duet is out of research preview</a> · <a href="https://claude.com/resources/articles/claude-duet-waitlist-lifted">Work has a new rhythm with Claude Duet</a> · <a href="https://support.claude.com/en/articles/17631495-get-started-with-claude-duet">Get started with Claude Duet</a></p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="field-notes">
+      <div class="chapter mustard">
+        <div class="col">
+          <p class="tab">03</p>
           <h2>field notes</h2>
         </div>
       </div>
@@ -304,9 +538,9 @@
     </section>
 
     <section id="terrain">
-      <div class="chapter ground">
+      <div class="chapter teal">
         <div class="col">
-          <p class="tab">02</p>
+          <p class="tab">04</p>
           <h2>the terrain</h2>
         </div>
       </div>
@@ -375,9 +609,9 @@
     </section>
 
     <section id="vocabulary">
-      <div class="chapter words">
+      <div class="chapter mauve">
         <div class="col">
-          <p class="tab">03</p>
+          <p class="tab">05</p>
           <h2>vocabulary</h2>
         </div>
       </div>
@@ -395,36 +629,6 @@
             <article class="entry">
               <h3>approvals</h3>
               <p>how it asks before sending or spending</p>
-            </article>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section id="what-changed">
-      <div class="chapter changed">
-        <div class="col">
-          <p class="tab">04</p>
-          <h2>what changed</h2>
-        </div>
-      </div>
-      <div class="sheet">
-        <div class="col">
-          <div class="list">
-            <article class="entry">
-              <h3>2026-12-15</h3>
-              <p>Google's 14 December 2026 post introduces the new Gemini agent as the Agent tab, rolling out at no cost in the U.S., Canada, Australia, and South Korea. This row stays Tasks in Gemini.</p>
-              <p class="meta links"><a href="https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/">Meet the new Gemini agent</a> · <a href="https://support.google.com/gemini/answer/19051148">Use and manage your agent in Gemini Apps</a> · <a href="https://agent-compare-three.vercel.app/agents/google-tasks-in-gemini">Tasks in Gemini</a></p>
-            </article>
-            <article class="entry">
-              <h3>2026-12-14</h3>
-              <p>A re-check dated claims that still matched 2026-12-14. X subscription docs now say Grok Build where they said Cursor, and Claude's pricing card lists Claude Duet.</p>
-              <p class="meta links"><a href="https://agent-compare-three.vercel.app/questions/availability">which countries and plans can use each agent today?</a> · <a href="https://support.claude.com/en/articles/17631495-get-started-with-claude-duet">Get started with Claude Duet</a> · <a href="https://docs.x.ai/x-subscription/pricing">X Subscription pricing</a> · <a href="https://help.openai.com/en/articles/20001530-getting-started-with-your-dot">Getting started with your dot</a></p>
-            </article>
-            <article class="entry">
-              <h3>2026-12-11</h3>
-              <p>Claude Duet is out of research preview as of 10 December 2026, with no waitlist. It is available on iOS, Android, Mac, and the web to Pro, Max, Ultra, and Team subscribers, except in the EEA, the UK, and Switzerland.</p>
-              <p class="meta links"><a href="https://claude.com/changelog/claude-duet-out-of-research-preview">Claude Duet is out of research preview</a> · <a href="https://claude.com/resources/articles/claude-duet-waitlist-lifted">Work has a new rhythm with Claude Duet</a> · <a href="https://support.claude.com/en/articles/17631495-get-started-with-claude-duet">Get started with Claude Duet</a></p>
             </article>
           </div>
         </div>
