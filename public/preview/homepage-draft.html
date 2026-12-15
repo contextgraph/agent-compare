@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>bring your own agent — draft preview</title>
+  <meta name="description" content="draft preview of a byoa homepage. not the live homepage.">
+  <style>
+    :root {
+      --bg: #f6f4ef;
+      --paper: #fffdf9;
+      --ink: #1c1916;
+      --muted: #5e584f;
+      --line: #e3dbd0;
+      --link: #143f86;
+      --focus: #143f86;
+      --badge: #5c3d16;
+      --badge-bg: #f4e7d4;
+      --max: 72rem;
+    }
+
+    * { box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font: 1.0625rem/1.55 ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+    }
+
+    a { color: var(--link); }
+    a:hover { text-decoration-thickness: 2px; }
+
+    :focus-visible {
+      outline: 2px solid var(--focus);
+      outline-offset: 2px;
+    }
+
+    .skip {
+      position: absolute;
+      left: 0.5rem;
+      top: -3rem;
+      background: var(--paper);
+      padding: 0.4rem 0.6rem;
+    }
+    .skip:focus { top: 0.5rem; }
+
+    .banner {
+      margin: 0;
+      padding: 0.4rem 1rem;
+      background: var(--ink);
+      color: var(--paper);
+      font-size: 0.85rem;
+      line-height: 1.4;
+      text-align: center;
+    }
+
+    .wrap {
+      width: min(100% - 2rem, var(--max));
+      margin-inline: auto;
+    }
+
+    .hero { padding: 1.75rem 0 0.5rem; }
+
+    .mark {
+      margin: 0 0 0.85rem;
+    }
+    .mark span {
+      display: inline-block;
+      border: 2px solid var(--ink);
+      padding: 0.28rem 0.5rem 0.22rem;
+      font-size: 0.95rem;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      line-height: 1;
+    }
+
+    h1 {
+      margin: 0;
+      max-width: 14ch;
+      font-size: clamp(2.15rem, 8vw, 3.75rem);
+      font-weight: 650;
+      letter-spacing: -0.035em;
+      line-height: 1.05;
+    }
+
+    h2 {
+      margin: 0 0 0.85rem;
+      font-size: 1.45rem;
+      font-weight: 650;
+      letter-spacing: -0.02em;
+    }
+
+    h3 {
+      margin: 0.35rem 0 0.5rem;
+      font-size: 1.15rem;
+      font-weight: 650;
+      line-height: 1.3;
+    }
+
+    .sub {
+      max-width: 38rem;
+      margin: 1rem 0 0;
+      font-size: 1.2rem;
+      line-height: 1.45;
+    }
+
+    .view {
+      max-width: 40rem;
+      margin: 1.25rem 0 0;
+      padding: 0.85rem 1rem;
+      background: var(--paper);
+      border-left: 3px solid var(--link);
+    }
+    .view p { margin: 0; }
+    .view figcaption {
+      margin: 0 0 0.35rem;
+      color: var(--muted);
+      font-size: 0.8rem;
+      letter-spacing: 0.04em;
+    }
+
+    .sourced {
+      margin: 0.85rem 0 0;
+      color: var(--muted);
+    }
+
+    .doors {
+      display: grid;
+      gap: 0.75rem;
+      margin-top: 1.35rem;
+    }
+    .door {
+      display: block;
+      padding: 1.1rem 1.15rem;
+      background: var(--paper);
+      border: 1px solid var(--ink);
+      color: inherit;
+      font-size: 1.15rem;
+      font-weight: 650;
+      line-height: 1.3;
+      text-decoration: none;
+    }
+    .door:hover { background: var(--ink); color: var(--paper); }
+
+    section { padding: 2.2rem 0 0; }
+
+    .cards {
+      display: grid;
+      gap: 0.75rem;
+    }
+    .note {
+      padding: 1rem 1.05rem 1.05rem;
+      background: var(--paper);
+      border: 1px solid var(--line);
+    }
+    .note p { margin: 0.35rem 0 0; }
+
+    .badge {
+      display: inline-block;
+      margin: 0;
+      padding: 0.08rem 0.4rem;
+      background: var(--badge-bg);
+      color: var(--badge);
+      font-size: 0.75rem;
+      font-weight: 650;
+      letter-spacing: 0.03em;
+    }
+
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.35rem;
+      margin-top: 0.75rem;
+      padding: 0;
+    }
+    .tags li {
+      padding: 0.12rem 0.45rem;
+      border: 1px solid var(--line);
+      color: var(--muted);
+      font-size: 0.8rem;
+      list-style: none;
+    }
+
+    .terrain {
+      width: 100%;
+      border-collapse: collapse;
+      background: var(--paper);
+      table-layout: fixed;
+    }
+    .terrain col.agent { width: 18%; }
+    .terrain caption {
+      padding: 0 0 0.85rem;
+      color: var(--muted);
+      text-align: left;
+      caption-side: top;
+    }
+    .terrain th,
+    .terrain td {
+      padding: 0.85rem 0.75rem;
+      border-bottom: 1px solid var(--line);
+      vertical-align: top;
+      text-align: left;
+      overflow-wrap: break-word;
+    }
+    .terrain thead th { font-weight: 650; }
+    .terrain th[scope="row"] { font-weight: 650; }
+    .terrain p { margin: 0 0 0.45rem; }
+    .k {
+      display: block;
+      color: var(--muted);
+      font-size: 0.78rem;
+    }
+    .excerpt,
+    .meta,
+    .when {
+      color: var(--muted);
+      font-size: 0.82rem;
+    }
+    .meta { margin-top: 0.35rem; }
+    .meta a { overflow-wrap: anywhere; }
+
+    .vocab {
+      display: grid;
+      gap: 0.75rem;
+      margin: 0;
+    }
+    .vocab div {
+      padding: 1rem;
+      background: var(--paper);
+      border: 1px solid var(--line);
+    }
+    .vocab dt { font-weight: 650; }
+    .vocab dd { margin: 0.35rem 0 0; }
+
+    .changes {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+    .changes li {
+      padding: 0.95rem 0;
+      border-top: 1px solid var(--line);
+    }
+    .changes .date {
+      margin: 0 0 0.35rem;
+      color: var(--muted);
+    }
+    .changes p { margin: 0.35rem 0 0; }
+    .links { display: flex; flex-direction: column; gap: 0.25rem; align-items: flex-start; }
+    .links a { overflow-wrap: anywhere; }
+
+    .site-footer {
+      margin-top: 2.5rem;
+      padding: 1.15rem 0 2.25rem;
+      border-top: 1px solid var(--line);
+    }
+    .site-footer p { margin: 0; }
+
+    @media (min-width: 700px) {
+      .doors { grid-template-columns: 1fr 1fr; }
+      .cards { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .vocab { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    }
+
+    @media (max-width: 699px) {
+      .terrain caption { display: block; }
+      .terrain thead { display: none; }
+      .terrain,
+      .terrain tbody,
+      .terrain tr,
+      .terrain th,
+      .terrain td {
+        display: block;
+        width: 100%;
+      }
+      .terrain tr {
+        margin: 0 0 0.85rem;
+        padding: 0.85rem 0.95rem 0.35rem;
+        border: 1px solid var(--line);
+        background: var(--paper);
+      }
+      .terrain th,
+      .terrain td {
+        padding: 0.45rem 0 0.7rem;
+        border: 0;
+      }
+      .terrain th[scope="row"] {
+        padding-bottom: 0.65rem;
+        font-size: 1.15rem;
+      }
+      .terrain td::before {
+        content: attr(data-label);
+        display: block;
+        margin-bottom: 0.25rem;
+        color: var(--muted);
+        font-size: 0.78rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <p class="banner">draft preview, not the live homepage</p>
+  <a class="skip" href="#content">skip to content</a>
+  <main id="content">
+    <header class="hero">
+      <div class="wrap">
+        <p class="mark"><span>byoa</span></p>
+        <h1>bring your own agent</h1>
+        <p class="sub">a field guide for people arriving with their own agents, and for the products that have to work with them</p>
+        <figure class="view">
+          <figcaption>ben's view</figcaption>
+          <p>byoa: everyone shows up with their own persistent agents, and work and products treat those agents as the main interface.</p>
+        </figure>
+        <p class="sourced">sourced, dated, no paid placement.</p>
+        <div class="doors">
+          <a class="door" href="#field-notes">i'm setting up my agents</a>
+          <a class="door" href="#terrain">i'm building for people's agents</a>
+        </div>
+      </div>
+    </header>
+
+    <section id="field-notes">
+      <div class="wrap">
+        <h2>field notes</h2>
+        <div class="cards">
+          <article class="note">
+            <p class="badge">placeholder</p>
+            <h3>three reasons connecting your agent to email is frustrating</h3>
+            <p>it reads everything but you don't trust it to send; it forgets your rules; it can't tell whose thread it is.</p>
+            <ul class="tags">
+              <li>permissions</li>
+              <li>memory</li>
+              <li>shared context</li>
+            </ul>
+          </article>
+          <article class="note">
+            <p class="badge">placeholder</p>
+            <h3>your agent can watch the browser. should it take over?</h3>
+            <p>watching the page and taking the controls are different. the question is when it has to stop and hand the browser back.</p>
+            <ul class="tags">
+              <li>approvals</li>
+              <li>where it runs</li>
+            </ul>
+          </article>
+          <article class="note">
+            <p class="badge">placeholder</p>
+            <h3>what your agent remembers, and who else can read it</h3>
+            <p>what it keeps after the chat ends, and who else can open that record.</p>
+            <ul class="tags">
+              <li>memory</li>
+              <li>privacy</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="terrain">
+      <div class="wrap">
+        <h2>the terrain</h2>
+        <table class="terrain">
+          <caption>sample data, the full sourced tables stay as they are</caption>
+          <colgroup>
+            <col class="agent">
+            <col>
+            <col>
+            <col>
+          </colgroup>
+          <thead>
+            <tr>
+              <th scope="col">agent</th>
+              <th scope="col">price</th>
+              <th scope="col">runs on a schedule</th>
+              <th scope="col">asks before sending</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">OpenAI dots</th><td data-label="price"><p><span class="k">plan name</span> Plus</p><p><span class="k">price</span> 20</p><p><span class="k">currency</span> USD</p><p><span class="k">billing unit</span> per user per month; no annual billing for Plus</p><p><span class="k">note</span> ChatGPT Plus is $20/month, billed monthly.</p><p class="meta">source for plan name, price, currency, and billing unit <a href="https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus">https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus</a> <span class="when">checked on 2026-12-14</span></p></td><td data-label="runs on a schedule"><p>You can ask a dot to set a reminder or run a recurring check; scheduled runs and proactive updates appear in the conversation and can be managed in Recent activity or the Scheduled section in ChatGPT.</p><p class="excerpt">excerpt of schedule_or_away</p><p class="meta">source <a href="https://openai.com/index/introducing-dots/">https://openai.com/index/introducing-dots/</a> <span class="when">checked on 2026-12-14</span></p></td><td data-label="asks before sending"><p>Approving one message does not give a dot ongoing permission to contact people.</p><p class="excerpt">excerpt of approvals</p><p class="meta">source <a href="https://help.openai.com/en/articles/20001529-dots-privacy-security-and-safety-faqs">https://help.openai.com/en/articles/20001529-dots-privacy-security-and-safety-faqs</a> <span class="when">checked on 2026-12-14</span></p></td></tr>
+<tr><th scope="row">Claude Duet</th><td data-label="price"><p><span class="k">plan name</span> Pro</p><p><span class="k">price</span><br>monthly: 20<br>annual_effective_monthly: 17<br>annual_prepaid: 200</p><p><span class="k">currency</span> USD; prices exclude applicable tax and are subject to change at Anthropic's discretion</p><p><span class="k">billing unit</span> per month, or annual prepaid</p><p><span class="k">note</span> Per month with annual subscription discount ($200 billed up front). $20 if billed monthly.</p><p class="meta">source for plan name, price, currency, and billing unit <a href="https://claude.com/pricing">https://claude.com/pricing</a> <span class="when">checked on 2026-12-14</span></p></td><td data-label="runs on a schedule"><p>Claude Duet: official pages say it works on its own computer in the cloud and can keep working after you close the app, and can run routines while you are away.</p><p class="excerpt">excerpt of schedule_or_away</p><p class="meta">source <a href="https://support.claude.com/en/articles/12012173-get-started-with-claude-in-chrome">https://support.claude.com/en/articles/12012173-get-started-with-claude-in-chrome</a> <span class="when">checked on 2026-12-14</span></p></td><td data-label="asks before sending"><p>Claude Duet: it is built to check before important actions such as sending an email or making a purchase, but it will not always ask first, for example when it runs a scheduled task.</p><p class="excerpt">excerpt of approvals</p><p class="meta">source <a href="https://support.claude.com/en/articles/12012173-get-started-with-claude-in-chrome">https://support.claude.com/en/articles/12012173-get-started-with-claude-in-chrome</a> <span class="when">checked on 2026-12-14</span></p></td></tr>
+<tr><th scope="row">Tasks in Gemini</th><td data-label="price"><p><span class="k">plan name</span> Free (Google Account / Gemini Apps without a Google AI subscription)</p><p><span class="k">price</span> 0</p><p><span class="k">currency</span> USD as shown on the US subscriptions page</p><p><span class="k">billing unit</span> per month (no charge)</p><p><span class="k">note</span> $0/month with a Google Account.</p><p class="meta">source for plan name, price, currency, and billing unit <a href="https://gemini.google/subscriptions/">https://gemini.google/subscriptions/</a> <span class="when">checked on 2026-12-14</span></p></td><td data-label="runs on a schedule"><p>Users can assign tasks and manage schedules for ongoing tasks, including time-based or event-based or conditional triggers.</p><p class="excerpt">excerpt of schedule_or_away</p><p class="meta">source <a href="https://support.google.com/gemini/answer/17094507">https://support.google.com/gemini/answer/17094507</a> <span class="when">checked on 2026-12-14</span></p></td><td data-label="asks before sending"><p>Gemini is designed to pause and check before critical steps, including confirmation or pre-approval before clicking Buy; routine trusted actions can be set to Always allow.</p><p class="excerpt">excerpt of approvals</p><p class="meta">source <a href="https://support.google.com/gemini/answer/17094507">https://support.google.com/gemini/answer/17094507</a> <span class="when">checked on 2026-12-14</span></p></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="vocabulary">
+      <div class="wrap">
+        <h2>vocabulary</h2>
+        <dl class="vocab">
+          <div>
+            <dt>permissions</dt>
+            <dd>which accounts and apps your agent can act in</dd>
+          </div>
+          <div>
+            <dt>memory</dt>
+            <dd>what it keeps between conversations, and where</dd>
+          </div>
+          <div>
+            <dt>approvals</dt>
+            <dd>how it asks before sending or spending</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <section id="what-changed">
+      <div class="wrap">
+        <h2>what changed</h2>
+        <ol class="changes">
+          <li><p class="date">2026-12-15</p><p>Google's 14 December 2026 post introduces the new Gemini agent as the Agent tab: one ongoing conversation, rolling out at no cost in the U.S., Canada, Australia, and South Korea, with more countries early next year. Help says you must be 18 or over, use a personal Google Account rather than a work, school, or supervised account, and turn on History, Tasks in Gemini, and Google Workspace through Personal Intelligence. The limits page shows Ongoing agent chat and proactive updates on every listed Google AI plan column, including no paid plan. This row stays Tasks in Gemini. Tasks remain free of charge for users 18 and older in 190 countries and territories, excluding the EEA, Switzerland, the UK, and Nigeria. The older help ID that used to be described here as a former Labs title still opens the Tasks article. No separate Gemini Apps release-notes page for this rollout was found.</p><p class="links"><a href="https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/">Meet the new Gemini agent</a> <a href="https://support.google.com/gemini/answer/19051148">Use and manage your agent in Gemini Apps</a> <a href="https://agent-compare-three.vercel.app/agents/google-tasks-in-gemini">Tasks in Gemini</a></p></li>
+<li><p class="date">2026-12-14</p><p>A re-check dated claims that still matched 2026-12-14. The X Subscription docs, last updated 8 December 2026, and x.ai/pricing now say Grok Build where they said Cursor. Plus on the marketing page lists Grok Chat, Grok Build, and Grok API access, and the bot page no longer restates the Cursor SSO sentence. Getting-started help says a dot can have its own email address, rolling out first to Pro and Business, then Plus, and that Auto-review checks replies it sends. Claude's pricing card lists Claude Duet and adds Claude Data, Sheets and Whiteboards (beta), Claude Science, and Projects on Pro. The Duet product page now describes a morning brief with priorities and meeting prep; unpaid-invoice and payroll examples were not on that page. Help still says Team plans turn Duet on 17 December 2026, and that organizations with network egress off or trusted devices on are not turned on automatically. Tasks in Gemini remain free of charge in 190 countries on Google's productivity page. No new company-reported user count since 7 December was added. A new question page lists which countries and plans each maker says can use the agent today.</p><p class="links"><a href="https://agent-compare-three.vercel.app/questions/availability">which countries and plans can use each agent today?</a> <a href="https://support.claude.com/en/articles/17631495-get-started-with-claude-duet">Get started with Claude Duet</a> <a href="https://docs.x.ai/x-subscription/pricing">X Subscription pricing</a> <a href="https://help.openai.com/en/articles/20001530-getting-started-with-your-dot">Getting started with your dot</a></p></li>
+<li><p class="date">2026-12-11</p><p>Claude Duet is out of research preview as of 10 December 2026, with no waitlist. It is available on iOS, Android, Mac, and the web at claude.ai/duet to Pro, Max, Ultra, and Team subscribers, except in the EEA, the UK, and Switzerland. Help lists 153 countries and says access depends on the country the paid plan is billed in. On Team plans it turns on 17 December 2026, and owners can turn it on sooner or keep it off. Enterprise plans can request private beta access. It runs on Claude Opus 5.5 by default and uses the same limits as Claude and Claude Code. You can watch its browser and take over, and in eligible countries it can sign in with saved 1Password logins. It is built to check before important actions such as sending an email or making a purchase, but it will not always ask first, for example on a scheduled task.</p><p class="links"><a href="https://claude.com/changelog/claude-duet-out-of-research-preview">Claude Duet is out of research preview</a> <a href="https://claude.com/resources/articles/claude-duet-waitlist-lifted">Work has a new rhythm with Claude Duet</a> <a href="https://support.claude.com/en/articles/17631495-get-started-with-claude-duet">Get started with Claude Duet</a></p></li>
+        </ol>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>how this guide works: every claim has a source link and a checked-on date.</p>
+    </div>
+  </footer>
+</body>
+</html>
