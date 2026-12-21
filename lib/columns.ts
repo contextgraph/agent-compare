@@ -122,10 +122,11 @@ function priceSlots(agent: Agent): Slot[] {
       }
     });
   }
-  if (isFact(agent.usage_limits)) {
-    slots.push({ label: "usage limits", fact: agent.usage_limits });
-  }
   return slots;
+}
+
+function usageLimitSlots(agent: Agent): Slot[] {
+  return isFact(agent.usage_limits) ? [{ label: "usage limits", fact: agent.usage_limits }] : [];
 }
 
 export function columnsFor(list: Agent[] = agents): Column[] {
@@ -134,6 +135,11 @@ export function columnsFor(list: Agent[] = agents): Column[] {
       id: "price",
       label: "price and limits",
       slots: priceSlots,
+    },
+    {
+      id: "usage_limits",
+      label: "usage limits",
+      slots: usageLimitSlots,
     },
     {
       id: "usage",
@@ -213,7 +219,7 @@ export function groupsFor(list: Agent[] = agents): Group[] {
     return found;
   };
   const groups: Group[] = [];
-  const price = take(["price"]);
+  const price = take(["price", "usage_limits"]);
   if (price.length) groups.push({ id: "price", title: "price and limits", columns: price });
   const usage = take(["usage"]);
   if (usage.length) groups.push({ id: "usage", title: "how many people use it", columns: usage });
