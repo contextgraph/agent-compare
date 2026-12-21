@@ -1,5 +1,39 @@
 [
   {
+    "date": "2026-12-21",
+    "summary": "A re-check dated claims that still matched 2026-12-21. Meta introduced the Muse Interests connector on 18 December 2026: an optional summary of interests from Muse conversations shared with Instagram and Facebook, on by default for new users, editable or disableable at any time, and not used to personalize ads any earlier than 31 March 2027. The Muse download page lists desktop apps for macOS and Windows alongside iPhone, Android, and web. The Hindu BusinessLine says Meta launched Muse in India on 16 December 2026, while Meta's subscriptions Help Center still says Muse is in limited testing. OpenAI's Pro tiers article says Chat and Work are now together on Pro, with a weekly allowance shared across ChatGPT and Codex and no five-hour limit; Ultrafast on Pro 200 is GPT-6.2 Sol Work only, and Pro 500 adds up to 3 more models. Getting-started help says dots are generally available to eligible ChatGPT Enterprise, Edu, and Healthcare workspaces. Claude Duet remains on Pro, Max, Ultra, and Team in 153 countries, with Team requiring an owner to turn it on. X Subscription docs, last updated 16 December 2026, say Grok Bot draws from a shared weekly pool and that top-ups buy Additional Usage credits. No new official agent-specific user count was published this week. A new question page lists how much usage each plan includes and what happens at the limit.",
+    "links": [
+      {
+        "label": "how much usage do you get per plan, and what happens when you hit the limit?",
+        "url": "https://agent-compare-three.vercel.app/questions/limits"
+      },
+      {
+        "label": "Introducing the Muse Interests Connector",
+        "url": "https://muse.ai/blog/muse-interests-connector"
+      },
+      {
+        "label": "Download Muse",
+        "url": "https://ai.meta.com/muse/download/"
+      },
+      {
+        "label": "About ChatGPT Pro tiers",
+        "url": "https://help.openai.com/en/articles/9793128-about-chatgpt-pro-tiers"
+      },
+      {
+        "label": "Getting started with your dot",
+        "url": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot"
+      },
+      {
+        "label": "Get started with Claude Duet",
+        "url": "https://support.claude.com/en/articles/17631495-get-started-with-claude-duet"
+      },
+      {
+        "label": "X Subscription usage limits",
+        "url": "https://docs.x.ai/x-subscription/usage-limits"
+      }
+    ]
+  },
+  {
     "date": "2026-12-15",
     "summary": "Google's 14 December 2026 post introduces the new Gemini agent as the Agent tab: one ongoing conversation, rolling out at no cost in the U.S., Canada, Australia, and South Korea, with more countries early next year. Help says you must be 18 or over, use a personal Google Account rather than a work, school, or supervised account, and turn on History, Tasks in Gemini, and Google Workspace through Personal Intelligence. The limits page shows Ongoing agent chat and proactive updates on every listed Google AI plan column, including no paid plan. This row stays Tasks in Gemini. Tasks remain free of charge for users 18 and older in 190 countries and territories, excluding the EEA, Switzerland, the UK, and Nigeria. The older help ID that used to be described here as a former Labs title still opens the Tasks article. No separate Gemini Apps release-notes page for this rollout was found.",
     "links": [

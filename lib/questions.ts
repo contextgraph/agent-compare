@@ -45,6 +45,11 @@ const QUESTIONS: Question[] = [
     columnIds: ["availability"],
   },
   {
+    slug: "limits",
+    title: "how much usage do you get per plan, and what happens when you hit the limit?",
+    columnIds: ["usage_limits"],
+  },
+  {
     slug: "email-and-calendar",
     title: "which personal agents can act in email and calendar?",
     columnIds: ["accounts_apps.email", "accounts_apps.calendar"],

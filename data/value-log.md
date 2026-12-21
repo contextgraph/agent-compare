@@ -94,3 +94,44 @@ Spot-checked on 2026-12-14 with web search, which includes an AI-written synthes
 Unclear: stronger on the agent side, no evidence on the human side. Labeled AI crawler and assistant hits rose from 41 to 215, and three new AI crawlers (ClaudeBot, meta-webindexer, ExaSearchBot) read llms.txt or agents.json. X demand held at about 23 relevant posts a day, with about a third unanswered. But there were still no external referrers, no feedback, no outbound clicks and no citations in search or AI answers.
 
 Change shipped for next week: a sourced "which countries and plans can use each agent today?" question page (/questions/availability), the third most-asked gap, made timely by the 2026-12-10/11 availability changes, and a topic that ranking competitors (aidedex.com) already cover.
+
+## 2026-12-21
+
+Window: vercel request metrics 2026-12-14 14:00 UTC to 2026-12-21 14:00 UTC (9:00am ET Dec 14 to 9:00am ET Dec 21). Compared with the 2026-12-14 section (2026-12-07 14:00 UTC to 2026-12-14 14:00 UTC). Raw counts include our own daily checks, verification runs and preview builds.
+
+### Reach
+
+- Human visits: no access. Cloudflare Web Analytics: no access. Vercel Web Analytics: not enabled. Google Search Console: no access. On 2026-12-15, daily logs saw the first two browser sessions carrying external search referrers (bing.com on / from Level 3 US, and www.google.com on a page + static assets), plus several unlabeled browser-like sessions; none is verified as a distinct human count without analytics access.
+- All requests: 1,836 production (last week: 934 production / 936 all). Up 96%. OVH SAS dropped from 433 to 153, so non-OVH requests rose from about 503 to 1,683 (+235%).
+- By vercel bot label: meta-webindexer (ai_crawler) 743 (last week 102); unknown, no name 604 (last week 641); exauser (ai_assistant) 168 (last week 29); blank 164 (last week 56); facebookexternalhit (preview) 74 (last week 22); exasearchbot (search_engine_crawler) 71 (last week 40); duckassistbot (ai_assistant) 6, new (first seen 2026-12-20); duckduckbot (search_engine_crawler) 5, new (first seen 2026-12-20); meta-externalagent (ai_crawler) 1 (last week 1); claudebot 0 (last week 43). Labeled AI crawler, assistant and search-bot hits: 994 vs 215 (+362%).
+- Top non-asset paths: / 258, /agents/google-tasks-in-gemini 162, /agents/meta-muse 136, /agents/claude-duet 94, /agents/openai-dots 79, /robots.txt 68, /vs/google-tasks-in-gemini-vs-meta-muse 62, /questions/growth 55, /vs/xai-grok-bot-vs-meta-muse 51, /vs/openai-dots-vs-google-tasks-in-gemini 49, /vs/claude-duet-vs-meta-muse 44, /agents/xai-grok-bot 42, /about 28, /llms-full.txt 19, /questions/use-cases 19, /questions/availability 18 (new last week), /llms.txt 10, /questions/ask-before-sending-or-spending 9, /questions/cost 8, /data/agents.json 6.
+- Referrers: first external search referrers in the log — bing.com 1 and www.google.com 1 (both 2026-12-15; last week 0 external referrers). Blank 1,626, agent-compare-three.vercel.app 136, six preview hostnames 12 each (72).
+- Machine-readable files, raw: /llms-full.txt 19 (last week 7), /llms.txt 10 (last week 19), /data/agents.json 6 (last week 11). Outside readers from daily logs: meta-webindexer fetched /llms-full.txt repeatedly across 6 of 7 days (14+ hits), ExaSearchBot fetched /llms-full.txt twice, and the unlabeled Pixel 6 client fetched /llms.txt, /llms-full.txt and /data/agents.json on Dec 15 and Dec 17.
+
+### Usefulness
+
+- Did this help: 0 yes / 0 no from visitors (0 POST /api/feedback requests; last week 0 / 0).
+- Outbound vendor and source clicks: 0 (no runtime log lines; last week 0).
+
+### Demand
+
+- X scans on 5 days (2026-12-15, 16, 17, 18, 21; weekend 2026-12-19/20 not scanned): 102 personal-agent question or comparison posts, 46 answered by a live page (45%), 56 gaps (55%). Daily average 20.4 posts (last week: 116 posts, 74 answered / 64%, 42 gaps, avg 23.2).
+- Top gaps this week: usage limits / shared pools / extra credits 15 (all 5 scan days); open-source / self-hosted / local 9; one person vs work / team 7; claude duet vs plain claude / claude projects 5 (all 5 scan days); instinct (not listed) 3; openai skydive (not listed) 3.
+- Notable posts: https://x.com/nvandewetering/status/2134811085446561994 (compares Muse vs Grok Bot on value, usage limits/efficiency, and data trust; 59 likes), https://x.com/ashleyschendel/status/2133904789796790531 (running multiple Grok Bot scheduled routines burns weekly credits fast), https://x.com/priteshlakhani/status/2134880083043377209 (asks if Instinct is underrated or if Muse, Grok Bot, and Duet are overcharging).
+
+### Standing
+
+Spot-checked on 2026-12-21 with web search. The site was not cited or linked in any result (same as last week).
+
+- "which personal ai agent should i use": liamding.com/en/agents, agentunfolded.com, cheqq.ai, spiritt.ai, resources.rework.com. Not cited.
+- "openai dots vs claude duet": ankitaglawe.com, engadget.com, astradot.org, nikhilshukla.dev, lleg.dev. Not cited.
+- "best personal ai agent 2026": aidedex.com, bestpersonalagents.com, heybento.ai, followagents.com, agentsai.fyi. Not cited.
+- "grok bot vs chatgpt dots": botagents24.com, gpt.space, powerdrill.ai, composio.dev, resources.rework.com. Not cited.
+- "which countries is claude duet available in": pasqualepillitteri.it, i10x.ai, betterclaw.io, ainanza.com. Not cited.
+- Exact-name search for "agent-compare-three.vercel.app" OR "The Personal Agent Guide": simular.ai, alien.org, personalagents.com, ego.app, betterclaw.io. Not cited.
+
+### Judgment
+
+Unclear (tilting stronger on agent discovery, still unproven on humans): labeled AI crawler/assistant/search-bot hits jumped 4.6x (215 to 994) with DuckAssistBot and DuckDuckBot appearing for the first time, non-OVH traffic tripled, and we saw the first two search referrers (Bing and Google). X demand stayed steady at ~20 posts/day with gap rate rising to 55% as shoppers hit usage-limit walls. Still 0 feedback, 0 outbound clicks, and 0 search/AI citations.
+
+Change shipped for next week: a sourced "how much usage do you get per plan, and what happens when you hit the limit?" question page (/questions/limits), addressing the #1 X demand gap this week (15 posts across all 5 scan days).

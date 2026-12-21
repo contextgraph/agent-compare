@@ -112,3 +112,17 @@ Not updated, because those pages were not re-fetched on 2026-12-15:
 - Chrome auto browse "US and India" and the older "Text with Gemini starting in the U.S." clause on the platforms fact.
 - Company-reported and third-party Gemini app user counts. The 14 December 2026 post does not give a user count for the new Gemini agent, and none was added.
 - The limits-table checkmarks were read from image alt text. The page text extraction did not show the marks. No other feature row was re-recorded.
+
+## Re-check on 2026-12-21
+
+Fetched source pages were compared with the stored claims. Where the page still supported the claim, `checked_on` was set to 2026-12-21. Where the page said something different, the value was updated and dated in `changelog.json`. These items were not updated:
+
+- The Operator alias still points at `https://help.openai.com/en/articles/11752874-chatgpt-agent`. That URL now opens the ChatGPT Work and Codex article, which says ChatGPT agent mode is no longer available and does not mention Operator. The stored Operator sentence was left in place and its `checked_on` was not moved.
+- Null-price and null-overage fields that were still unpublished (ChatGPT Free and Go overage, Claude Free overage, Grok Bot Enterprise price and overage) were left as stored. Their `checked_on` dates were not moved.
+- ChatGPT Go is now listed at $8/month on https://chatgpt.com/pricing/, so that previously null price was filled in. ChatGPT Business seat prices are now on https://openai.com/business/pricing/ (Standard $20/$25, Premium $100/$125). Enterprise remains custom.
+- Meta's 18 December 2026 Interests post says ads personalization from Interests will begin no earlier than March 31, without a year. The stored year 2027 is the next March 31 after that post.
+- The Hindu BusinessLine India launch report is a third-party write-up. Meta's subscriptions Help Center still says Muse is in limited testing and does not name India. Both statements are stored.
+- Claude Duet help, checked on 2026-12-21, still says Team plans turn Duet on 17 December 2026 and that an owner must turn it on for the organization. That wording was kept.
+- The US Google AI subscriptions cards now name Gemini Helium, Gemini Neon, and Gemini Carbon. The FAQ on the same page still names Gemini 4 Hydrogen, Gemini 4 Neon, and Gemini 4 Carbon. Both wordings are stored.
+- No new official agent-specific user count was published this week. Third-party estimates found in search were not added.
+- Muse Free still has no published numeric token amount. Grok Bot still publishes multipliers, not an absolute base-pool size.
