@@ -50,6 +50,11 @@ const QUESTIONS: Question[] = [
     columnIds: ["usage_limits"],
   },
   {
+    slug: "models",
+    title: "which model runs each personal agent, and can you pick or see it?",
+    columnIds: ["model"],
+  },
+  {
     slug: "email-and-calendar",
     title: "which personal agents can act in email and calendar?",
     columnIds: ["accounts_apps.email", "accounts_apps.calendar"],

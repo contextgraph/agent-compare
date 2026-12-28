@@ -135,3 +135,44 @@ Spot-checked on 2026-12-21 with web search. The site was not cited or linked in 
 Unclear (tilting stronger on agent discovery, still unproven on humans): labeled AI crawler/assistant/search-bot hits jumped 4.6x (215 to 994) with DuckAssistBot and DuckDuckBot appearing for the first time, non-OVH traffic tripled, and we saw the first two search referrers (Bing and Google). X demand stayed steady at ~20 posts/day with gap rate rising to 55% as shoppers hit usage-limit walls. Still 0 feedback, 0 outbound clicks, and 0 search/AI citations.
 
 Change shipped for next week: a sourced "how much usage do you get per plan, and what happens when you hit the limit?" question page (/questions/limits), addressing the #1 X demand gap this week (15 posts across all 5 scan days).
+
+## 2026-12-28
+
+Window: vercel request metrics 2026-12-21 13:50 UTC to 2026-12-28 13:50 UTC (7 days). Compared with the 2026-12-21 section (2026-12-14 14:00 UTC to 2026-12-21 14:00 UTC). Raw counts include our own daily checks, verification runs and preview builds.
+
+### Reach
+
+- Human visits: no verified count (no Cloudflare access). Cloudflare Web Analytics: no access. Google Search Console: no access. One browser session loaded a page plus static assets with an external search referrer: kagi.com on /vs/openai-dots-vs-claude-duet (Chrome/159 Windows, Eir Broadband IE, 9 requests on 2026-12-23 18:42 UTC).
+- All requests: 1,142 production (last week: 1,836; -38%). OVH SAS dropped from 153 to 94, so non-OVH requests were 1,048 (last week: 1,683; -38%).
+- By vercel bot label: meta-webindexer (ai_crawler) 390 (last week 743); exauser (ai_assistant) 229 (last week 168, +36%); unknown, no name 219 (last week 604); exasearchbot (search_engine_crawler) 137 (last week 71, +93%); duckduckbot (search_engine_crawler) 50 (last week 5, 10x); facebookexternalhit (preview) 44 (last week 74); blank 41 (last week 164); duckassistbot (ai_assistant) 31 (last week 6, 5x); meta-externalagent (ai_crawler) 1 (last week 1). Total labeled AI crawler, assistant and search-bot hits: 882 vs 994 (-11%); excluding Meta's indexer, assistant and search-bot hits (exauser, exasearchbot, duckduckbot, duckassistbot) rose from 250 to 447 (+79%).
+- Top non-asset paths: / 141, /agents/google-tasks-in-gemini 113, /robots.txt 92, /agents/meta-muse 76, /agents/openai-dots 76, /agents/claude-duet 71, /questions/growth 47, /questions/availability 39, /vs/google-tasks-in-gemini-vs-meta-muse 36, /vs/xai-grok-bot-vs-meta-muse 32, /vs/claude-duet-vs-meta-muse 31, /about 25, /vs/openai-dots-vs-meta-muse 25, /vs/google-tasks-in-gemini-vs-xai-grok-bot 20, /vs/claude-duet-vs-google-tasks-in-gemini 19, /vs/openai-dots-vs-claude-duet 19, /agents/xai-grok-bot 18, /vs/openai-dots-vs-xai-grok-bot 16, /vs/claude-duet-vs-xai-grok-bot 14, /questions/limits 11 (new last week), /sitemap.xml 10.
+- Referrers: kagi.com 1 (new external search referrer on 2026-12-23; last week: bing.com 1 and www.google.com 1). Blank 1,083, agent-compare-three.vercel.app 46, agent-compare-r5y7byjmb-contextgraph.vercel.app 12.
+- Machine-readable files, raw: /llms-full.txt 7 (last week 19), /llms.txt 7 (last week 10), /data/agents.json 3 (last week 6). Outside readers from daily logs: ExaUser fetched /llms.txt (1) and /data/agents.json (1) on Dec 21 and made its first saved fetches of /llms-full.txt (5 outside hits on Dec 28); ExaSearchBot fetched /llms-full.txt (1 on Dec 27); meta-webindexer fetched /llms-full.txt (1 on Dec 21).
+
+### Usefulness
+
+- Did this help: 0 yes / 0 no (0 POST /api/feedback requests; last week 0 / 0).
+- Outbound vendor and source clicks: 0 (no runtime log lines; last week 0).
+
+### Demand
+
+- X scans on 5 days (2026-12-22, 23, 24, 25, 28; weekend 2026-12-26/27 not scanned): 149 personal-agent question or comparison posts, 64 answered by a live page (43%), 85 gaps (57%). Daily average 29.8 posts (last week: 102 posts, 46 answered / 45%, 56 gaps, avg 20.4; +46%).
+- Top gaps this week: open-source / local / self-hosted 25 (all 5 scan days); model choice / visibility / hidden routing 11 (4 of 5 scan days); device / OS / hardware support 8; portability / switching cost 8 (all 5 scan days); one person vs work / team 7; agent-to-agent / multiplayer 7; instinct (not listed) 5; claude duet vs plain claude / projects 4.
+- Notable posts: https://x.com/songjun/status/2135974688723718453 (tests Grok Bot, Meta Muse, and Pickle vs local DeepSeek-V4.1; 48 likes), https://x.com/petergyang/status/2137205644487016521 (a16z podcast comparing Grok Bot, Muse, Duet, Dots, and Instinct; 39 likes, 9.5k views), https://x.com/0xRemakw/status/2135727546670981274 (stopped paying for Grok Bot over opaque baseline and hidden model).
+
+### Standing
+
+Spot-checked on 2026-12-28 with web search. The site was not cited or linked in any result (same as last week).
+
+- "which personal ai agent should i use": agentunfolded.com, atomicagent.io, top5apps.ai, hokai.io, tldl.io. Not cited.
+- "openai dots vs claude duet": ankitaglawe.com, benchlm.ai, astradot.org, nikhilshukla.dev, blog.images.cv. Not cited.
+- "best personal ai agent 2026": followagents.com, aidedex.com, heybento.ai, agentsai.fyi, hokai.io. Not cited.
+- "grok bot vs chatgpt dots": templytic.com, botagents24.com, gpt.space, uxcontinuum.com, toolradar.com. Not cited.
+- "which countries is claude duet available in": i10x.ai, pasqualepillitteri.it, digialps.com, ainanza.com. Not cited.
+- Exact-name search for "agent-compare-three.vercel.app" OR "The Personal Agent Guide": simular.ai, ego.app, builder.aws.com, sierra.ai, digitalpeople.online. Not cited.
+
+### Judgment
+
+Unclear (tilting stronger on demand and assistant discovery, still unproven on humans and search standing): X demand jumped 46% to 29.8 posts/day (149 in 5 days) and non-Meta AI assistant/search-bot hits rose 79% (250 to 447) with ExaUser reading /llms-full.txt and kagi.com sending a third search referrer, while raw requests dipped 38% on lower Meta crawling and feedback, outbound clicks, and search citations remain 0.
+
+Change shipped for next week: a sourced "which model runs each personal agent, and can you pick or see it?" question page (/questions/models), addressing the #1 in-scope X demand gap this week (11 posts across 4 of 5 scan days).

@@ -45,6 +45,7 @@ const SKIP_KEYS = new Set([
   "usage",
   "use_cases",
   "availability",
+  "model",
   "accounts_apps",
   "privacy",
   ...SIMPLE.map(([key]) => key),
@@ -98,6 +99,16 @@ function availabilitySlots(agent: Agent): Slot[] {
   return agent.availability.flatMap((item) => {
     if (!isFact(item)) return [];
     return [{ label: "maker says", fact: item, plain: true }];
+  });
+}
+
+function modelSlots(agent: Agent): Slot[] {
+  if (!Array.isArray(agent.model)) return [];
+  return agent.model.flatMap((item) => {
+    if (!isFact(item)) return [];
+    const note = typeof item.note === "string" ? item.note : "";
+    const label = note.startsWith("third-party") ? "third-party" : "maker says";
+    return [{ label, fact: item, plain: true }];
   });
 }
 
@@ -155,6 +166,11 @@ export function columnsFor(list: Agent[] = agents): Column[] {
       id: "availability",
       label: "countries and plans",
       slots: availabilitySlots,
+    },
+    {
+      id: "model",
+      label: "which model it runs",
+      slots: modelSlots,
     },
   ];
   for (const key of ordered(objectKeys(list, "accounts_apps"), ACCOUNT_ORDER)) {
@@ -230,6 +246,10 @@ export function groupsFor(list: Agent[] = agents): Group[] {
   const availability = take(["availability"]);
   if (availability.length) {
     groups.push({ id: "availability", title: "countries and plans", columns: availability });
+  }
+  const model = take(["model"]);
+  if (model.length) {
+    groups.push({ id: "model", title: "which model it runs", columns: model });
   }
   const accounts = take(columns.filter((column) => column.id.startsWith("accounts_apps.")).map((column) => column.id));
   if (accounts.length) {
