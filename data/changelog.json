@@ -1,5 +1,35 @@
 [
   {
+    "date": "2026-12-28",
+    "summary": "A re-check dated claims that still matched 2026-12-28. Claude Duet help now says Pro, Max, and Ultra plans can choose a model and effort level in Settings, and Team and Enterprise plans can choose them if organization settings allow it; the choice applies to chat and tasks you start, while briefs, check-ins, and scheduled tasks use Duet's defaults. The product page says Duet runs on Claude Opus by default, and the 10 December waitlist article still says Opus 5.5. From 21 December 2026 at 11am PT to 3 January 2027 at 4pm PT, usage counts half toward 5-hour and weekly limits on Pro, Max, Ultra, Team, and seat-based Enterprise. OpenAI's 22 December release notes say a dot can follow along in meetings using the computer's audio, rolling out to eligible Business and Enterprise users in the macOS desktop app. Grok Bot's Super plan included text now says 15x included usage versus Plus. The official Grok Bot account posted that Grok Bot is now in iMessage, that weekly limits are doubled through January 4, and that phone calls are available in all 50 US states, Canada, and the UK. Meta introduced Muse Network and shared spaces on 21 December 2026. The Muse Privacy Policy effective 22 December 2026 covers the Interests Connector, connected automatically for signups on or after that date. Citi, using Sensor Tower data, estimates Muse averaged 9.2 million daily users so far in December. A new question page lists which model each maker says runs the agent, and whether you can pick or see it.",
+    "links": [
+      {
+        "label": "which model runs each personal agent, and can you pick or see it?",
+        "url": "https://agent-compare-three.vercel.app/questions/models"
+      },
+      {
+        "label": "Get started with Claude Duet",
+        "url": "https://support.claude.com/en/articles/17631495-get-started-with-claude-duet"
+      },
+      {
+        "label": "You can now choose a model and effort level in Claude Duet",
+        "url": "https://claude.com/changelog/choose-claude-duet-model-on-more-plans"
+      },
+      {
+        "label": "ChatGPT release notes",
+        "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+      },
+      {
+        "label": "Muse Network",
+        "url": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/"
+      },
+      {
+        "label": "Muse Privacy Policy",
+        "url": "https://muse.ai/privacy"
+      }
+    ]
+  },
+  {
     "date": "2026-12-21",
     "summary": "A re-check dated claims that still matched 2026-12-21. Meta introduced the Muse Interests connector on 18 December 2026: an optional summary of interests from Muse conversations shared with Instagram and Facebook, on by default for new users, editable or disableable at any time, and not used to personalize ads any earlier than 31 March 2027. The Muse download page lists desktop apps for macOS and Windows alongside iPhone, Android, and web. The Hindu BusinessLine says Meta launched Muse in India on 16 December 2026, while Meta's subscriptions Help Center still says Muse is in limited testing. OpenAI's Pro tiers article says Chat and Work are now together on Pro, with a weekly allowance shared across ChatGPT and Codex and no five-hour limit; Ultrafast on Pro 200 is GPT-6.2 Sol Work only, and Pro 500 adds up to 3 more models. Getting-started help says dots are generally available to eligible ChatGPT Enterprise, Edu, and Healthcare workspaces. Claude Duet remains on Pro, Max, Ultra, and Team in 153 countries, with Team requiring an owner to turn it on. X Subscription docs, last updated 16 December 2026, say Grok Bot draws from a shared weekly pool and that top-ups buy Additional Usage credits. No new official agent-specific user count was published this week. A new question page lists how much usage each plan includes and what happens at the limit.",
     "links": [

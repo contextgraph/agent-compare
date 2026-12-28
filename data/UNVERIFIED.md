@@ -126,3 +126,16 @@ Fetched source pages were compared with the stored claims. Where the page still 
 - The US Google AI subscriptions cards now name Gemini Helium, Gemini Neon, and Gemini Carbon. The FAQ on the same page still names Gemini 4 Hydrogen, Gemini 4 Neon, and Gemini 4 Carbon. Both wordings are stored.
 - No new official agent-specific user count was published this week. Third-party estimates found in search were not added.
 - Muse Free still has no published numeric token amount. Grok Bot still publishes multipliers, not an absolute base-pool size.
+
+## Re-check on 2026-12-28
+
+Fetched source pages were compared with the stored claims. Where the page still supported the claim, `checked_on` was set to 2026-12-28. Where the page said something different, the value was updated and dated in `changelog.json`. These items were not updated:
+
+- The Operator alias still points at `https://help.openai.com/en/articles/11752874-chatgpt-agent`. That URL now opens the ChatGPT Work and Codex article, which says ChatGPT agent mode is no longer available and does not mention Operator. The stored Operator sentence was left in place and its `checked_on` was not moved.
+- Null-price and null-overage fields that were still unpublished (ChatGPT Free and Go overage, Claude Free overage, Grok Bot Enterprise price and overage) were left as stored. Their `checked_on` dates were not moved.
+- Claude Duet help, checked on 2026-12-28, now says Pro, Max, and Ultra plans can choose a model and effort level in Settings, and that Team and Enterprise plans can choose them if organization settings allow it. The product page says Claude Duet runs on Claude Opus by default, with no version number. The 10 December 2026 waitlist article still says Opus 5.5. The pricing page lists Opus 5.6 and Sonnet 5.6 and lists Opus 5.5 under Legacy models. No official page stated that Duet's default moved to 5.6.
+- The holiday usage promotion page does not name Claude Duet. Duet shares the plan's limits, so the promotion is recorded on the usage-limits fact with that note.
+- Grok Bot docs last updated 13 to 16 December 2026 do not list iMessage, the doubled weekly limits, or the 23 December phone-call geography. Those claims are stored from the official @bot posts, with 9to5Mac as a second source for iMessage.
+- The Grok Bot Super included text previously said 4x included usage versus Plus. Pricing docs say Super is 15x. That stored typo was corrected.
+- Meta does not publish the current model running the Muse app. The Hindu BusinessLine sentence that Maximum gives access to a more capable model is stored as third-party.
+- No official OpenAI page states that you can pick or see the model a dot uses. The model picker documented for ChatGPT and Work is not described for dots.
